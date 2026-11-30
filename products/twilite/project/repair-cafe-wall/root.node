@@ -1,0 +1,3593 @@
+{
+  "fileVersion": "1.0",
+  "metadata": {
+    "created": "2026-11-30T18:18:05.831Z",
+    "modified": "2026-11-30T18:18:05.831Z",
+    "author": "",
+    "tags": [
+      "demo"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "twilite-repair-cafe-wall-declaration",
+      "type": "root",
+      "label": "Repair café decision wall",
+      "position": {
+        "x": -1100,
+        "y": -1387
+      },
+      "width": 520,
+      "height": 390,
+      "ports": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "event:graph.changed",
+          "key": "event:graph.changed",
+          "label": "event:graph.changed",
+          "direction": "output",
+          "dataType": "event",
+          "angle": 0,
+          "metadata": {
+            "eventKey": "graph.changed",
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event"
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "surfaces"
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "default-handle"
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-begin"
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-end"
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "port"
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "ground"
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "environment"
+        },
+        {
+          "id": "event:graph.changed",
+          "key": "event:graph.changed",
+          "label": "event:graph.changed",
+          "direction": "output",
+          "dataType": "event",
+          "angle": 0,
+          "metadata": {
+            "eventKey": "graph.changed",
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event"
+          },
+          "portId": "event:graph.changed"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall",
+          "name": "Repair café decision wall",
+          "version": "1.0.0",
+          "description": "A made-up neighborhood repair café chooses how to start. Follow the ideas to the options, weigh them, then choose one. The page shows each option’s strengths and drawbacks; it never chooses.",
+          "updatedAt": "2026-11-30T18:18:05.831Z"
+        },
+        "intent": {
+          "kind": "decision",
+          "scope": "public"
+        },
+        "dependencies": {
+          "nodeTypes": [
+            "declaration",
+            "view",
+            "glyph",
+            "content",
+            "bridge",
+            "method",
+            "choice",
+            "option",
+            "criterion",
+            "note"
+          ],
+          "portContracts": [
+            "core"
+          ],
+          "schemaVersions": {
+            "nodes": ">=1.0.0",
+            "ports": ">=1.0.0"
+          },
+          "optional": []
+        },
+        "authority": {
+          "mutation": {
+            "allowCreate": true,
+            "allowUpdate": true,
+            "allowDelete": true,
+            "appendOnly": false
+          },
+          "actors": {
+            "humans": true,
+            "agents": true,
+            "tools": true
+          },
+          "styleAuthority": "descriptive",
+          "history": {
+            "rewriteAllowed": false,
+            "squashAllowed": false
+          }
+        },
+        "settings": {
+          "autoSave": false,
+          "layout": {
+            "mode": "manual",
+            "direction": "DOWN",
+            "defaultLayout": "layered",
+            "edgeLaneGapPx": 10,
+            "serpentine": {
+              "maxPerRow": 6
+            },
+            "cycleFallback": {
+              "enabled": true
+            },
+            "elk": {
+              "algorithm": "fixed",
+              "edgeRouting": "ORTHOGONAL",
+              "portConstraints": "FIXED_SIDE",
+              "nodeSpacing": 120,
+              "layeredEdgeSpacing": 80
+            }
+          },
+          "theme": null,
+          "backgroundImage": null,
+          "defaultNodeColor": "#1976d2",
+          "defaultEdgeColor": "",
+          "snapToGrid": false,
+          "gridSize": 20,
+          "edgeRouting": "auto"
+        },
+        "document": {
+          "url": "tlz://twilite.zone/products/twilite/project/repair-cafe-wall/root.node"
+        },
+        "visibilityRole": "editor",
+        "events": [
+          {
+            "eventKey": "graph.changed",
+            "label": "Graph changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          },
+          {
+            "eventKey": "graph.structure.changed",
+            "label": "Graph structure changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          }
+        ],
+        "root": {
+          "kind": "graph",
+          "targetMode": "artifact",
+          "artifactKind": "decision",
+          "interfaceContract": {
+            "version": 1,
+            "implicitRootPort": true
+          },
+          "defaultSurfaceId": "web",
+          "surfaces": [
+            {
+              "id": "detail",
+              "kind": "view",
+              "payload": "node.web.detail",
+              "viewNodeId": "twilite-repair-cafe-wall-detail"
+            },
+            {
+              "id": "summary",
+              "kind": "view",
+              "payload": "node.web.summary",
+              "viewNodeId": "twilite-repair-cafe-wall-summary"
+            },
+            {
+              "id": "icon",
+              "kind": "view",
+              "payload": "node.web.icon",
+              "viewNodeId": "twilite-repair-cafe-wall-icon"
+            },
+            {
+              "id": "glyph",
+              "kind": "glyph",
+              "payload": "node.web.glyph",
+              "viewNodeId": "twilite-repair-cafe-wall-glyph"
+            }
+          ]
+        },
+        "membrane": {
+          "bounds": {
+            "x": -1200,
+            "y": -1896,
+            "width": 5007,
+            "height": 3340
+          },
+          "clip": true
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793397944515,
+          "reason": "node-drag"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-detail",
+      "type": "face",
+      "label": "Decision memo",
+      "position": {
+        "x": -1200,
+        "y": -1600
+      },
+      "width": 760,
+      "height": 507,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "portId": "sequence-out"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.detail",
+          "scroll": "page"
+        },
+        "semanticLevel": "detail",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%;overflow:auto;background:#E8EFFC;font-family:system-ui,Segoe UI,sans-serif;color:#1f2937'><div style='box-sizing:border-box;min-height:100%;padding:4.4cqw 5cqw 5cqw;border-top:1.2cqw solid #345B9E'><div style='font:700 2cqw/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.3em;text-transform:uppercase;color:#345B9E'>Decision <span style='display:inline-block;padding:.3cqw 1.4cqw;border-radius:9cqw;font:700 1.3cqw/1.4 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;vertical-align:middle;background:#fff;color:#345B9E;border:1px solid #345B9E'>Open</span></div><div style='font:700 7cqw/1.05 system-ui,Segoe UI,sans-serif;margin:1.4cqw 0 .8cqw;color:#1f2937'>How do we start?</div><div style='font:400 3cqw/1.4 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:2cqw;max-width:84cqw'>How should our neighborhood repair café start?</div><div style='font:700 2cqw/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#345B9E;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(30,64,175,.35)'>Worth knowing</div><div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Idea · Repair stations</div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Separate tables for clothes, small appliances and bicycles.</div></div><div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Idea · Borrowing list</div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Neighbors list the tools they would lend.</div></div><div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Question · Who hosts?</div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Is there a workshop with a free evening every week?</div></div><div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Limit · No room yet</div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>We have no space of our own and no budget for rent.</div></div><div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Next step · One pilot</div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Try one pilot afternoon. Note what people bring and who can help.</div></div><div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Your turn · Draw “chose”</div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Press the pencil. Drag from the question’s “chose” dot to one option’s “chosen-by” dot. Missed? Press Undo.</div></div><div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Make it yours</div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>This café is made up. Change the question and cards for your own decision. Saving needs the paid Editor.</div></div><div style='font:700 2cqw/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#345B9E;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(30,64,175,.35)'>What matters</div><div style='margin-bottom:1.8cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Volunteers can keep it going <span style='letter-spacing:.12em;color:#7e22ce;font-size:1.5cqw' title='medium'>●●<span style='opacity:.25'>●</span></span></div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>A small group can manage it without burning out.</div></div><div style='margin-bottom:1.8cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Safety first <span style='letter-spacing:.12em;color:#7e22ce;font-size:1.5cqw' title='high'>●●●<span style='opacity:.25'></span></span></div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Tools and repairs can be supervised.</div></div><div style='margin-bottom:1.8cqw'><div style='font:700 2.8cqw/1.3 system-ui,Segoe UI,sans-serif;color:#1f2937'>Keep entry free <span style='letter-spacing:.12em;color:#7e22ce;font-size:1.5cqw' title='high'>●●●<span style='opacity:.25'></span></span></div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Nobody pays to come in.</div></div><div style='font:700 2cqw/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#345B9E;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(30,64,175,.35)'>The options</div><div style='margin-bottom:2.6cqw;padding:2cqw 2.4cqw;border-radius:1.2cqw;background:#F4FBF9;border:1px solid #B2DBD3'><div style='display:flex;justify-content:space-between;gap:2cqw;align-items:baseline'><div style='font:700 3.1cqw/1.2 system-ui,Segoe UI,sans-serif;color:#1f2937'>A · Monthly pop-up</div><div style='flex:0 0 auto;font:600 2.1cqw/1.4 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b;white-space:nowrap'><span style='color:#15803d'>1 for</span> · <span style='color:#b91c1c'>1 against</span></div></div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>One afternoon a month in a borrowed library room.</div><div style='display:flex;gap:1.2cqw;align-items:baseline;margin-top:.7cqw'><span style='color:#15803d;font:800 1.7cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'>+</span><span style='font:400 2.4cqw/1.45 system-ui,Segoe UI,sans-serif;color:#334155'><b style='font-weight:700;color:#1f2937'>Volunteers can keep it going</b> <span style='letter-spacing:.12em;color:#15803d;font-size:1.5cqw' title='medium'>●●<span style='opacity:.25'>●</span></span> · one date to staff</span></div><div style='display:flex;gap:1.2cqw;align-items:baseline;margin-top:.7cqw'><span style='color:#b91c1c;font:800 1.7cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'>−</span><span style='font:400 2.4cqw/1.45 system-ui,Segoe UI,sans-serif;color:#334155'><b style='font-weight:700;color:#1f2937'>Safety first</b> <span style='letter-spacing:.12em;color:#b91c1c;font-size:1.5cqw' title='high'>●●●<span style='opacity:.25'></span></span> · set up each time</span></div></div><div style='margin-bottom:2.6cqw;padding:2cqw 2.4cqw;border-radius:1.2cqw;background:#F4FBF9;border:1px solid #B2DBD3'><div style='display:flex;justify-content:space-between;gap:2cqw;align-items:baseline'><div style='font:700 3.1cqw/1.2 system-ui,Segoe UI,sans-serif;color:#1f2937'>B · Weekly workshop slot</div><div style='flex:0 0 auto;font:600 2.1cqw/1.4 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b;white-space:nowrap'><span style='color:#15803d'>1 for</span> · <span style='color:#b91c1c'>1 against</span></div></div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Two hours each week in a shared workshop.</div><div style='display:flex;gap:1.2cqw;align-items:baseline;margin-top:.7cqw'><span style='color:#15803d;font:800 1.7cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'>+</span><span style='font:400 2.4cqw/1.45 system-ui,Segoe UI,sans-serif;color:#334155'><b style='font-weight:700;color:#1f2937'>Safety first</b> <span style='letter-spacing:.12em;color:#15803d;font-size:1.5cqw' title='high'>●●●<span style='opacity:.25'></span></span> · same bench each time</span></div><div style='display:flex;gap:1.2cqw;align-items:baseline;margin-top:.7cqw'><span style='color:#b91c1c;font:800 1.7cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'>−</span><span style='font:400 2.4cqw/1.45 system-ui,Segoe UI,sans-serif;color:#334155'><b style='font-weight:700;color:#1f2937'>Volunteers can keep it going</b> <span style='letter-spacing:.12em;color:#b91c1c;font-size:1.5cqw' title='medium'>●●<span style='opacity:.25'>●</span></span> · every week</span></div></div><div style='margin-bottom:2.6cqw;padding:2cqw 2.4cqw;border-radius:1.2cqw;background:#F4FBF9;border:1px solid #B2DBD3'><div style='display:flex;justify-content:space-between;gap:2cqw;align-items:baseline'><div style='font:700 3.1cqw/1.2 system-ui,Segoe UI,sans-serif;color:#1f2937'>C · Market lending table</div><div style='flex:0 0 auto;font:600 2.1cqw/1.4 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b;white-space:nowrap'><span style='color:#15803d'>1 for</span> · <span style='color:#b91c1c'>1 against</span></div></div><div style='font:400 1.7cqw/1.55 system-ui,Segoe UI,sans-serif;color:#334155;margin-top:.4cqw'>Lend repair tools from a table at the weekend market.</div><div style='display:flex;gap:1.2cqw;align-items:baseline;margin-top:.7cqw'><span style='color:#15803d;font:800 1.7cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'>+</span><span style='font:400 2.4cqw/1.45 system-ui,Segoe UI,sans-serif;color:#334155'><b style='font-weight:700;color:#1f2937'>Keep entry free</b> <span style='letter-spacing:.12em;color:#15803d;font-size:1.5cqw' title='high'>●●●<span style='opacity:.25'></span></span> · lending is free</span></div><div style='display:flex;gap:1.2cqw;align-items:baseline;margin-top:.7cqw'><span style='color:#b91c1c;font:800 1.7cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'>−</span><span style='font:400 2.4cqw/1.45 system-ui,Segoe UI,sans-serif;color:#334155'><b style='font-weight:700;color:#1f2937'>Safety first</b> <span style='letter-spacing:.12em;color:#b91c1c;font-size:1.5cqw' title='high'>●●●<span style='opacity:.25'></span></span> · hard to supervise</span></div></div><div style='font:700 2cqw/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#345B9E;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(30,64,175,.35)'>Where this landed</div><div style='font:italic 2.6cqw/1.45 system-ui,Segoe UI,sans-serif;color:#64748b'>Still open: no option has been chosen.</div></div></div>"
+        },
+        "memo": "The Detail: the decision as a short memo, written from the cards. The Method writes it, so edit the cards and not this.",
+        "link": "",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793398054115,
+          "reason": "node-drag"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-summary",
+      "type": "face",
+      "label": "Decision card",
+      "position": {
+        "x": -370,
+        "y": -1600
+      },
+      "width": 420,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "sequence-in"
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "portId": "sequence-out"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.summary"
+        },
+        "semanticLevel": "summary",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;background:#E8EFFC;color:#223B66;border-radius:4cqw;border:.6cqw solid #C0D1EC;border-bottom:1.6cqw solid #223B66;overflow:hidden;font-family:system-ui;display:flex;flex-direction:column;padding:3.5cqw;gap:1.5cqw'><div style='display:flex;align-items:center;gap:3cqw'><div style='width:23cqw;aspect-ratio:1;flex:none'><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"63\" r=\"56\" fill=\"#223B66\"/><circle cx=\"60\" cy=\"59\" r=\"54\" fill=\"#C0D1EC\"/><circle cx=\"60\" cy=\"59\" r=\"47\" fill=\"#345B9E\"/><circle cx=\"60\" cy=\"59\" r=\"43\" fill=\"none\" stroke=\"#F2F7FF\" stroke-opacity=\".45\" stroke-width=\"1.8\"/><path d=\"M60 96V59M60 59 32 31M60 59 88 31M32 46V31H47M73 31H88V46\" fill=\"none\" stroke=\"#F2F7FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"96\" r=\"5\" fill=\"#B9E3F0\"/></svg></div><div style='min-width:0;flex:1'><div style='font:850 5.6cqw/1.1 system-ui;letter-spacing:.1em'>DECISION</div><div style='font:850 11cqw/1.04 system-ui;letter-spacing:-.04em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden'>How do we start?</div></div></div><div style='flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:1.3cqw'><div style='font:700 6.5cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#334155'>3 options · 3 criteria</div><div style='font:700 6.5cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#475569'>Still open</div></div></div></div>"
+        },
+        "memo": "The Summary: the decision as a card. The Method writes it too.",
+        "link": "",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793398061093,
+          "reason": "node-drag"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-glyph",
+      "type": "glyph",
+      "label": "Decision glyph",
+      "position": {
+        "x": 730,
+        "y": -1600
+      },
+      "width": 90,
+      "height": 90,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "glyph": {
+          "kind": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M51 107V65L14 28 27 15 60 48 93 15 106 28 69 65V107Z\" fill=\"white\"/></svg>",
+          "color": "#345B9E"
+        },
+        "view": {
+          "payload": "node.web.glyph"
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793398063950,
+          "reason": "node-drag"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-derive-method",
+      "type": "method",
+      "label": "Derive the decision views",
+      "position": {
+        "x": 1340,
+        "y": -1600
+      },
+      "width": 420,
+      "height": 260,
+      "ports": [
+        {
+          "id": "call",
+          "key": "call",
+          "label": "Call",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180
+        },
+        {
+          "id": "result",
+          "key": "result",
+          "label": "Result",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        },
+        {
+          "id": "invokes",
+          "key": "invokes",
+          "label": "invokes",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180
+        }
+      ],
+      "handles": [
+        {
+          "id": "call",
+          "key": "call",
+          "label": "Call",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180,
+          "portId": "call"
+        },
+        {
+          "id": "result",
+          "key": "result",
+          "label": "Result",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "result"
+        },
+        {
+          "id": "invokes",
+          "key": "invokes",
+          "label": "invokes",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180,
+          "portId": "invokes"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "scriptName": "Derive the decision views",
+        "parameters": [],
+        "source": "// Derives a decision's views from its cards: nothing is typed into a view.\n// It reads the Decision (the card of that type), its Options, the Criteria that matter, the Notes, and the edges between them: `favors` and `counts-against` from a criterion to an option (the label says\n// why), and `chose` from the decision to the option a person picked (the label says why). It writes the Detail (a short memo), the Summary (a card), the Icon (a fork in the road) and the Glyph, and only\n// those, which its declared effects say. It counts what favors and what counts against each option and shows the counts and the weights; it never adds them into a score, and it never picks: a choice is\n// the `chose` edge, drawn by a person. Anything a card marks `check` (\"I am not sure this is right\") is gathered in a notice at the top of the page and on the card.\nconst clean = (value) => String(value ?? '').trim();\nconst esc = (value) => clean(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;').replace(/'/g, '&#39;');\nconst SERIF = 'system-ui,Segoe UI,sans-serif'; const SANS = 'Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'; const MONO = 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';\nconst NAVY = '#345B9E'; const INK = '#1f2937'; const PAPER = '#E8EFFC'; const MUTED = '#64748b'; const AMBER = '#92400e'; const GREEN = '#15803d'; const RED = '#b91c1c'; const GOLD = '#b45309'; const PURPLE = '#7e22ce';\n\nconst nodes = await api.getNodes();\n// The window takes the Detail's shape, holds every node, and its stage (measured, like the stage numbers, in hundredths of the window's width) holds the cards seen when browsing.\nconst fitWindow = ({ shape, stage, cards, all, pad }) => {\n  const box = (list) => ({ l: Math.min(...list.map((n) => n.position.x)), t: Math.min(...list.map((n) => n.position.y)), r: Math.max(...list.map((n) => n.position.x + n.width)), b: Math.max(...list.map((n) => n.position.y + n.height)) });\n  const A = box(all);\n  const C = box(cards.length ? cards : all);\n  const across = 100 - stage.left - stage.right;\n  const down = 100 * shape - stage.top - stage.bottom;\n  const clamp = (value, low, high) => Math.min(high, Math.max(low, value));\n  let w = Math.ceil(Math.max((C.r - C.l + 2 * pad) * 100 / across, (C.b - C.t + 2 * pad) * 100 / down, A.r - A.l, (A.b - A.t) / shape));\n  for (let tries = 0; ; tries += 1) {\n    const h = Math.round(w * shape);\n    const xLow = Math.ceil(Math.max(A.r - w, C.r + pad - w * (100 - stage.right) / 100));\n    const xHigh = Math.floor(Math.min(A.l, C.l - pad - w * stage.left / 100));\n    const yLow = Math.ceil(Math.max(A.b - h, C.b + pad - (h - w * stage.bottom / 100)));\n    const yHigh = Math.floor(Math.min(A.t, C.t - pad - w * stage.top / 100));\n    if ((xLow <= xHigh && yLow <= yHigh) || tries > 800) {\n      return { x: clamp(Math.round((C.l + C.r - w) / 2), xLow, xHigh), y: clamp(Math.round((C.t + C.b) / 2 - w * (stage.top + down / 2) / 100), yLow, yHigh), width: w, height: h };\n    }\n    w = Math.ceil(w * 1.01) + 1;\n  }\n};\n// A graph that borrows this Method from its template declares its own writes. The newer surfaces (the Icon and, where the template did not write one before, the\n// environment) are written only where that declaration names them, so an older graph keeps what it has and is not refused.\nconst declaredHere = (target) => Boolean(target) && nodes.some((method) => method.type === 'method' && (method.data?.effects || []).some((effect) => effect.kind === 'update-node' && (!effect.targets || effect.targets.includes(target.id))));\nconst edges = await api.getEdges();\nconst ofType = (type) => nodes.filter((node) => clean(node.type) === type);\nconst decision = ofType('choice')[0] || null;\nconst nameOf = (node) => clean(node?.data?.title || node?.label) || 'Untitled';\nconst joined = (type, from) => edges.filter((e) => clean(e.type) === type && (!from || e.source === from.id));\nconst byId = (id) => nodes.find((node) => node.id === id);\n\n// the options the decision is between, in the order its edges give; any option no edge reaches follows\nconst allOptions = ofType('option');\nconst listed = joined('has-option', decision).map((e) => byId(e.target)).filter((node) => node && clean(node.type) === 'option');\nconst options = [...new Set([...listed, ...allOptions])];\nconst criteria = ofType('criterion');\nconst notes = ofType('note');\nconst WEIGHTS = { low: 1, medium: 2, high: 3 };\nconst weightOf = (criterion) => WEIGHTS[clean(criterion?.data?.weight).toLowerCase()] || 2;\nconst weightName = (criterion) => ['', 'low', 'medium', 'high'][weightOf(criterion)];\nconst dots = (criterion, colour) => `<span style='letter-spacing:.12em;color:${colour};font-size:1.5cqw' title='${weightName(criterion)}'>${'●'.repeat(weightOf(criterion))}<span style='opacity:.25'>${'●'.repeat(3 - weightOf(criterion))}</span></span>`;\n\n// what counts for and against each option\nconst reasons = (option, type) => joined(type, null).filter((e) => e.target === option.id).map((e) => ({ criterion: byId(e.source), why: clean(e.label) })).filter((r) => r.criterion && clean(r.criterion.type) === 'criterion');\nconst tally = options.map((option) => ({ option, favors: reasons(option, 'favors'), against: reasons(option, 'counts-against') }));\nconst chosenEdge = joined('chose', decision)[0] || null;\nconst chosen = chosenEdge ? byId(chosenEdge.target) : null;\nconst flagged = [decision, ...options, ...criteria, ...notes].filter((node) => node && node.data?.check === true);\n// Here the status follows the chose connection (written at the end), so it never stands on its own.\nconst marked = false;\nconst name = decision ? nameOf(decision) : 'Name the decision';\nconst lead = clean(decision?.data?.body);\nconst standing = chosen ? `Chose ${nameOf(chosen)}` : (marked ? 'Marked decided, no option chosen' : 'Still open');\n\nconst flag = (node) => (node?.data?.check === true ? `<span style='display:inline-block;margin-left:1cqw;padding:.2cqw 1cqw;border-radius:9cqw;background:#fffbeb;border:1px solid #fde68a;color:${AMBER};font:700 1.9cqw/1.4 ${SANS};letter-spacing:.06em;text-transform:uppercase;vertical-align:middle'>to check</span>` : '');\nconst heading = (text) => `<div style='font:700 2cqw/1.2 ${MONO};letter-spacing:.24em;text-transform:uppercase;color:${NAVY};margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(30,64,175,.35)'>${text}</div>`;\nconst para = (text) => (clean(text) ? `<div style='font:400 1.7cqw/1.55 ${SERIF};color:#334155;margin-top:.4cqw'>${esc(text)}</div>` : '');\nconst status = `<span style='display:inline-block;padding:.3cqw 1.4cqw;border-radius:9cqw;font:700 1.3cqw/1.4 ${SANS};letter-spacing:.06em;text-transform:uppercase;vertical-align:middle;${chosen ? `background:${NAVY};color:#fff` : `background:#fff;color:${NAVY};border:1px solid ${NAVY}`}'>${chosen ? 'Decided' : 'Open'}</span>`;\n\nconst reasonLine = (r, colour, mark) => `<div style='display:flex;gap:1.2cqw;align-items:baseline;margin-top:.7cqw'><span style='color:${colour};font:800 1.7cqw/1.3 ${SANS}'>${mark}</span><span style='font:400 2.4cqw/1.45 ${SERIF};color:#334155'><b style='font-weight:700;color:${INK}'>${esc(nameOf(r.criterion))}</b> ${dots(r.criterion, colour)}${r.why ? ` · ${esc(r.why)}` : ''}${flag(r.criterion)}</span></div>`;\nconst optionBlock = ({ option, favors, against }) => `<div style='margin-bottom:2.6cqw;padding:2cqw 2.4cqw;border-radius:1.2cqw;background:#F4FBF9;border:${option === chosen ? `.3cqw solid ${GOLD}` : '1px solid #B2DBD3'}'>`\n  + `<div style='display:flex;justify-content:space-between;gap:2cqw;align-items:baseline'><div style='font:700 3.1cqw/1.2 ${SERIF};color:${INK}'>${esc(nameOf(option))}${option === chosen ? `<span style='margin-left:1.4cqw;color:${GOLD};font:800 1.3cqw/1 ${SANS};letter-spacing:.1em;text-transform:uppercase'>chosen</span>` : ''}${flag(option)}</div>`\n  + `<div style='flex:0 0 auto;font:600 2.1cqw/1.4 ${SANS};color:${MUTED};white-space:nowrap'><span style='color:${GREEN}'>${favors.length} for</span> · <span style='color:${RED}'>${against.length} against</span></div></div>`\n  + para(option.data?.body)\n  + favors.map((r) => reasonLine(r, GREEN, '+')).join('') + against.map((r) => reasonLine(r, RED, '−')).join('')\n  + (!favors.length && !against.length ? `<div style='font:italic 2.2cqw/1.4 ${SERIF};color:${MUTED};margin-top:.8cqw'>Nothing yet counts for or against this one.</div>` : '')\n  + `</div>`;\n\nconst notice = flagged.length\n  ? `<div style='margin-top:2.6cqw;padding:1.4cqw 2cqw;border-radius:1.2cqw;background:#fffbeb;border:1px solid #fde68a;color:${AMBER};font:600 2.2cqw/1.4 ${SANS}'>${flagged.length} ${flagged.length === 1 ? 'thing' : 'things'} to check: ${flagged.map((node) => esc(nameOf(node))).join(', ')}</div>`\n  : '';\nconst landed = chosen\n  ? `<div style='padding:2.2cqw 2.6cqw;border-radius:1.2cqw;background:#fff;border:.3cqw solid ${GOLD}'><div style='font:700 3.4cqw/1.3 ${SERIF};color:${INK}'>${esc(nameOf(chosen))}</div>${chosenEdge.label ? `<div style='font:italic 2.6cqw/1.45 ${SERIF};color:#334155;margin-top:.8cqw'>${esc(chosenEdge.label)}</div>` : ''}</div>`\n  : `<div style='font:italic 2.6cqw/1.45 ${SERIF};color:${MUTED}'>${marked ? 'Marked decided, but no option has been chosen.' : 'Still open: no option has been chosen.'}</div>`;\n\nconst detail = `<div style='container-type:inline-size;width:100%;height:100%;overflow:auto;background:${PAPER};font-family:${SERIF};color:${INK}'>`\n  + `<div style='box-sizing:border-box;min-height:100%;padding:4.4cqw 5cqw 5cqw;border-top:1.2cqw solid #345B9E'>`\n  + `<div style='font:700 2cqw/1.2 ${MONO};letter-spacing:.3em;text-transform:uppercase;color:${NAVY}'>Decision ${status}</div>`\n  + `<div style='font:700 7cqw/1.05 ${SERIF};margin:1.4cqw 0 .8cqw;color:${INK}'>${esc(name)}</div>`\n  + (lead ? `<div style='font:400 3cqw/1.4 ${SERIF};color:#334155;margin-top:2cqw;max-width:84cqw'>${esc(lead)}</div>` : '')\n  + notice\n  + (notes.length ? heading('Worth knowing') + notes.map((note) => `<div style='margin-bottom:1.6cqw'><div style='font:700 2.8cqw/1.3 ${SERIF};color:${INK}'>${esc(nameOf(note))}${flag(note)}</div>${para(note.data?.body)}</div>`).join('') : '')\n  + (criteria.length ? heading('What matters') + criteria.map((c) => `<div style='margin-bottom:1.8cqw'><div style='font:700 2.8cqw/1.3 ${SERIF};color:${INK}'>${esc(nameOf(c))} ${dots(c, PURPLE)}${flag(c)}</div>${para(c.data?.body)}</div>`).join('') : '')\n  + (options.length ? heading('The options') + tally.map(optionBlock).join('') : '')\n  + heading('Where this landed') + landed\n  + `</div></div>`;\n\nconst fork = (size, colour) => `<svg viewBox='0 0 64 64' style='width:${size};height:${size};display:block' aria-hidden='true'><g fill='none' stroke='${colour}' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 56V36'/><path d='M32 36L14 16'/><path d='M32 36L50 16'/><path d='M14 28V16H26'/><path d='M38 16H50V28'/></g></svg>`;\nconst counts = `${options.length} ${options.length === 1 ? 'option' : 'options'} · ${criteria.length} ${criteria.length === 1 ? 'criterion' : 'criteria'}`;\n// The Summary is seen small, so it is the kind with its mark, the name, and two lines of facts: everything 6cqw or more and bold (scripts/library/auditSummaryType.mjs measures this).\n// The kind, the name and the mark never shrink; the facts give way when the tile is short. A name past 12 characters is set smaller, but never under 9cqw, and is cut at two lines.\nconst nameChars = [...String(name)].length;\nconst nameSize = nameChars <= 12 ? 14 : nameChars <= 24 ? 11 : 9;\nconst fact = (text, colour = '#334155') => `<div style='font:700 6.5cqw/1.2 ${SANS};color:${colour}'>${text}</div>`;\nconst pill = (text) => `<div style='align-self:flex-start;padding:.8cqw 2.4cqw;border-radius:9cqw;background:#fffbeb;border:1px solid #fde68a;color:#92400e;font:700 6cqw/1.3 ${SANS};letter-spacing:.04em;text-transform:uppercase'>${text}</div>`;\nconst summary = `<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;background:#E8EFFC;color:#223B66;border-radius:4cqw;border:.6cqw solid #C0D1EC;border-bottom:1.6cqw solid #223B66;overflow:hidden;font-family:system-ui;display:flex;flex-direction:column;padding:3.5cqw;gap:1.5cqw'><div style='display:flex;align-items:center;gap:3cqw'><div style='width:23cqw;aspect-ratio:1;flex:none'><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"63\" r=\"56\" fill=\"#223B66\"/><circle cx=\"60\" cy=\"59\" r=\"54\" fill=\"#C0D1EC\"/><circle cx=\"60\" cy=\"59\" r=\"47\" fill=\"#345B9E\"/><circle cx=\"60\" cy=\"59\" r=\"43\" fill=\"none\" stroke=\"#F2F7FF\" stroke-opacity=\".45\" stroke-width=\"1.8\"/><path d=\"M60 96V59M60 59 32 31M60 59 88 31M32 46V31H47M73 31H88V46\" fill=\"none\" stroke=\"#F2F7FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"96\" r=\"5\" fill=\"#B9E3F0\"/></svg></div><div style='min-width:0;flex:1'><div style='font:850 5.6cqw/1.1 system-ui;letter-spacing:.1em'>DECISION</div><div style='font:850 ${nameSize}cqw/1.04 system-ui;letter-spacing:-.04em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden'>${esc(name)}</div></div></div><div style='flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:1.3cqw'>${fact(counts)}${fact(esc(standing),chosen?'#245A55':'#475569')}${flagged.length?pill(flagged.length+' to check'):''}</div></div></div>`;\nconst icon = `<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;height:100%;background:#E8EFFC;color:#223B66;border-radius:4cqw;border:.6cqw solid #C0D1EC;border-bottom:1.6cqw solid #223B66;font-family:system-ui;display:flex;flex-direction:column;overflow:hidden;padding:3.5cqw'><div style='display:flex;gap:3cqw;align-items:center;flex:1;min-height:0'><div style='width:36cqw;aspect-ratio:1;flex:none'><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"63\" r=\"56\" fill=\"#223B66\"/><circle cx=\"60\" cy=\"59\" r=\"54\" fill=\"#C0D1EC\"/><circle cx=\"60\" cy=\"59\" r=\"47\" fill=\"#345B9E\"/><circle cx=\"60\" cy=\"59\" r=\"43\" fill=\"none\" stroke=\"#F2F7FF\" stroke-opacity=\".45\" stroke-width=\"1.8\"/><path d=\"M60 96V59M60 59 32 31M60 59 88 31M32 46V31H47M73 31H88V46\" fill=\"none\" stroke=\"#F2F7FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"96\" r=\"5\" fill=\"#B9E3F0\"/></svg></div><div style='min-width:0;flex:1'><div style='font:850 4cqw/1.2 system-ui;letter-spacing:.12em'>DECISION</div><div style='font:850 8.2cqw/1.04 system-ui;letter-spacing:-.04em;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden'>${esc(name)}</div></div></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #C0D1EC;padding-top:1.4cqw;font:750 3.7cqw/1.2 system-ui'><span style='min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'>${esc(standing)}</span><span style='flex:none;color:#76501D'>${flagged.length?flagged.length+' to check':''}</span></div></div></div>`;\n\nconst faces = nodes.filter((node) => clean(node.type) === 'face');\nconst faceFor = (level) => faces.find((node) => clean(node.data?.semanticLevel) === level);\nconst glyph = nodes.find((node) => clean(node.type) === 'glyph');\nfor (const [level, html] of [['detail', detail], ['summary', summary], ['icon', icon]]) {\n  const target = faceFor(level);\n  if (target && (level !== 'icon' || declaredHere(target))) await api.updateView(target.id, { content: { kind: 'html', value: html } });\n}\nif (glyph) await api.updateNode(glyph.id, { data: { ...glyph.data, glyph: {\"kind\":\"svg\",\"value\":\"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" viewBox=\\\"4 4 112 112\\\"><path d=\\\"M51 107V65L14 28 27 15 60 48 93 15 106 28 69 65V107Z\\\" fill=\\\"white\\\"/></svg>\",\"color\":\"#345B9E\"} } });\n// The chamber displays the deliberation, never computes a winner.\nconst root=nodes.find(n=>clean(n.type)==='root'), env=faces.find(n=>clean(n.data?.view?.payload)==='node.web.environment');\nconst visible=nodes.filter(n=>n.position && n.visible!==false && !['root','face','glyph','import','export','method','script'].includes(clean(n.type)));\nif(root&&declaredHere(root)&&declaredHere(env)&&visible.length){\n const l=Math.min(...visible.map(n=>n.position.x)),rr=Math.max(...visible.map(n=>n.position.x+n.width)),t=Math.min(...visible.map(n=>n.position.y)),bb=Math.max(...visible.map(n=>n.position.y+n.height));\n const detailNode = nodes.find((node) => clean(node.type) === 'face' && clean(node.data?.semanticLevel) === 'detail');\n const ratio = detailNode?.width && detailNode?.height ? detailNode.height / detailNode.width : 2 / 3, header = 24, footer = 8, pad = 85;\n const stageH = ratio * 100 - header - footer;\n const { x, y, width: w, height: h } = fitWindow({ shape: ratio, stage: { left: 4, right: 4, top: header, bottom: footer }, cards: visible, all: nodes.filter((node) => node.position), pad });\n const page=`<div style='container-type:inline-size;width:100%;height:100%'><div style='position:relative;box-sizing:border-box;width:100%;height:100%;background:#1C2B45;color:#F2F7FF;font-family:system-ui;overflow:hidden'><div style='position:absolute;inset:0;background:linear-gradient(135deg,#344F75,#203450 54%,#16253D)'></div><div style='position:absolute;left:4cqw;right:4cqw;top:2.7cqw;border-top:.45cqw solid #C0D1EC;padding-top:1.1cqw;font:800 1.9cqw/1.2 system-ui;letter-spacing:.16em;color:#C0D1EC'>DECISION / THE COUNCIL CHAMBER</div><div style='position:absolute;left:4cqw;right:24cqw;top:6.8cqw;font:850 ${name.length>34?5:name.length>20?6.4:8}cqw/1.05 system-ui;letter-spacing:-.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis'>${esc(name)}</div><div style='position:absolute;left:4cqw;right:25cqw;top:16cqw;font:600 2.4cqw/1.2 system-ui;color:#D8E5F8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'>${esc(lead||'Compare the alternatives. Make the choice explicit.')}</div><div style='position:absolute;left:4cqw;right:24cqw;top:20cqw;font:800 2cqw/1.2 system-ui;color:#B9E3F0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis'>${esc(standing)} · ${esc(counts)} · ${flagged.length} to check</div><div style='position:absolute;right:4cqw;top:3.5cqw;width:18cqw;height:18cqw'><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"63\" r=\"56\" fill=\"#223B66\"/><circle cx=\"60\" cy=\"59\" r=\"54\" fill=\"#C0D1EC\"/><circle cx=\"60\" cy=\"59\" r=\"47\" fill=\"#345B9E\"/><circle cx=\"60\" cy=\"59\" r=\"43\" fill=\"none\" stroke=\"#F2F7FF\" stroke-opacity=\".45\" stroke-width=\"1.8\"/><path d=\"M60 96V59M60 59 32 31M60 59 88 31M32 46V31H47M73 31H88V46\" fill=\"none\" stroke=\"#F2F7FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"96\" r=\"5\" fill=\"#B9E3F0\"/></svg></div><div style='position:absolute;left:4cqw;top:24cqw;width:92cqw;height:${stageH}cqw;box-sizing:border-box;border:.3cqw solid #91ABC9;border-radius:1cqw;background:#1D2F49;background-image:linear-gradient(#C0D1EC16 .08cqw,transparent .08cqw),linear-gradient(90deg,#C0D1EC16 .08cqw,transparent .08cqw);background-size:3cqw 3cqw'></div><div style='position:absolute;left:4cqw;right:4cqw;bottom:2.6cqw;border-top:.3cqw solid #C0D1EC;padding-top:1cqw;font:750 1.8cqw/1.2 system-ui;color:#C0D1EC;display:flex;justify-content:space-between;gap:2cqw'><span>CONSIDER / WEIGH / CHOOSE</span><span>${notes.length} context note${notes.length===1?'':'s'} · ${chosen?'Choice recorded':'No choice recorded'}</span></div></div></div>`;\n await api.updateView(env.id,{content:{kind:'html',value:page},view:{...env.data.view,fit:'window',stage:{left:4,right:4,top:header,bottom:footer}}});\n await api.updateNode(root.id,{data:{...root.data,membrane:{...root.data.membrane,bounds:{x,y,width:w,height:h}}}});\n}\n// The question card says Decided while a choice is drawn and Open when it is not. It is written only when it differs, so the change this makes settles at once.\nif (decision && declaredHere(decision)) {\n  const where = chosen ? 'decided' : 'open';\n  if (clean(decision.data?.status) !== where) await api.updateNode(decision.id, { data: { ...decision.data, status: where } });\n}\nreturn { name, options: options.length, criteria: criteria.length, notes: notes.length, chosen: chosen ? nameOf(chosen) : null, toCheck: flagged.length };\n",
+        "effects": [
+          {
+            "kind": "update-node",
+            "targets": [
+              "twilite-repair-cafe-wall-declaration",
+              "twilite-repair-cafe-wall-detail",
+              "twilite-repair-cafe-wall-summary",
+              "twilite-repair-cafe-wall-glyph",
+              "twilite-repair-cafe-wall-environment",
+              "twilite-repair-cafe-wall-icon",
+              "twilite-repair-cafe-wall-subject"
+            ]
+          }
+        ],
+        "allowMutations": true,
+        "dryRun": false,
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-environment",
+      "type": "face",
+      "label": "Decision environment",
+      "position": {
+        "x": 870,
+        "y": -1600
+      },
+      "width": 400,
+      "height": 240,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.environment",
+          "fit": "window",
+          "stage": {
+            "left": 4,
+            "right": 4,
+            "top": 24,
+            "bottom": 8
+          }
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='position:relative;box-sizing:border-box;width:100%;height:100%;background:#1C2B45;color:#F2F7FF;font-family:system-ui;overflow:hidden'><div style='position:absolute;inset:0;background:linear-gradient(135deg,#344F75,#203450 54%,#16253D)'></div><div style='position:absolute;left:4cqw;right:4cqw;top:2.7cqw;border-top:.45cqw solid #C0D1EC;padding-top:1.1cqw;font:800 1.9cqw/1.2 system-ui;letter-spacing:.16em;color:#C0D1EC'>DECISION / THE COUNCIL CHAMBER</div><div style='position:absolute;left:4cqw;right:24cqw;top:6.8cqw;font:850 8cqw/1.05 system-ui;letter-spacing:-.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis'>How do we start?</div><div style='position:absolute;left:4cqw;right:25cqw;top:16cqw;font:600 2.4cqw/1.2 system-ui;color:#D8E5F8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'>How should our neighborhood repair café start?</div><div style='position:absolute;left:4cqw;right:24cqw;top:20cqw;font:800 2cqw/1.2 system-ui;color:#B9E3F0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis'>Still open · 3 options · 3 criteria · 0 to check</div><div style='position:absolute;right:4cqw;top:3.5cqw;width:18cqw;height:18cqw'><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"63\" r=\"56\" fill=\"#223B66\"/><circle cx=\"60\" cy=\"59\" r=\"54\" fill=\"#C0D1EC\"/><circle cx=\"60\" cy=\"59\" r=\"47\" fill=\"#345B9E\"/><circle cx=\"60\" cy=\"59\" r=\"43\" fill=\"none\" stroke=\"#F2F7FF\" stroke-opacity=\".45\" stroke-width=\"1.8\"/><path d=\"M60 96V59M60 59 32 31M60 59 88 31M32 46V31H47M73 31H88V46\" fill=\"none\" stroke=\"#F2F7FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"96\" r=\"5\" fill=\"#B9E3F0\"/></svg></div><div style='position:absolute;left:4cqw;top:24cqw;width:92cqw;height:34.71052631578948cqw;box-sizing:border-box;border:.3cqw solid #91ABC9;border-radius:1cqw;background:#1D2F49;background-image:linear-gradient(#C0D1EC16 .08cqw,transparent .08cqw),linear-gradient(90deg,#C0D1EC16 .08cqw,transparent .08cqw);background-size:3cqw 3cqw'></div><div style='position:absolute;left:4cqw;right:4cqw;bottom:2.6cqw;border-top:.3cqw solid #C0D1EC;padding-top:1cqw;font:750 1.8cqw/1.2 system-ui;color:#C0D1EC;display:flex;justify-content:space-between;gap:2cqw'><span>CONSIDER / WEIGH / CHOOSE</span><span>7 context notes · No choice recorded</span></div></div></div>"
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793398070702,
+          "reason": "node-drag"
+        },
+        "memo": "The environment: a ruled page with a stage for the cards. The stage follows the window."
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-icon",
+      "type": "face",
+      "label": "Decision icon",
+      "position": {
+        "x": 250,
+        "y": -1600
+      },
+      "width": 180,
+      "height": 120,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "sequence-in"
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "portId": "sequence-out"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.icon"
+        },
+        "semanticLevel": "icon",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;height:100%;background:#E8EFFC;color:#223B66;border-radius:4cqw;border:.6cqw solid #C0D1EC;border-bottom:1.6cqw solid #223B66;font-family:system-ui;display:flex;flex-direction:column;overflow:hidden;padding:3.5cqw'><div style='display:flex;gap:3cqw;align-items:center;flex:1;min-height:0'><div style='width:36cqw;aspect-ratio:1;flex:none'><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100%\" height=\"100%\" viewBox=\"0 0 120 120\"><circle cx=\"60\" cy=\"63\" r=\"56\" fill=\"#223B66\"/><circle cx=\"60\" cy=\"59\" r=\"54\" fill=\"#C0D1EC\"/><circle cx=\"60\" cy=\"59\" r=\"47\" fill=\"#345B9E\"/><circle cx=\"60\" cy=\"59\" r=\"43\" fill=\"none\" stroke=\"#F2F7FF\" stroke-opacity=\".45\" stroke-width=\"1.8\"/><path d=\"M60 96V59M60 59 32 31M60 59 88 31M32 46V31H47M73 31H88V46\" fill=\"none\" stroke=\"#F2F7FF\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"96\" r=\"5\" fill=\"#B9E3F0\"/></svg></div><div style='min-width:0;flex:1'><div style='font:850 4cqw/1.2 system-ui;letter-spacing:.12em'>DECISION</div><div style='font:850 8.2cqw/1.04 system-ui;letter-spacing:-.04em;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden'>How do we start?</div></div></div><div style='display:flex;justify-content:space-between;align-items:center;border-top:1px solid #C0D1EC;padding-top:1.4cqw;font:750 3.7cqw/1.2 system-ui'><span style='min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap'>Still open</span><span style='flex:none;color:#76501D'></span></div></div></div>"
+        },
+        "memo": "The Icon: a fork in the road, for when the decision is seen smaller than a card. The Method writes it.",
+        "link": "",
+        "reason": "A decision is recognised by its shape, a way that divides: at the size where a card has no room for words, a fork says \"a choice\" at once, and a glyph alone is only a mark."
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-bridge-choice",
+      "type": "import",
+      "label": "Choice Class",
+      "position": {
+        "x": -1100,
+        "y": -447
+      },
+      "width": 320,
+      "height": 140,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 270,
+          "position": {
+            "side": "top",
+            "offset": 0.2
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "root"
+        }
+      ],
+      "visible": false,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793397948589,
+          "reason": "node-drag"
+        },
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/decision/choice.node-class.node",
+          "resourceKind": "node-class",
+          "key": "choice",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-bridge-option",
+      "type": "import",
+      "label": "Option Class",
+      "position": {
+        "x": -1100,
+        "y": -267
+      },
+      "width": 320,
+      "height": 140,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 270,
+          "position": {
+            "side": "top",
+            "offset": 0.2
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "root"
+        }
+      ],
+      "visible": false,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793397948589,
+          "reason": "node-drag"
+        },
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/decision/option.node-class.node",
+          "resourceKind": "node-class",
+          "key": "option",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-bridge-criterion",
+      "type": "import",
+      "label": "Criterion Class",
+      "position": {
+        "x": -1100,
+        "y": -87
+      },
+      "width": 320,
+      "height": 140,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 270,
+          "position": {
+            "side": "top",
+            "offset": 0.2
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "root"
+        }
+      ],
+      "visible": false,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793397948589,
+          "reason": "node-drag"
+        },
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/decision/criterion.node-class.node",
+          "resourceKind": "node-class",
+          "key": "criterion",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-bridge-note",
+      "type": "import",
+      "label": "Note Class",
+      "position": {
+        "x": -1100,
+        "y": 93
+      },
+      "width": 320,
+      "height": 140,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 270,
+          "position": {
+            "side": "top",
+            "offset": 0.2
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "root"
+        }
+      ],
+      "visible": false,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1793397948589,
+          "reason": "node-drag"
+        },
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+          "resourceKind": "node-class",
+          "key": "note",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-subject",
+      "type": "choice",
+      "label": "How do we start?",
+      "position": {
+        "x": 1155,
+        "y": -600
+      },
+      "width": 620,
+      "height": 330,
+      "ports": [
+        {
+          "id": "has-option",
+          "key": "has-option",
+          "label": "has-option",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 60,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        },
+        {
+          "id": "chose",
+          "key": "chose",
+          "label": "chose",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 120,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        },
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighs",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "criterion"
+            ]
+          }
+        },
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "has-note",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 20,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "note"
+            ]
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-option",
+          "key": "has-option",
+          "label": "has-option",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 60,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "has-option"
+        },
+        {
+          "id": "chose",
+          "key": "chose",
+          "label": "chose",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 120,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "chose"
+        },
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighs",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "criterion"
+            ]
+          },
+          "portId": "weighs"
+        },
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "has-note",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 20,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "note"
+            ]
+          },
+          "portId": "has-note"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-subject"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/choice.node-class.node",
+        "title": "How do we start?",
+        "body": "How should our neighborhood repair café start?",
+        "status": "open",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M51 107V65L14 28 27 15 60 48 93 15 106 28 69 65V107Z\" fill=\"white\"/></svg>",
+            "color": "#345B9E"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-criterion-first",
+      "type": "criterion",
+      "label": "Volunteers can keep it going",
+      "position": {
+        "x": 400,
+        "y": 640
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighed-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "favors",
+          "key": "favors",
+          "label": "favors",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "favors"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        },
+        {
+          "id": "counts-against",
+          "key": "counts-against",
+          "label": "counts-against",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 295,
+          "allowedEdgeTypes": [
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "counts-against"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighed-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true
+          },
+          "portId": "weighs"
+        },
+        {
+          "id": "favors",
+          "key": "favors",
+          "label": "favors",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "favors"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "favors"
+        },
+        {
+          "id": "counts-against",
+          "key": "counts-against",
+          "label": "counts-against",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 295,
+          "allowedEdgeTypes": [
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "counts-against"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "counts-against"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-criterion-first"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/criterion.node-class.node",
+        "title": "Volunteers can keep it going",
+        "body": "A small group can manage it without burning out.",
+        "weight": "medium",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M54 12H66V96H93V108H27V96H54ZM12 31H108V42H12ZM28 42 6 79H50ZM92 42 70 79H114Z\" fill=\"white\"/></svg>",
+            "color": "#7666A6"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-option-first",
+      "type": "option",
+      "label": "A · Monthly pop-up",
+      "position": {
+        "x": 400,
+        "y": -80
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "considered",
+          "key": "considered",
+          "label": "option-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "weighed-by",
+          "key": "weighed-by",
+          "label": "weighed-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "favors",
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors",
+              "counts-against"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "chosen-by",
+          "key": "chosen-by",
+          "label": "chosen-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 290,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "considered",
+          "key": "considered",
+          "label": "option-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true
+          },
+          "portId": "considered"
+        },
+        {
+          "id": "weighed-by",
+          "key": "weighed-by",
+          "label": "weighed-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "favors",
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors",
+              "counts-against"
+            ],
+            "repeatable": true
+          },
+          "portId": "weighed-by"
+        },
+        {
+          "id": "chosen-by",
+          "key": "chosen-by",
+          "label": "chosen-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 290,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true
+          },
+          "portId": "chosen-by"
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "led-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-option-first"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/option.node-class.node",
+        "title": "A · Monthly pop-up",
+        "body": "One afternoon a month in a borrowed library room.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><circle cx=\"24\" cy=\"91\" r=\"12\" fill=\"white\"/><path d=\"M35 91H53Q77 91 77 67V38H99M85 18 106 38 85 58\" fill=\"none\" stroke=\"white\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+            "color": "#438B84"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-option-second",
+      "type": "option",
+      "label": "B · Weekly workshop slot",
+      "position": {
+        "x": 1200,
+        "y": -80
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "considered",
+          "key": "considered",
+          "label": "option-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "weighed-by",
+          "key": "weighed-by",
+          "label": "weighed-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "favors",
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors",
+              "counts-against"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "chosen-by",
+          "key": "chosen-by",
+          "label": "chosen-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 300,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 245,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "considered",
+          "key": "considered",
+          "label": "option-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true
+          },
+          "portId": "considered"
+        },
+        {
+          "id": "weighed-by",
+          "key": "weighed-by",
+          "label": "weighed-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "favors",
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors",
+              "counts-against"
+            ],
+            "repeatable": true
+          },
+          "portId": "weighed-by"
+        },
+        {
+          "id": "chosen-by",
+          "key": "chosen-by",
+          "label": "chosen-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 300,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true
+          },
+          "portId": "chosen-by"
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 245,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "led-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-option-second"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/option.node-class.node",
+        "title": "B · Weekly workshop slot",
+        "body": "Two hours each week in a shared workshop.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><circle cx=\"24\" cy=\"91\" r=\"12\" fill=\"white\"/><path d=\"M35 91H53Q77 91 77 67V38H99M85 18 106 38 85 58\" fill=\"none\" stroke=\"white\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+            "color": "#438B84"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-option-third",
+      "type": "option",
+      "label": "C · Market lending table",
+      "position": {
+        "x": 2000,
+        "y": -80
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "considered",
+          "key": "considered",
+          "label": "option-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "weighed-by",
+          "key": "weighed-by",
+          "label": "weighed-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "favors",
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors",
+              "counts-against"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "chosen-by",
+          "key": "chosen-by",
+          "label": "chosen-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 300,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "considered",
+          "key": "considered",
+          "label": "option-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "has-option"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-option"
+            ],
+            "repeatable": true
+          },
+          "portId": "considered"
+        },
+        {
+          "id": "weighed-by",
+          "key": "weighed-by",
+          "label": "weighed-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "favors",
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors",
+              "counts-against"
+            ],
+            "repeatable": true
+          },
+          "portId": "weighed-by"
+        },
+        {
+          "id": "chosen-by",
+          "key": "chosen-by",
+          "label": "chosen-by",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 300,
+          "allowedEdgeTypes": [
+            "chose"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "chose"
+            ],
+            "repeatable": true
+          },
+          "portId": "chosen-by"
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "led-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-option-third"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/option.node-class.node",
+        "title": "C · Market lending table",
+        "body": "Lend repair tools from a table at the weekend market.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><circle cx=\"24\" cy=\"91\" r=\"12\" fill=\"white\"/><path d=\"M35 91H53Q77 91 77 67V38H99M85 18 106 38 85 58\" fill=\"none\" stroke=\"white\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+            "color": "#438B84"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-criterion-second",
+      "type": "criterion",
+      "label": "Safety first",
+      "position": {
+        "x": 1200,
+        "y": 640
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighed-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "favors",
+          "key": "favors",
+          "label": "favors",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "favors"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        },
+        {
+          "id": "counts-against",
+          "key": "counts-against",
+          "label": "counts-against",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 295,
+          "allowedEdgeTypes": [
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "counts-against"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighed-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true
+          },
+          "portId": "weighs"
+        },
+        {
+          "id": "favors",
+          "key": "favors",
+          "label": "favors",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "favors"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "favors"
+        },
+        {
+          "id": "counts-against",
+          "key": "counts-against",
+          "label": "counts-against",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 295,
+          "allowedEdgeTypes": [
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "counts-against"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "counts-against"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-criterion-second"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/criterion.node-class.node",
+        "title": "Safety first",
+        "body": "Tools and repairs can be supervised.",
+        "weight": "high",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M54 12H66V96H93V108H27V96H54ZM12 31H108V42H12ZM28 42 6 79H50ZM92 42 70 79H114Z\" fill=\"white\"/></svg>",
+            "color": "#7666A6"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-criterion-third",
+      "type": "criterion",
+      "label": "Keep entry free",
+      "position": {
+        "x": 2000,
+        "y": 640
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighed-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "favors",
+          "key": "favors",
+          "label": "favors",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "favors"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        },
+        {
+          "id": "counts-against",
+          "key": "counts-against",
+          "label": "counts-against",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "allowedEdgeTypes": [
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "counts-against"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "weighs",
+          "key": "weighs",
+          "label": "weighed-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "weighs"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "weighs"
+            ],
+            "repeatable": true
+          },
+          "portId": "weighs"
+        },
+        {
+          "id": "favors",
+          "key": "favors",
+          "label": "favors",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "favors"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "favors"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "favors"
+        },
+        {
+          "id": "counts-against",
+          "key": "counts-against",
+          "label": "counts-against",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "allowedEdgeTypes": [
+            "counts-against"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "counts-against"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "option"
+            ]
+          },
+          "portId": "counts-against"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-criterion-third"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/criterion.node-class.node",
+        "title": "Keep entry free",
+        "body": "Nobody pays to come in.",
+        "weight": "high",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M54 12H66V96H93V108H27V96H54ZM12 31H108V42H12ZM28 42 6 79H50ZM92 42 70 79H114Z\" fill=\"white\"/></svg>",
+            "color": "#7666A6"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-idea-stations",
+      "type": "note",
+      "label": "Idea · Repair stations",
+      "position": {
+        "x": -400,
+        "y": -80
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          },
+          "portId": "has-note"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-idea-stations"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+        "title": "Idea · Repair stations",
+        "body": "Separate tables for clothes, small appliances and bicycles.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M22 10H76L99 33V110H22ZM35 49H86V57H35ZM35 68H86V76H35ZM35 87H70V95H35Z\" fill=\"white\" fill-rule=\"evenodd\"/></svg>",
+            "color": "#667F98"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-idea-borrow",
+      "type": "note",
+      "label": "Idea · Borrowing list",
+      "position": {
+        "x": 2800,
+        "y": -80
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          },
+          "portId": "has-note"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-idea-borrow"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+        "title": "Idea · Borrowing list",
+        "body": "Neighbors list the tools they would lend.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M22 10H76L99 33V110H22ZM35 49H86V57H35ZM35 68H86V76H35ZM35 87H70V95H35Z\" fill=\"white\" fill-rule=\"evenodd\"/></svg>",
+            "color": "#667F98"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-question",
+      "type": "note",
+      "label": "Question · Who hosts?",
+      "position": {
+        "x": 400,
+        "y": -600
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          },
+          "portId": "has-note"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-question"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+        "title": "Question · Who hosts?",
+        "body": "Is there a workshop with a free evening every week?",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M22 10H76L99 33V110H22ZM35 49H86V57H35ZM35 68H86V76H35ZM35 87H70V95H35Z\" fill=\"white\" fill-rule=\"evenodd\"/></svg>",
+            "color": "#667F98"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-limit",
+      "type": "note",
+      "label": "Limit · No room yet",
+      "position": {
+        "x": -400,
+        "y": 640
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          },
+          "portId": "has-note"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-limit"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+        "title": "Limit · No room yet",
+        "body": "We have no space of our own and no budget for rent.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M22 10H76L99 33V110H22ZM35 49H86V57H35ZM35 68H86V76H35ZM35 87H70V95H35Z\" fill=\"white\" fill-rule=\"evenodd\"/></svg>",
+            "color": "#667F98"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-next",
+      "type": "note",
+      "label": "Next step · One pilot",
+      "position": {
+        "x": 2000,
+        "y": -600
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          },
+          "portId": "has-note"
+        },
+        {
+          "id": "led-to",
+          "key": "led-to",
+          "label": "led-to",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "led-to"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-next"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+        "title": "Next step · One pilot",
+        "body": "Try one pilot afternoon. Note what people bring and who can help.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M22 10H76L99 33V110H22ZM35 49H86V57H35ZM35 68H86V76H35ZM35 87H70V95H35Z\" fill=\"white\" fill-rule=\"evenodd\"/></svg>",
+            "color": "#667F98"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-try",
+      "type": "note",
+      "label": "Your turn · Draw “chose”",
+      "position": {
+        "x": -400,
+        "y": -600
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          },
+          "portId": "has-note"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-try"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+        "title": "Your turn · Draw “chose”",
+        "body": "Press the pencil. Drag from the question’s “chose” dot to one option’s “chosen-by” dot. Missed? Press Undo.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M22 10H76L99 33V110H22ZM35 49H86V57H35ZM35 68H86V76H35ZM35 87H70V95H35Z\" fill=\"white\" fill-rule=\"evenodd\"/></svg>",
+            "color": "#667F98"
+          }
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-yours",
+      "type": "note",
+      "label": "Make it yours",
+      "position": {
+        "x": 2800,
+        "y": -600
+      },
+      "width": 530,
+      "height": 310,
+      "ports": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "has-note",
+          "key": "has-note",
+          "label": "note-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "has-note"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "has-note"
+            ],
+            "repeatable": true
+          },
+          "portId": "has-note"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall",
+          "nodeId": "twilite-repair-cafe-wall-yours"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/decision/note.node-class.node",
+        "title": "Make it yours",
+        "body": "This café is made up. Change the question and cards for your own decision. Saving needs the paid Editor.",
+        "check": false,
+        "presentation": {
+          "glyph": {
+            "kind": "svg",
+            "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><path d=\"M22 10H76L99 33V110H22ZM35 49H86V57H35ZM35 68H86V76H35ZM35 87H70V95H35Z\" fill=\"white\" fill-rule=\"evenodd\"/></svg>",
+            "color": "#667F98"
+          }
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "assemble-updates-summary",
+      "type": "derived-view",
+      "source": "twilite-repair-cafe-wall-derive-method",
+      "target": "twilite-repair-cafe-wall-summary",
+      "sourcePort": "result",
+      "targetPort": "root",
+      "label": "derives",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "assemble-updates-detail",
+      "type": "derived-view",
+      "source": "twilite-repair-cafe-wall-derive-method",
+      "target": "twilite-repair-cafe-wall-detail",
+      "sourcePort": "result",
+      "targetPort": "root",
+      "label": "derives",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-surface",
+      "type": "surface",
+      "source": "twilite-repair-cafe-wall-declaration",
+      "target": "twilite-repair-cafe-wall-detail",
+      "sourcePort": "surfaces",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "surfaceId": "web"
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-detail-summary",
+      "type": "next-face",
+      "source": "twilite-repair-cafe-wall-detail",
+      "target": "twilite-repair-cafe-wall-summary",
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "graph-changed-invokes-assemble",
+      "type": "invokes",
+      "source": "twilite-repair-cafe-wall-declaration",
+      "target": "twilite-repair-cafe-wall-derive-method",
+      "sourcePort": "event:graph.changed",
+      "targetPort": "invokes",
+      "label": "invokes",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/invokes/root.node"
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-derive-updates-glyph",
+      "type": "derived-view",
+      "source": "twilite-repair-cafe-wall-derive-method",
+      "target": "twilite-repair-cafe-wall-glyph",
+      "sourcePort": "result",
+      "targetPort": "root",
+      "label": "derives",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-edge-environment",
+      "type": "environment",
+      "source": "twilite-repair-cafe-wall-declaration",
+      "target": "twilite-repair-cafe-wall-environment",
+      "sourcePort": "environment",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/environment/root.node"
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-summary-icon",
+      "type": "next-face",
+      "source": "twilite-repair-cafe-wall-summary",
+      "target": "twilite-repair-cafe-wall-icon",
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-icon-glyph",
+      "type": "next-face",
+      "source": "twilite-repair-cafe-wall-icon",
+      "target": "twilite-repair-cafe-wall-glyph",
+      "sourcePort": "sequence-out",
+      "targetPort": "root",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-derive-updates-icon",
+      "type": "derived-view",
+      "source": "twilite-repair-cafe-wall-derive-method",
+      "target": "twilite-repair-cafe-wall-icon",
+      "sourcePort": "result",
+      "targetPort": "root",
+      "label": "derives",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-has-a",
+      "type": "has-option",
+      "source": "twilite-repair-cafe-wall-subject",
+      "target": "twilite-repair-cafe-wall-option-first",
+      "sourcePort": "has-option",
+      "targetPort": "considered",
+      "label": "",
+      "showLabel": false,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-has-b",
+      "type": "has-option",
+      "source": "twilite-repair-cafe-wall-subject",
+      "target": "twilite-repair-cafe-wall-option-second",
+      "sourcePort": "has-option",
+      "targetPort": "considered",
+      "label": "",
+      "showLabel": false,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-has-c",
+      "type": "has-option",
+      "source": "twilite-repair-cafe-wall-subject",
+      "target": "twilite-repair-cafe-wall-option-third",
+      "sourcePort": "has-option",
+      "targetPort": "considered",
+      "label": "",
+      "showLabel": false,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-vol-for-a",
+      "type": "favors",
+      "source": "twilite-repair-cafe-wall-criterion-first",
+      "target": "twilite-repair-cafe-wall-option-first",
+      "sourcePort": "favors",
+      "targetPort": "weighed-by",
+      "label": "one date to staff",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-vol-against-b",
+      "type": "counts-against",
+      "source": "twilite-repair-cafe-wall-criterion-first",
+      "target": "twilite-repair-cafe-wall-option-second",
+      "sourcePort": "counts-against",
+      "targetPort": "weighed-by",
+      "label": "every week",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-safe-for-b",
+      "type": "favors",
+      "source": "twilite-repair-cafe-wall-criterion-second",
+      "target": "twilite-repair-cafe-wall-option-second",
+      "sourcePort": "favors",
+      "targetPort": "weighed-by",
+      "label": "same bench each time",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-safe-against-c",
+      "type": "counts-against",
+      "source": "twilite-repair-cafe-wall-criterion-second",
+      "target": "twilite-repair-cafe-wall-option-third",
+      "sourcePort": "counts-against",
+      "targetPort": "weighed-by",
+      "label": "hard to supervise",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-free-for-c",
+      "type": "favors",
+      "source": "twilite-repair-cafe-wall-criterion-third",
+      "target": "twilite-repair-cafe-wall-option-third",
+      "sourcePort": "favors",
+      "targetPort": "weighed-by",
+      "label": "lending is free",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-safe-against-a",
+      "type": "counts-against",
+      "source": "twilite-repair-cafe-wall-criterion-second",
+      "target": "twilite-repair-cafe-wall-option-first",
+      "sourcePort": "counts-against",
+      "targetPort": "weighed-by",
+      "label": "set up each time",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-stations-a",
+      "type": "leads-to",
+      "source": "twilite-repair-cafe-wall-idea-stations",
+      "target": "twilite-repair-cafe-wall-option-first",
+      "sourcePort": "leads-to",
+      "targetPort": "led-to",
+      "label": "try at",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-limit-a",
+      "type": "leads-to",
+      "source": "twilite-repair-cafe-wall-limit",
+      "target": "twilite-repair-cafe-wall-option-first",
+      "sourcePort": "leads-to",
+      "targetPort": "led-to",
+      "label": "points to",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-question-b",
+      "type": "leads-to",
+      "source": "twilite-repair-cafe-wall-question",
+      "target": "twilite-repair-cafe-wall-option-second",
+      "sourcePort": "leads-to",
+      "targetPort": "led-to",
+      "label": "ask first",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-borrow-c",
+      "type": "leads-to",
+      "source": "twilite-repair-cafe-wall-idea-borrow",
+      "target": "twilite-repair-cafe-wall-option-third",
+      "sourcePort": "leads-to",
+      "targetPort": "led-to",
+      "label": "would stock",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-then-pilot",
+      "type": "leads-to",
+      "source": "twilite-repair-cafe-wall-subject",
+      "target": "twilite-repair-cafe-wall-next",
+      "sourcePort": "leads-to",
+      "targetPort": "led-to",
+      "label": "then",
+      "showLabel": true,
+      "style": {},
+      "data": {}
+    }
+  ],
+  "settings": {
+    "theme": null,
+    "backgroundImage": null,
+    "defaultNodeColor": "#1976d2",
+    "defaultEdgeColor": "",
+    "snapToGrid": false,
+    "gridSize": 20,
+    "edgeRouting": "auto",
+    "edgeAvoidNodes": true,
+    "layout": {
+      "mode": "manual",
+      "defaultLayout": "layered",
+      "direction": "DOWN",
+      "edgeLaneGapPx": 10,
+      "serpentine": {
+        "maxPerRow": 6
+      },
+      "cycleFallback": {
+        "enabled": true
+      },
+      "elk": {
+        "algorithm": "fixed",
+        "edgeRouting": "ORTHOGONAL",
+        "portConstraints": "FIXED_SIDE",
+        "nodeSpacing": 120,
+        "layeredEdgeSpacing": 80
+      }
+    },
+    "github": {
+      "repo": "TwiliteLLC/public",
+      "path": "products/twilite/project/repair-cafe-wall/root.node",
+      "branch": "main"
+    }
+  },
+  "scripts": []
+}
