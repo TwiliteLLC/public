@@ -1,0 +1,3084 @@
+{
+  "fileVersion": "1.0",
+  "metadata": {
+    "created": "2026-12-01T16:46:20.998Z",
+    "modified": "2026-12-01T16:46:20.998Z",
+    "tags": [
+      "demo"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "twilite-repair-cafe-guide",
+      "label": "Repair café pilot guide",
+      "type": "root",
+      "position": {
+        "x": -530,
+        "y": 0
+      },
+      "width": 420,
+      "height": 300,
+      "ports": [
+        {
+          "id": "default-view",
+          "key": "default-view",
+          "label": "default view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 165,
+          "role": "default-view",
+          "allowedEdgeTypes": [
+            "default-view"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-view",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          }
+        },
+        {
+          "id": "summary-view",
+          "key": "summary-view",
+          "label": "summary view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 180,
+          "role": "shared-summary",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "shared-summary",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          }
+        },
+        {
+          "id": "icon-view",
+          "key": "icon-view",
+          "label": "icon view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "shared-icon",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "shared-icon",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          }
+        },
+        {
+          "id": "next-face",
+          "key": "next-face",
+          "label": "first view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 150,
+          "role": "next-face",
+          "allowedEdgeTypes": [
+            "next-face"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "next-face",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          }
+        },
+        {
+          "id": "glyph",
+          "key": "glyph",
+          "label": "glyph",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "role": "shared-glyph",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "shared-glyph",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "glyph",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          }
+        },
+        {
+          "id": "surface",
+          "key": "surface",
+          "label": "surface",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 120,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 315,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "graphReference",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 135,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 225,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 45,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0
+        },
+        {
+          "id": "event:graph.changed",
+          "key": "event:graph.changed",
+          "label": "Graph changed",
+          "direction": "output",
+          "dataType": "event",
+          "metadata": {
+            "eventKey": "graph.changed",
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event"
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "default-view",
+          "key": "default-view",
+          "label": "default view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 165,
+          "role": "default-view",
+          "allowedEdgeTypes": [
+            "default-view"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-view",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          },
+          "portId": "default-view"
+        },
+        {
+          "id": "summary-view",
+          "key": "summary-view",
+          "label": "summary view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 180,
+          "role": "shared-summary",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "shared-summary",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          },
+          "portId": "summary-view"
+        },
+        {
+          "id": "icon-view",
+          "key": "icon-view",
+          "label": "icon view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "shared-icon",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "shared-icon",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          },
+          "portId": "icon-view"
+        },
+        {
+          "id": "next-face",
+          "key": "next-face",
+          "label": "first view",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 150,
+          "role": "next-face",
+          "allowedEdgeTypes": [
+            "next-face"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "next-face",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          },
+          "portId": "next-face"
+        },
+        {
+          "id": "glyph",
+          "key": "glyph",
+          "label": "glyph",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 270,
+          "role": "shared-glyph",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "shared-glyph",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "glyph",
+                "targetPort": "root"
+              }
+            ],
+            "legacy": true
+          },
+          "portId": "glyph"
+        },
+        {
+          "id": "surface",
+          "key": "surface",
+          "label": "surface",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 120,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "view",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "surface"
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 315,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "graphReference",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "default-handle"
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 135,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-begin"
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 225,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-end"
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "port"
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "reference"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "ground"
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 45,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "environment"
+        },
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "portId": "surfaces"
+        },
+        {
+          "id": "event:graph.changed",
+          "key": "event:graph.changed",
+          "label": "Graph changed",
+          "direction": "output",
+          "dataType": "event",
+          "metadata": {
+            "eventKey": "graph.changed",
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event"
+          },
+          "portId": "event:graph.changed"
+        }
+      ],
+      "outputs": [
+        {
+          "key": "default-view",
+          "label": "default view",
+          "type": "any"
+        },
+        {
+          "key": "summary-view",
+          "label": "summary view",
+          "type": "any"
+        },
+        {
+          "key": "icon-view",
+          "label": "icon view",
+          "type": "any"
+        },
+        {
+          "key": "next-face",
+          "label": "first view",
+          "type": "any"
+        },
+        {
+          "key": "glyph",
+          "label": "glyph",
+          "type": "any"
+        },
+        {
+          "key": "surface",
+          "label": "surface",
+          "type": "any"
+        },
+        {
+          "key": "default-handle",
+          "label": "default handle",
+          "type": "any"
+        },
+        {
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "type": "any"
+        },
+        {
+          "key": "boundary-end",
+          "label": "boundary end",
+          "type": "any"
+        },
+        {
+          "key": "port",
+          "label": "port",
+          "type": "any"
+        },
+        {
+          "key": "ground",
+          "label": "ground",
+          "type": "any"
+        }
+      ],
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide",
+          "name": "Repair café pilot guide",
+          "version": "1.0.0",
+          "description": "An illustrated guide to a made-up repair café’s pilot afternoon. The article is built from separate cards: change one section and only that part of the article changes. The drawings were made for this demo.",
+          "updatedAt": "2026-12-01T16:46:20.993Z"
+        },
+        "intent": {
+          "kind": "graph",
+          "scope": "mixed"
+        },
+        "glyph": {
+          "kind": "icon",
+          "name": "Hub"
+        },
+        "name": "Declaration",
+        "purpose": "",
+        "document": {
+          "url": "tlz://twilite.zone/products/twilite/project/repair-cafe-guide/root.node"
+        },
+        "events": [
+          {
+            "eventKey": "graph.structure.changed",
+            "label": "Graph structure changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          },
+          {
+            "eventKey": "graph.changed",
+            "label": "Graph changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          }
+        ],
+        "root": {
+          "kind": "graph",
+          "interfaceContract": {
+            "version": 1,
+            "implicitRootPort": true
+          },
+          "defaultSurfaceId": "web",
+          "surfaces": [
+            {
+              "id": "detail",
+              "kind": "view",
+              "payload": "node.web.detail",
+              "viewNodeId": "twilite-repair-cafe-guide-detail"
+            },
+            {
+              "id": "summary",
+              "kind": "view",
+              "payload": "node.web.summary",
+              "viewNodeId": "twilite-repair-cafe-guide-summary"
+            },
+            {
+              "id": "icon",
+              "kind": "view",
+              "payload": "node.web.icon",
+              "viewNodeId": "twilite-repair-cafe-guide-icon"
+            },
+            {
+              "id": "glyph",
+              "kind": "glyph",
+              "payload": "node.web.glyph",
+              "viewNodeId": "twilite-repair-cafe-guide-glyph"
+            }
+          ]
+        },
+        "membrane": {
+          "bounds": {
+            "x": -560,
+            "y": -755,
+            "width": 3160,
+            "height": 2107
+          }
+        },
+        "memo": "The root of the graph. It holds the graph's name and description, says what kind of graph it is, and is where every other part connects. A graph has exactly one."
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-glyph",
+      "label": "Glyph",
+      "type": "glyph",
+      "position": {
+        "x": 2100,
+        "y": 670
+      },
+      "width": 220,
+      "height": 140,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "shared-glyph"
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "shared-glyph"
+          },
+          "portId": "root"
+        }
+      ],
+      "inputs": [
+        {
+          "key": "root",
+          "label": "root",
+          "type": "any"
+        }
+      ],
+      "data": {
+        "glyph": {
+          "kind": "symbol",
+          "value": "O",
+          "color": "#a63129"
+        },
+        "interfaceContract": {
+          "version": 1,
+          "receivesGlyphDefinition": true
+        },
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-glyph"
+        },
+        "memo": "The glyph: the mark that ends the chain of views, for when the graph is seen smallest."
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-page-template",
+      "type": "import",
+      "label": "Page Template (import)",
+      "position": {
+        "x": -530,
+        "y": 600
+      },
+      "width": 320,
+      "height": 140,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 270,
+          "position": {
+            "side": "top",
+            "offset": 0.2
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide"
+        },
+        "memo": "The import that brings in the Page Template: the masthead, section and route classes, and the Method above.",
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/templates/page-template/root.node",
+          "resourceKind": "graph",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update",
+            "execute"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-detail",
+      "type": "face",
+      "label": "The finished article",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "width": 760,
+      "height": 720,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "portId": "sequence-out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.detail",
+          "scroll": "page"
+        },
+        "semanticLevel": "detail",
+        "content": {
+          "kind": "html",
+          "value": "<div style='width:100%;height:100%;overflow:auto;box-sizing:border-box;container-type:inline-size;background:#f4f0e6;font-family:Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#272727'><div style='box-sizing:border-box;max-width:900px;margin:0 auto;padding:0 clamp(20px,5cqw,40px) 64px'><div style='padding-top:32px'><header data-role='masthead'><div style='padding:10px 0;border-top:6px solid #a63129;border-bottom:1px solid #272727;font:800 12px/16px system-ui;letter-spacing:.18em;text-transform:uppercase;color:#a63129'>A MADE-UP NEIGHBORHOOD REPAIR CAFÉ</div><h1 style='margin:40px 0 0;font:850 clamp(36px,9.5cqw,72px)/.98 system-ui,sans-serif;letter-spacing:-.055em;text-wrap:balance;color:#272727'>Our pilot repair afternoon</h1><p style='margin:18px 0 0;max-width:36ch;font:400 clamp(20px,3.6cqw,26px)/1.4 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#514b43'>What to bring, what happens when you come, and how you can help.</p></header></div><div style='padding-top:48px'><section data-role='section'><h2 style='margin:0 0 14px;font:800 12px/16px system-ui;letter-spacing:.18em;text-transform:uppercase;color:#a63129'>What to bring</h2><p style='margin:0 0 14px;max-width:60ch;font:400 19px/1.6 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'>Bring one thing that needs a repair.</p><ul style='margin:0 0 14px;padding-left:22px;max-width:60ch;font:400 18px/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'><li style='margin:0 0 6px'>The broken item</li><li style='margin:0 0 6px'>Any parts that came off it</li><li style='margin:0 0 6px'>Its charger or cable, if it has one</li></ul></section></div><div style='padding-top:48px'><figure data-role='drawing' style='margin:0'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 220' width='100%' role='img' aria-label='Three repair tables: clothes, small appliances and bicycles'><rect width='600' height='220' fill='#efe6d2'/><g transform='translate(0 0)'><rect x='10' y='20' width='180' height='150' rx='14' fill='#fffaf0' stroke='#272727' stroke-width='3'/><path d='M72 52l18-12h20l18 12 20 16-14 18-12-8v42H78V78l-12 8-14-18z' fill='#a63129'/><rect x='34' y='128' width='132' height='10' fill='#272727'/><path d='M48 138v22M152 138v22' stroke='#272727' stroke-width='8'/><text x='100' y='202' text-anchor='middle' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='#272727'>Clothes</text></g><g transform='translate(200 0)'><rect x='10' y='20' width='180' height='150' rx='14' fill='#fffaf0' stroke='#272727' stroke-width='3'/><rect x='62' y='62' width='76' height='54' rx='12' fill='#2f6f7e'/><path d='M80 62V46h40v16M138 90h18v28' fill='none' stroke='#2f6f7e' stroke-width='8'/><rect x='34' y='128' width='132' height='10' fill='#272727'/><path d='M48 138v22M152 138v22' stroke='#272727' stroke-width='8'/><text x='100' y='202' text-anchor='middle' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='#272727'>Small appliances</text></g><g transform='translate(400 0)'><rect x='10' y='20' width='180' height='150' rx='14' fill='#fffaf0' stroke='#272727' stroke-width='3'/><g fill='none' stroke='#8a6d1d' stroke-width='6'><circle cx='66' cy='96' r='24'/><circle cx='138' cy='96' r='24'/><path d='M66 96l26-38h30l16 38H98L82 58M122 58l-24 38M116 48h16'/></g><rect x='34' y='128' width='132' height='10' fill='#272727'/><path d='M48 138v22M152 138v22' stroke='#272727' stroke-width='8'/><text x='100' y='202' text-anchor='middle' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='#272727'>Bicycles</text></g></svg><figcaption style='margin-top:8px;font:400 14px/20px system-ui;color:#514b43'>The repair tables we have in mind</figcaption></figure></div><div style='padding-top:48px'><section data-role='section'><h2 style='margin:0 0 14px;font:800 12px/16px system-ui;letter-spacing:.18em;text-transform:uppercase;color:#a63129'>When you arrive</h2><p style='margin:0 0 14px;max-width:60ch;font:400 19px/1.6 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'>This is the plan for the pilot.</p><ol style='margin:0 0 14px;padding-left:26px;max-width:60ch;font:400 18px/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'><li style='margin:0 0 6px'>Say hello at the welcome table</li><li style='margin:0 0 6px'>Tell us what is wrong</li><li style='margin:0 0 6px'>Look at it together with a volunteer</li><li style='margin:0 0 6px'>Take your item home, fixed or not</li></ol></section></div><div style='padding-top:48px'><figure data-role='drawing' style='margin:0'><svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 180' width='100%' role='img' aria-label='The visit in four steps: say hello, describe the problem, look together, take it home'><rect width='600' height='180' fill='#efe6d2'/><circle cx='75' cy='58' r='34' fill='#a63129'/><text x='75' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>1</text><text x='75' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Say</text><text x='75' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>hello</text><path d='M123 58h50m-12-10l12 10-12 10' fill='none' stroke='#272727' stroke-width='5'/><circle cx='225' cy='58' r='34' fill='#a63129'/><text x='225' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>2</text><text x='225' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Describe</text><text x='225' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>the problem</text><path d='M273 58h50m-12-10l12 10-12 10' fill='none' stroke='#272727' stroke-width='5'/><circle cx='375' cy='58' r='34' fill='#a63129'/><text x='375' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>3</text><text x='375' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Look</text><text x='375' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>together</text><path d='M423 58h50m-12-10l12 10-12 10' fill='none' stroke='#272727' stroke-width='5'/><circle cx='525' cy='58' r='34' fill='#a63129'/><text x='525' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>4</text><text x='525' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Take it</text><text x='525' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>home</text></svg><figcaption style='margin-top:8px;font:400 14px/20px system-ui;color:#514b43'>Your visit in four steps</figcaption></figure></div><div style='padding-top:48px'><section data-role='section'><h2 style='margin:0 0 14px;font:800 12px/16px system-ui;letter-spacing:.18em;text-transform:uppercase;color:#a63129'>House rules</h2><p style='margin:0 0 14px;max-width:60ch;font:400 19px/1.6 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'>These are the made-up café’s own rules, not safety advice.</p><ul style='margin:0 0 14px;padding-left:22px;max-width:60ch;font:400 18px/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'><li style='margin:0 0 6px'>A volunteer stays at the table while tools are in use</li><li style='margin:0 0 6px'>Entry is free</li><li style='margin:0 0 6px'>We may not be able to fix everything</li></ul></section></div><div style='padding-top:48px'><section data-role='section'><h2 style='margin:0 0 14px;font:800 12px/16px system-ui;letter-spacing:.18em;text-transform:uppercase;color:#a63129'>How you can help</h2><p style='margin:0 0 14px;max-width:60ch;font:400 19px/1.6 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'>The date and the room are not set yet.</p><ul style='margin:0 0 14px;padding-left:22px;max-width:60ch;font:400 18px/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif;color:#37342f'><li style='margin:0 0 6px'>Share a repair skill</li><li style='margin:0 0 6px'>Offer a tool to lend</li><li style='margin:0 0 6px'>Help at the welcome table</li></ul></section></div></div></div>"
+        },
+        "link": "",
+        "showInBrowse": true
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-summary",
+      "type": "face",
+      "label": "Summary view",
+      "position": {
+        "x": 2100,
+        "y": 290
+      },
+      "width": 300,
+      "height": 200,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "sequence-in"
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "portId": "sequence-out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.summary"
+        },
+        "semanticLevel": "summary",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;min-height:100%;padding:clamp(0.5px,7.33cqw,33px) clamp(0.5px,8.00cqw,36px);border-radius:0;background:#f4f0e6;border:1px solid #c8bfb0;border-top:1.5cqw solid #a63129;color:#272727;overflow:hidden;display:flex;flex-direction:column'><div style='margin-bottom:clamp(0.5px,3.33cqw,15px);font-weight:800;font-size:clamp(0.5px,3.67cqw,17px);line-height:1.3;font-family:system-ui;letter-spacing:.18em;text-transform:uppercase;color:#a63129'>A MADE-UP NEIGHBORHOOD REPAIR CAFÉ</div><div style='font-weight:850;font-size:clamp(0.5px,10.67cqw,48px);line-height:1.02;font-family:system-ui;letter-spacing:-.05em;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden'>Our pilot repair afternoon</div><div style='margin-top:auto;padding-top:clamp(0.5px,2.67cqw,12px);font-weight:400;font-size:clamp(0.5px,4.00cqw,18px);line-height:1.3;font-family:system-ui;color:#514b43'>7 pieces</div></div></div>"
+        },
+        "memo": "The Summary view: the same page as a card, for when the graph is seen smaller. The Method writes it too.",
+        "link": ""
+      }
+    },
+    {
+      "id": "assemble-page-method",
+      "type": "method",
+      "label": "Assemble the page",
+      "position": {
+        "x": 2100,
+        "y": 0
+      },
+      "width": 420,
+      "height": 260,
+      "ports": [
+        {
+          "id": "call",
+          "key": "call",
+          "label": "Call",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180
+        },
+        {
+          "id": "result",
+          "key": "result",
+          "label": "Result",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        },
+        {
+          "id": "invokes",
+          "key": "invokes",
+          "label": "Invokes",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180
+        }
+      ],
+      "handles": [
+        {
+          "id": "call",
+          "key": "call",
+          "label": "Call",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180,
+          "portId": "call"
+        },
+        {
+          "id": "result",
+          "key": "result",
+          "label": "Result",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "result"
+        },
+        {
+          "id": "invokes",
+          "key": "invokes",
+          "label": "Invokes",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180,
+          "portId": "invokes"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "scriptName": "Assemble the page",
+        "parameters": [],
+        "source": "// This is this demo’s own copy of the Page Template’s script: it also puts SVG drawing cards on the page, sets no large first letter and\n// leaves the article card’s size alone. It does not follow later changes to the template.\n// Assembles the page from its pieces and writes it into the views the Declaration exposes: the Detail (one page, in the regular 3:2 shape),\n// the Summary (the same shape, smaller) and the Glyph. It also writes their sizes and the window, which is the Detail's shape and holds\n// everything the graph has. The graph's change event runs it through an invokes edge, so the stored page is always current. It reads the\n// pieces in graph order and writes only what its declared effects say.\nconst ROLES = ['page-masthead', 'page-route', 'page-section', 'page-settings', 'page-drawing'];\n\nconst clean = (value) => String(value ?? '').trim();\nconst escapeHtml = (value) => clean(value)\n  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;').replace(/'/g, '&#39;');\n// Rows are { label, value } pairs, or \"label: value\" lines.\nconst settingRows = (rows) => (Array.isArray(rows) ? rows : []).map((row) => {\n  if (row && typeof row === 'object') return [clean(row.label), clean(row.value)];\n  const text = clean(row);\n  const cut = text.indexOf(':');\n  return cut < 0 ? [text, ''] : [clean(text.slice(0, cut)), clean(text.slice(cut + 1))];\n}).filter(([name, value]) => name || value);\n// A Content card holding an SVG drawing is a piece of the page too.\nconst isDrawing = (node) => clean(node?.type) === 'content' && clean(node?.data?.content?.kind) === 'svg';\nconst roleOf = (node) => (isDrawing(node) ? 'page-drawing' : clean(node?.type));\n\n// --- How the page looks ------------------------------------------------------------------------\n// The page reads as an article. Inline styles only, attributes in single quotes, font names unquoted, and\n// every fluid size taken from the view's own width (cqw), because a View may be drawn at any size.\nconst SERIF = 'Newsreader,Iowan Old Style,Palatino Linotype,Book Antiqua,Georgia,serif';\nconst ACCENT = '#a63129';\nconst KICKER = 'font:800 12px/16px system-ui;letter-spacing:.18em;text-transform:uppercase';\n// Escapes without trimming, for the rest of a paragraph after its first letter has been lifted out.\nconst escapeText = (value) => String(value ?? '')\n  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;').replace(/'/g, '&#39;');\nconst kicker = (text, color = ACCENT) => `<h2 style='margin:0 0 14px;${KICKER};color:${color}'>${escapeHtml(text)}</h2>`;\n// Body text. Paragraphs, bullet lists (one level of nesting), fenced code blocks and sub-headings, with `code` and\n// **bold** and [links](address) inside a line. Everything authored is escaped first; only these few marks become markup. The first\n// paragraph of the page's first section opens with a drop cap, when the section starts with a letter.\nconst MONO = 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';\nconst inlineText = (value) => escapeText(value)\n  .replace(/`([^`]+)`/g, (_, code) => `<code style='padding:1px 4px;border-radius:3px;background:#e8e2d5;font:400 .84em ${MONO};overflow-wrap:anywhere'>${code}</code>`)\n  .replace(/\\*\\*([^*]+)\\*\\*/g, '<strong>$1</strong>')\n  // A link written as [words](address) becomes a link, when the address is one Twilite or the web can open.\n  .replace(/\\[([^\\]]+)\\]\\(((?:tlz|https|github):\\/\\/[^\\s)]+)\\)/g, (_, words, address) => `<a href='${address}' style='color:${ACCENT};text-decoration:underline'>${words}</a>`);\nconst bodyBlocks = (value) => {\n  const lines = String(value ?? '').replace(/\\r\\n/g, '\\n').split('\\n');\n  const blocks = [];\n  let paragraph = [];\n  let afterBlank = true;\n  const flush = () => { if (paragraph.length) blocks.push({ kind: 'p', text: paragraph.join('\\n') }); paragraph = []; };\n  for (let index = 0; index < lines.length; index += 1) {\n    const line = lines[index];\n    if (/^```/.test(line.trim())) {\n      flush();\n      const code = [];\n      index += 1;\n      while (index < lines.length && !/^```/.test(lines[index].trim())) { code.push(lines[index]); index += 1; }\n      blocks.push({ kind: 'code', text: code.join('\\n') });\n      afterBlank = true;\n      continue;\n    }\n    if (!line.trim()) { flush(); afterBlank = true; continue; }\n    const heading = /^#{2,4} +(.+)$/.exec(line.trim());\n    if (heading) { flush(); blocks.push({ kind: 'h', text: heading[1] }); afterBlank = true; continue; }\n    const item = /^(\\s*)([-*]|\\d+[.)]) +(.*)$/.exec(line);\n    const last = blocks[blocks.length - 1];\n    if (item) {\n      flush();\n      // The list this item joins is the block just before it once a paragraph above it has been written out: a list that follows a line of text starts its own.\n      const tail = blocks[blocks.length - 1];\n      // A numbered item (1. 2. 3.) makes an ordered list. An indented item belongs to the list above whatever its marker; one at the left edge joins it only if it is the same kind.\n      const ordered = /\\d/.test(item[2]);\n      const list = tail?.kind === 'list' && !afterBlank && (item[1].length >= 2 || tail.ordered === ordered) ? tail : null;\n      const entry = { text: item[3], children: [] };\n      if (list && item[1].length >= 2 && list.items.length) list.items[list.items.length - 1].children.push(entry);\n      else if (list) list.items.push(entry);\n      else blocks.push({ kind: 'list', ordered, items: [entry] });\n      afterBlank = false;\n      continue;\n    }\n    // A line that follows a list item without a blank line between continues that item.\n    if (last?.kind === 'list' && !afterBlank && !paragraph.length) {\n      const owner = last.items[last.items.length - 1];\n      const target = owner.children.length ? owner.children[owner.children.length - 1] : owner;\n      target.text += ` ${line.trim()}`;\n      continue;\n    }\n    paragraph.push(line.trim());\n    afterBlank = false;\n  }\n  flush();\n  return blocks;\n};\nconst listMarkup = (items, nested, ordered = false) => `<${ordered ? 'ol' : 'ul'} style='margin:${nested ? '6px 0 0' : '0 0 14px'};padding-left:${ordered ? 26 : 22}px;${nested ? '' : `max-width:60ch;font:400 18px/1.55 ${SERIF};color:#37342f`}'>`\n  + items.map((item) => `<li style='margin:0 0 6px'>${inlineText(item.text)}${item.children.length ? listMarkup(item.children, true) : ''}</li>`).join('')\n  + `</${ordered ? 'ol' : 'ul'}>`;\nconst bodyText = (value, dropCap) => bodyBlocks(value).map((block, index) => {\n  if (block.kind === 'code') return `<pre style='margin:0 0 16px;padding:14px 16px;overflow-x:auto;white-space:pre;background:#e8e2d5;border-left:3px solid ${ACCENT};font:400 13px/1.55 ${MONO};color:#272727'>${escapeText(block.text)}</pre>`;\n  if (block.kind === 'h') return `<h3 style='margin:22px 0 8px;font:700 15px/20px system-ui;color:#272727'>${inlineText(block.text)}</h3>`;\n  if (block.kind === 'list') return listMarkup(block.items, false, block.ordered);\n  const cap = dropCap && index === 0 && /^[A-Za-z]/.test(block.text);\n  return `<p style='margin:0 0 14px;max-width:60ch;font:400 19px/1.6 ${SERIF};color:#37342f'>`\n    + (cap ? `<span style='float:left;padding:6px 10px 0 0;font:500 68px/54px ${SERIF};color:#272727'>${block.text[0]}</span>` : '')\n    + `${inlineText(cap ? block.text.slice(1) : block.text).replace(/\\n/g, '<br>')}</p>`;\n}).join('');\n\n// --- One renderer per role: what that piece contributes ------------------------------------------\nconst RENDER = {\n  'page-drawing': (data) => `<figure data-role='drawing' style='margin:0'>${String(data.content?.value || '')}<figcaption style='margin-top:8px;font:400 14px/20px system-ui;color:#514b43'>${escapeHtml(data.title)}</figcaption></figure>`,\n  // The eyebrow is the nameplate, the title the headline, the subtitle the standfirst.\n  'page-masthead': (data) => `<header data-role='masthead'>`\n    + `<div style='padding:${clean(data.eyebrow) ? '10px 0' : '0'};border-top:6px solid ${ACCENT};${clean(data.eyebrow) ? 'border-bottom:1px solid #272727;' : ''}${KICKER};color:${ACCENT}'>${escapeHtml(data.eyebrow)}</div>`\n    + `<h1 style='margin:40px 0 0;font:850 clamp(36px,9.5cqw,72px)/.98 system-ui,sans-serif;letter-spacing:-.055em;text-wrap:balance;color:#272727'>${escapeHtml(data.title)}</h1>`\n    + (clean(data.subtitle) ? `<p style='margin:18px 0 0;max-width:36ch;font:400 clamp(20px,3.6cqw,26px)/1.4 ${SERIF};color:#514b43'>${escapeHtml(data.subtitle)}</p>` : '')\n    + `</header>`,\n  // A teaser: a rule, a title, a line or two, and where it leads. A primary route is drawn heavier.\n  'page-route': (data) => {\n    // Drawn as a Portal-style card when the route asks for it: a bordered card, the whole of which is the link.\n    if (clean(data.appearance).toLowerCase() === 'portal') {\n      const ref = /^(tlz|https|github):\\/\\//.test(clean(data.destinationRef)) ? clean(data.destinationRef) : '';\n      const tag = ref ? 'a' : 'div';\n      return `<${tag} data-role='route' data-appearance='portal'${ref ? ` href='${escapeHtml(ref)}'` : ''} style='height:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;padding:12px 16px;background:#f6c945;border:2px solid #171d26;border-radius:0;border-left:8px solid #171d26;text-decoration:none;color:#272727'>`\n        + `<span style='font:800 11px/14px system-ui;letter-spacing:.14em;color:#171d26'>${escapeHtml(clean(data.destinationLabel) || 'Open').toUpperCase()}</span>`\n        + `<h2 style='margin:0;font:800 22px/26px system-ui;letter-spacing:-.03em;color:#272727'>${escapeHtml(data.title)}</h2>`\n        + (clean(data.body) ? `<span style='font:400 13px/18px system-ui;color:#514b43'>${escapeHtml(data.body)}</span>` : '')\n        + `</${tag}>`;\n    }\n    const primary = clean(data.prominence).toLowerCase() !== 'secondary';\n    return `<section data-role='route' data-prominence='${primary ? 'primary' : 'secondary'}' style='height:100%;box-sizing:border-box;display:flex;flex-direction:column;`\n      + `${primary ? `padding-top:12px;border-top:3px solid ${ACCENT}` : 'padding-top:14px;border-top:1px solid #272727'}'>`\n      + `<h2 style='margin:0 0 8px;font:750 ${primary ? 26 : 22}px/1.1 system-ui;letter-spacing:-.01em;color:#272727'>${escapeHtml(data.title)}</h2>`\n      + (clean(data.body) ? `<p style='margin:0 0 10px;font:400 14px/1.55 system-ui;color:#514b43'>${escapeHtml(data.body)}</p>` : '')\n      // Where it leads is a link to the route's destination, when it names one Twilite or the web can open.\n      + (/^(tlz|https|github):\\/\\//.test(clean(data.destinationRef))\n        ? `<a data-role='route-link' href='${escapeHtml(clean(data.destinationRef))}' style='margin-top:auto;font:700 13px/20px system-ui;text-decoration:none;color:${primary ? ACCENT : '#514b43'}'>${escapeHtml(data.destinationLabel || 'Open')} →</a></section>`\n        : `<div style='margin-top:auto;font:700 13px/20px system-ui;color:${primary ? ACCENT : '#514b43'}'>${escapeHtml(data.destinationLabel || 'Open')} →</div></section>`);\n  },\n  // A ruled list. A short value sits beside its name; a long one runs underneath at the full width of the list.\n  'page-settings': (data) => `<section data-role='settings' style='padding-top:10px;border-top:3px solid #272727'>`\n    + kicker(data.title || 'Settings', '#272727')\n    + `<dl style='margin:0;display:grid;grid-template-columns:max-content 1fr;column-gap:12px;border-bottom:1px solid #c8bfb0'>`\n    + settingRows(data.rows).map(([name, value]) => {\n      const wide = value.length > 24;\n      const span = wide ? 'grid-column:1/-1;' : '';\n      return `<dt style='${span}padding:9px 0 ${wide ? 0 : 9}px;border-top:1px solid #c8bfb0;font:400 13px/20px system-ui;color:#514b43'>${escapeHtml(name)}</dt>`\n        + `<dd style='${span}margin:0;padding:${wide ? '2px 0 9px' : '9px 0;border-top:1px solid #c8bfb0;text-align:right'};font:600 14px/20px system-ui;color:#272727;overflow-wrap:anywhere'>${escapeHtml(value)}</dd>`;\n    }).join('')\n    + `</dl></section>`,\n  'page-section': (data, { dropCap }) => `<section data-role='section'>${kicker(data.title)}${bodyText(data.body, false)}</section>`\n};\n\n// --- The three views --------------------------------------------------------------------------\n// The pieces stay in graph order. Three things sit side by side when the view is wide enough and stack when it\n// is not: routes that follow one another, and a settings list next to the section it comes before or after,\n// which is set as that section's sidebar. Everything else takes the full width. A role with no pieces\n// contributes nothing.\nconst stackPage = (pieces) => {\n  const firstSection = pieces.find((piece) => piece.role === 'page-section');\n  const render = (piece) => RENDER[piece.role](piece.data, { dropCap: piece === firstSection });\n  const text = (piece) => `<div style='flex:999 1 380px;min-width:0'>${render(piece)}</div>`;\n  const side = (piece) => `<div style='flex:1 1 220px;min-width:0'>${render(piece)}</div>`;\n  const row = (inner, gap, reverse) => `<div style='display:flex;flex-wrap:wrap;${reverse ? 'flex-direction:row-reverse;' : ''}align-items:${reverse === undefined ? 'stretch' : 'flex-start'};gap:${gap}'>${inner}</div>`;\n  const blocks = [];\n  for (let index = 0; index < pieces.length; index += 1) {\n    const piece = pieces[index];\n    const next = pieces[index + 1];\n    if (piece.role === 'page-route') {\n      const routes = [piece];\n      while (pieces[index + 1]?.role === 'page-route') { index += 1; routes.push(pieces[index]); }\n      blocks.push([40, row(routes.map((route) => `<div style='flex:1 1 190px;min-width:0'>${render(route)}</div>`).join(''), '28px 32px')]);\n    } else if (piece.role === 'page-section' && next?.role === 'page-settings') {\n      index += 1;\n      blocks.push([48, row(text(piece) + side(next), '32px 40px', false)]);\n    } else if (piece.role === 'page-settings' && next?.role === 'page-section') {\n      index += 1;\n      blocks.push([48, row(side(piece) + text(next), '32px 40px', true)]);\n    } else blocks.push([piece.role === 'page-masthead' ? 32 : 48, render(piece)]);\n  }\n  return `<div style='width:100%;height:100%;overflow:auto;box-sizing:border-box;container-type:inline-size;background:#f4f0e6;font-family:${SERIF};color:#272727'>`\n    + `<div style='box-sizing:border-box;max-width:900px;margin:0 auto;padding:0 clamp(20px,5cqw,40px) 64px'>`\n    + blocks.map(([gap, inner]) => `<div style='padding-top:${gap}px'>${inner}</div>`).join('')\n    + `</div></div>`;\n};\n// A size drawn for one width that follows the width the view is actually shown at.\nconst fluid = (px, base) => `clamp(0.5px,${(px / base * 100).toFixed(2)}cqw,${Math.round(px * 1.5)}px)`;\nconst stackSummary = (pieces) => {\n  const masthead = pieces.find((piece) => piece.role === 'page-masthead')?.data || {};\n  const routes = pieces.filter((piece) => piece.role === 'page-route').map((piece) => clean(piece.data.title)).filter(Boolean);\n  const s = (px) => fluid(px, 300);\n  return `<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;min-height:100%;padding:${s(22)} ${s(24)};border-radius:0;background:#f4f0e6;border:1px solid #c8bfb0;border-top:1.5cqw solid ${ACCENT};color:#272727;overflow:hidden;display:flex;flex-direction:column'>`\n    + (clean(masthead.eyebrow) ? `<div style='margin-bottom:${s(10)};font-weight:800;font-size:${s(11)};line-height:1.3;font-family:system-ui;letter-spacing:.18em;text-transform:uppercase;color:${ACCENT}'>${escapeHtml(masthead.eyebrow)}</div>` : '')\n    + `<div style='font-weight:850;font-size:${s(32)};line-height:1.02;font-family:system-ui;letter-spacing:-.05em;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden'>${escapeHtml(masthead.title || 'Untitled page')}</div>`\n    + (routes.length ? `<div style='margin-top:${s(10)};font-weight:600;font-size:${s(13)};line-height:1.4;font-family:system-ui;color:${ACCENT};overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical'>${routes.map(escapeHtml).join(' · ')}</div>` : '')\n    + `<div style='margin-top:auto;padding-top:${s(8)};font-weight:400;font-size:${s(12)};line-height:1.3;font-family:system-ui;color:#514b43'>${pieces.length} piece${pieces.length === 1 ? '' : 's'}</div></div></div>`;\n};\nconst stackIcon = (pieces) => {\n  const masthead = pieces.find((piece) => piece.role === 'page-masthead')?.data || {};\n  return `<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;height:100%;padding:4.5cqw;background:#f4f0e6;color:#272727;font-family:system-ui;display:flex;flex-direction:column;overflow:hidden'><div style='border-top:1.1cqw solid #a63129;border-bottom:1px solid #272727;padding:1.4cqw 0;font-size:3.5cqw;font-weight:800;letter-spacing:.13em;text-transform:uppercase'>PUBLICATION</div><div style='display:flex;flex:1;min-height:0;align-items:center;gap:3cqw'><div style='flex:1;min-width:0;font-size:9cqw;font-weight:850;letter-spacing:-.05em;line-height:1.02;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden'>${escapeHtml(masthead.title || 'Untitled page')}</div><div style='width:31cqw;flex:0 0 auto;aspect-ratio:1'><svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 135 135'><rect width='135' height='135' fill='#a63129'/><path d='M15 120V16H67V120ZM74 16H120V120H74Z' fill='#f4f0e6'/><path d='M26 29H56M26 41H56M26 53H49M84 83H111M84 95H111' stroke='#a63129' stroke-width='4'/><circle cx='97' cy='48' r='15' fill='#e5a83e'/></svg></div></div><div style='border-top:1px solid #272727;padding-top:1.5cqw;font-size:3cqw;font-weight:750;letter-spacing:.1em'>TWILITE / EDITORIAL</div></div></div>`;\n};\n\n// --- Run --------------------------------------------------------------------------------------\nconst nodes = await api.getNodes();\n// A graph that borrows this Method from its template declares its own writes. The newer surfaces (the Icon and, where the template did not write one before, the\n// environment) are written only where that declaration names them, so an older graph keeps what it has and is not refused.\nconst declaredHere = (target) => Boolean(target) && nodes.some((method) => method.type === 'method' && (method.data?.effects || []).some((effect) => effect.kind === 'update-node' && (!effect.targets || effect.targets.includes(target.id))));\nconst edges = await api.getEdges();\nconst pieces = nodes.filter((node) => ROLES.includes(roleOf(node)))\n  .map((node) => ({ role: roleOf(node), data: node.data || {} }));\n\nconst declaration = nodes.find((node) => node?.type === 'root');\n// The exposed views are reached by walking the Declaration's own Surface chain -- surfaces to the\n// first face, then next-face links to the next -- the same path every graph in the library uses.\nconst chainNext = (fromId) => edges.find((edge) => edge.source === fromId\n  && clean(edge.type) === 'next-face')?.target;\nconst surfaceEdge = edges.find((edge) => edge.source === declaration?.id\n  && clean(edge.type) === 'surface');\nconst detailId = surfaceEdge?.target || '';\nconst summaryId = detailId ? chainNext(detailId) || '' : '';\nconst byId = new Map(nodes.map((node) => [node.id, node]));\nconst detailFace = byId.get(detailId);\nconst summaryFace = byId.get(summaryId);\nconst glyph = nodes.find((node) => clean(node.type) === 'glyph');\nconst iconFace = nodes.find((node) => clean(node.type) === 'face' && clean(node.data?.semanticLevel) === 'icon');\n\n// The Detail defines the graph's shape: the regular 3:2 card, drawn as one page that scrolls. The Summary and the window take it.\nconst RATIO = 2 / 3;\nconst DETAIL_WIDTH = 760;\nconst SUMMARY_WIDTH = 300;\nconst sizeOf = (width) => ({ width, height: Math.round(width * RATIO) });\n// A graph made from the template declares what its own Method may write. What it does not declare is left as it is.\nconst attempt = async (write) => { try { await write(); } catch (error) { /* not declared by this graph */ } };\n\nconst updated = [];\nif (detailFace) {\n  await api.updateView(detailFace.id, { content: { kind: 'html', value: stackPage(pieces) }, view: { ...(detailFace.data?.view || {}), scroll: 'page' } });\n  updated.push(detailFace.id);\n}\nif (summaryFace) {\n  await api.updateView(summaryFace.id, { content: { kind: 'html', value: stackSummary(pieces) } });\n  await attempt(() => api.updateNode(summaryFace.id, sizeOf(SUMMARY_WIDTH)));\n  updated.push(summaryFace.id);\n}\nif (declaredHere(iconFace)) await attempt(() => api.updateView(iconFace.id, { content: { kind: 'html', value: stackIcon(pieces) } }));\n// The Glyph is the page's mark: the first letter of its title.\nconst title = clean(pieces.find((piece) => piece.role === 'page-masthead')?.data.title) || 'Page';\nif (glyph) await attempt(() => api.updateNode(glyph.id, { data: { ...glyph.data, glyph: { kind: 'symbol', value: title.charAt(0).toUpperCase(), color: ACCENT } } }));\n\n// The window is the Detail's shape and holds everything the graph has. A graph whose environment is a page that stops at its own window (a poster, with a stage for\n// the graph) sizes the window to that page itself, so it is left as it is.\nconst windowIsOwn = nodes.some((node) => clean(node.type) === 'face' && clean(node.data?.view?.payload) === 'node.web.environment' && clean(node.data?.view?.fit) === 'window');\nif (declaration && !windowIsOwn) {\n  const placed = nodes.filter((node) => node.position).map((node) => (node === detailFace ? { ...node, ...sizeOf(DETAIL_WIDTH) } : node === summaryFace ? { ...node, ...sizeOf(SUMMARY_WIDTH) } : node));\n  const pad = 80;\n  let x0 = Math.min(...placed.map((node) => node.position.x)) - pad;\n  let y0 = Math.min(...placed.map((node) => node.position.y)) - pad;\n  let w = Math.max(...placed.map((node) => node.position.x + node.width)) + pad - x0;\n  let h = Math.max(...placed.map((node) => node.position.y + node.height)) + pad - y0;\n  if (w / h < 1 / RATIO) { const next = Math.round(h / RATIO); x0 -= Math.round((next - w) / 2); w = next; } else { const next = Math.round(w * RATIO); y0 -= Math.round((next - h) / 2); h = next; }\n  await attempt(() => api.updateNode(declaration.id, { data: { ...declaration.data, membrane: { ...(declaration.data?.membrane || {}), bounds: { x: Math.round(x0), y: Math.round(y0), width: Math.round(w), height: Math.round(h) } } } }));\n}\nreturn { updated, pieces: pieces.length };\n",
+        "effects": [
+          {
+            "kind": "update-node",
+            "targets": [
+              "twilite-repair-cafe-guide-detail",
+              "twilite-repair-cafe-guide-summary",
+              "twilite-repair-cafe-guide-glyph",
+              "twilite-repair-cafe-guide",
+              "twilite-repair-cafe-guide-icon"
+            ]
+          }
+        ],
+        "allowMutations": true,
+        "dryRun": false,
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide"
+        },
+        "memo": "Builds the article from the cards, each time the graph changes. This demo’s own copy of the Page Template’s script."
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-masthead",
+      "type": "page-masthead",
+      "label": "Title",
+      "position": {
+        "x": 120,
+        "y": 760
+      },
+      "width": 520,
+      "height": 280,
+      "data": {
+        "eyebrow": "A MADE-UP NEIGHBORHOOD REPAIR CAFÉ",
+        "title": "Our pilot repair afternoon",
+        "subtitle": "What to bring, what happens when you come, and how you can help.",
+        "presentation": {
+          "glyph": {
+            "kind": "icon",
+            "name": "Abc"
+          },
+          "baseLevel": "detail"
+        },
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide"
+        },
+        "classRef": "tlz://twilite.zone/library/templates/page-template/classes/page-masthead.node-class.node"
+      },
+      "inputs": [
+        {
+          "key": "root",
+          "label": "root",
+          "type": "any"
+        }
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          }
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          }
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          }
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          }
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        }
+      ],
+      "visible": true,
+      "resizable": true,
+      "portPosition": "center",
+      "showLabel": false,
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          },
+          "portId": "root"
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          },
+          "portId": "input"
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          },
+          "portId": "prev"
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-right"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          },
+          "portId": "next"
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-bottom"
+        }
+      ]
+    },
+    {
+      "id": "twilite-repair-cafe-guide-env-environment",
+      "type": "face",
+      "label": "Poster environment",
+      "position": {
+        "x": -530,
+        "y": 330
+      },
+      "width": 400,
+      "height": 240,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.environment",
+          "fit": "window",
+          "stage": {
+            "left": 3,
+            "right": 3,
+            "top": 21.8,
+            "bottom": 6.6
+          }
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='position:relative;box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#2b2926;color:#f4f0e6;font-family:system-ui,sans-serif'><div style='position:absolute;inset:1.4cqw;border:.2cqw solid #8a6d5a;border-radius:1.2cqw'></div><div style='position:absolute;left:4cqw;right:4cqw;top:2.8cqw;color:#e9a58f;font:800 1.6cqw/1.1 system-ui;letter-spacing:.17em'>ONE GUIDE, BUILT FROM SEPARATE CARDS</div><div style='position:absolute;left:4cqw;right:4cqw;top:5.2cqw;font:850 4.6cqw/1.05 system-ui;letter-spacing:-.04em;white-space:nowrap'>Our pilot repair afternoon</div><div style='position:absolute;left:4cqw;right:4cqw;top:11.4cqw;font:600 1.55cqw/1.45 system-ui;color:#f4f0e6'><b>Read it:</b> double-click the article. Scroll with the pointer <b>on its scrollbar</b>; elsewhere the wheel zooms.<br>The fit-to-screen button at the bottom brings you back.</div><div style='position:absolute;left:4cqw;right:4cqw;top:16.4cqw;font:600 1.55cqw/1.45 system-ui;color:#ffd9a0'><b>Your turn:</b> click “What to bring”, pause, then click it again. Press the pencil, then Edit. Add an item.<br>Press Edit again: the article changes, the other sections stay. One Undo takes it back.</div><div style='position:absolute;left:3cqw;right:3cqw;top:21.8cqw;bottom:6.6cqw;border:.2cqw solid #665f56;border-radius:1.2cqw;background:#34312c'></div><div style='position:absolute;left:4cqw;right:4cqw;bottom:2.4cqw;font:600 1.25cqw/1.45 system-ui;color:#cfc6b4'>The café is made up, and the drawings were made for this demo. A script builds the article from the cards; this demo’s own copy of it adds the drawings. Make it yours: change the cards. Saving needs the paid Editor.</div></div></div>"
+        },
+        "memo": "The poster under the guide: how to read it, how to try one change, and what is made up."
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-icon",
+      "type": "face",
+      "label": "Editorial icon",
+      "position": {
+        "x": 2100,
+        "y": 520
+      },
+      "width": 180,
+      "height": 120,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        },
+        {
+          "id": "sequence-in",
+          "key": "sequence-in",
+          "label": "sequence-in",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "sequence-in"
+        },
+        {
+          "id": "sequence-out",
+          "key": "sequence-out",
+          "label": "sequence-out",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "portId": "sequence-out"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-icon"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.icon"
+        },
+        "semanticLevel": "icon",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;height:100%;padding:4.5cqw;background:#f4f0e6;color:#272727;font-family:system-ui;display:flex;flex-direction:column;overflow:hidden'><div style='border-top:1.1cqw solid #a63129;border-bottom:1px solid #272727;padding:1.4cqw 0;font-size:3.5cqw;font-weight:800;letter-spacing:.13em;text-transform:uppercase'>PUBLICATION</div><div style='display:flex;flex:1;min-height:0;align-items:center;gap:3cqw'><div style='flex:1;min-width:0;font-size:9cqw;font-weight:850;letter-spacing:-.05em;line-height:1.02;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden'>Our pilot repair afternoon</div><div style='width:31cqw;flex:0 0 auto;aspect-ratio:1'><svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 135 135'><rect width='135' height='135' fill='#a63129'/><path d='M15 120V16H67V120ZM74 16H120V120H74Z' fill='#f4f0e6'/><path d='M26 29H56M26 41H56M26 53H49M84 83H111M84 95H111' stroke='#a63129' stroke-width='4'/><circle cx='97' cy='48' r='15' fill='#e5a83e'/></svg></div></div><div style='border-top:1px solid #272727;padding-top:1.5cqw;font-size:3cqw;font-weight:750;letter-spacing:.1em'>TWILITE / EDITORIAL</div></div></div>"
+        },
+        "memo": "The Summary view: the same page as a card, for when the graph is seen smaller. The Method writes it too.",
+        "link": ""
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-bring",
+      "type": "page-section",
+      "label": "What to bring",
+      "position": {
+        "x": 860,
+        "y": 0
+      },
+      "width": 560,
+      "height": 340,
+      "data": {
+        "title": "What to bring",
+        "body": "Bring one thing that needs a repair.\n\n- The broken item\n- Any parts that came off it\n- Its charger or cable, if it has one",
+        "presentation": {
+          "glyph": {
+            "kind": "icon",
+            "name": "Article"
+          },
+          "baseLevel": "detail"
+        },
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-bring"
+        },
+        "classRef": "tlz://twilite.zone/library/templates/page-template/classes/page-section.node-class.node"
+      },
+      "inputs": [
+        {
+          "key": "root",
+          "label": "root",
+          "type": "any"
+        }
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          }
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          }
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          }
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          }
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        }
+      ],
+      "visible": true,
+      "resizable": true,
+      "portPosition": "center",
+      "showLabel": false,
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          },
+          "portId": "root"
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          },
+          "portId": "input"
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          },
+          "portId": "prev"
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-right"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          },
+          "portId": "next"
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-bottom"
+        }
+      ]
+    },
+    {
+      "id": "twilite-repair-cafe-guide-tables",
+      "type": "content",
+      "label": "Drawing · The repair tables we have in mind",
+      "position": {
+        "x": 860,
+        "y": 370
+      },
+      "width": 560,
+      "height": 300,
+      "visible": true,
+      "showLabel": true,
+      "ports": [],
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-tables"
+        },
+        "title": "The repair tables we have in mind",
+        "content": {
+          "kind": "svg",
+          "value": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 220' width='100%' role='img' aria-label='Three repair tables: clothes, small appliances and bicycles'><rect width='600' height='220' fill='#efe6d2'/><g transform='translate(0 0)'><rect x='10' y='20' width='180' height='150' rx='14' fill='#fffaf0' stroke='#272727' stroke-width='3'/><path d='M72 52l18-12h20l18 12 20 16-14 18-12-8v42H78V78l-12 8-14-18z' fill='#a63129'/><rect x='34' y='128' width='132' height='10' fill='#272727'/><path d='M48 138v22M152 138v22' stroke='#272727' stroke-width='8'/><text x='100' y='202' text-anchor='middle' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='#272727'>Clothes</text></g><g transform='translate(200 0)'><rect x='10' y='20' width='180' height='150' rx='14' fill='#fffaf0' stroke='#272727' stroke-width='3'/><rect x='62' y='62' width='76' height='54' rx='12' fill='#2f6f7e'/><path d='M80 62V46h40v16M138 90h18v28' fill='none' stroke='#2f6f7e' stroke-width='8'/><rect x='34' y='128' width='132' height='10' fill='#272727'/><path d='M48 138v22M152 138v22' stroke='#272727' stroke-width='8'/><text x='100' y='202' text-anchor='middle' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='#272727'>Small appliances</text></g><g transform='translate(400 0)'><rect x='10' y='20' width='180' height='150' rx='14' fill='#fffaf0' stroke='#272727' stroke-width='3'/><g fill='none' stroke='#8a6d1d' stroke-width='6'><circle cx='66' cy='96' r='24'/><circle cx='138' cy='96' r='24'/><path d='M66 96l26-38h30l16 38H98L82 58M122 58l-24 38M116 48h16'/></g><rect x='34' y='128' width='132' height='10' fill='#272727'/><path d='M48 138v22M152 138v22' stroke='#272727' stroke-width='8'/><text x='100' y='202' text-anchor='middle' font-family='system-ui,sans-serif' font-size='19' font-weight='700' fill='#272727'>Bicycles</text></g></svg>"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-arrive",
+      "type": "page-section",
+      "label": "When you arrive",
+      "position": {
+        "x": 1480,
+        "y": 0
+      },
+      "width": 560,
+      "height": 340,
+      "data": {
+        "title": "When you arrive",
+        "body": "This is the plan for the pilot.\n\n1. Say hello at the welcome table\n2. Tell us what is wrong\n3. Look at it together with a volunteer\n4. Take your item home, fixed or not",
+        "presentation": {
+          "glyph": {
+            "kind": "icon",
+            "name": "Article"
+          },
+          "baseLevel": "detail"
+        },
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-arrive"
+        },
+        "classRef": "tlz://twilite.zone/library/templates/page-template/classes/page-section.node-class.node"
+      },
+      "inputs": [
+        {
+          "key": "root",
+          "label": "root",
+          "type": "any"
+        }
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          }
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          }
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          }
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          }
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        }
+      ],
+      "visible": true,
+      "resizable": true,
+      "portPosition": "center",
+      "showLabel": false,
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          },
+          "portId": "root"
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          },
+          "portId": "input"
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          },
+          "portId": "prev"
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-right"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          },
+          "portId": "next"
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-bottom"
+        }
+      ]
+    },
+    {
+      "id": "twilite-repair-cafe-guide-visit",
+      "type": "content",
+      "label": "Drawing · Your visit in four steps",
+      "position": {
+        "x": 1480,
+        "y": 370
+      },
+      "width": 560,
+      "height": 300,
+      "visible": true,
+      "showLabel": true,
+      "ports": [],
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-visit"
+        },
+        "title": "Your visit in four steps",
+        "content": {
+          "kind": "svg",
+          "value": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 180' width='100%' role='img' aria-label='The visit in four steps: say hello, describe the problem, look together, take it home'><rect width='600' height='180' fill='#efe6d2'/><circle cx='75' cy='58' r='34' fill='#a63129'/><text x='75' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>1</text><text x='75' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Say</text><text x='75' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>hello</text><path d='M123 58h50m-12-10l12 10-12 10' fill='none' stroke='#272727' stroke-width='5'/><circle cx='225' cy='58' r='34' fill='#a63129'/><text x='225' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>2</text><text x='225' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Describe</text><text x='225' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>the problem</text><path d='M273 58h50m-12-10l12 10-12 10' fill='none' stroke='#272727' stroke-width='5'/><circle cx='375' cy='58' r='34' fill='#a63129'/><text x='375' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>3</text><text x='375' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Look</text><text x='375' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>together</text><path d='M423 58h50m-12-10l12 10-12 10' fill='none' stroke='#272727' stroke-width='5'/><circle cx='525' cy='58' r='34' fill='#a63129'/><text x='525' y='69' text-anchor='middle' font-family='system-ui,sans-serif' font-size='32' font-weight='800' fill='#fffaf0'>4</text><text x='525' y='128' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>Take it</text><text x='525' y='151' text-anchor='middle' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='#272727'>home</text></svg>"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-rules",
+      "type": "page-section",
+      "label": "House rules",
+      "position": {
+        "x": 860,
+        "y": 700
+      },
+      "width": 560,
+      "height": 340,
+      "data": {
+        "title": "House rules",
+        "body": "These are the made-up café’s own rules, not safety advice.\n\n- A volunteer stays at the table while tools are in use\n- Entry is free\n- We may not be able to fix everything",
+        "presentation": {
+          "glyph": {
+            "kind": "icon",
+            "name": "Article"
+          },
+          "baseLevel": "detail"
+        },
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-rules"
+        },
+        "classRef": "tlz://twilite.zone/library/templates/page-template/classes/page-section.node-class.node"
+      },
+      "inputs": [
+        {
+          "key": "root",
+          "label": "root",
+          "type": "any"
+        }
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          }
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          }
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          }
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          }
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        }
+      ],
+      "visible": true,
+      "resizable": true,
+      "portPosition": "center",
+      "showLabel": false,
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          },
+          "portId": "root"
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          },
+          "portId": "input"
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          },
+          "portId": "prev"
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-right"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          },
+          "portId": "next"
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-bottom"
+        }
+      ]
+    },
+    {
+      "id": "twilite-repair-cafe-guide-help",
+      "type": "page-section",
+      "label": "How you can help",
+      "position": {
+        "x": 1480,
+        "y": 700
+      },
+      "width": 560,
+      "height": 340,
+      "data": {
+        "title": "How you can help",
+        "body": "The date and the room are not set yet.\n\n- Share a repair skill\n- Offer a tool to lend\n- Help at the welcome table",
+        "presentation": {
+          "glyph": {
+            "kind": "icon",
+            "name": "Article"
+          },
+          "baseLevel": "detail"
+        },
+        "identity": {
+          "graphId": "twilite-repair-cafe-guide",
+          "nodeId": "twilite-repair-cafe-guide-help"
+        },
+        "classRef": "tlz://twilite.zone/library/templates/page-template/classes/page-section.node-class.node"
+      },
+      "inputs": [
+        {
+          "key": "root",
+          "label": "root",
+          "type": "any"
+        }
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          }
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          }
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          }
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          }
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          }
+        }
+      ],
+      "visible": true,
+      "resizable": true,
+      "portPosition": "center",
+      "showLabel": false,
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "side": "top",
+          "offset": 0.5,
+          "position": {
+            "side": "top",
+            "offset": 0.5
+          },
+          "metadata": {
+            "interface": true,
+            "structural": true,
+            "role": "view.content",
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Login"
+            }
+          },
+          "portId": "root"
+        },
+        {
+          "id": "input",
+          "key": "input",
+          "label": "input",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.35,
+          "position": {
+            "side": "left",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Input"
+            }
+          },
+          "portId": "input"
+        },
+        {
+          "id": "prev",
+          "key": "prev",
+          "label": "prev",
+          "direction": "input",
+          "dataType": "any",
+          "side": "left",
+          "offset": 0.65,
+          "position": {
+            "side": "left",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "West"
+            }
+          },
+          "portId": "prev"
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.35,
+          "position": {
+            "side": "right",
+            "offset": 0.35
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-right"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "side": "right",
+          "offset": 0.65,
+          "position": {
+            "side": "right",
+            "offset": 0.65
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "East"
+            }
+          },
+          "portId": "next"
+        },
+        {
+          "id": "out-bottom",
+          "key": "out-bottom",
+          "label": "out",
+          "direction": "output",
+          "dataType": "any",
+          "side": "bottom",
+          "offset": 0.5,
+          "position": {
+            "side": "bottom",
+            "offset": 0.5
+          },
+          "metadata": {
+            "structural": true,
+            "courtesy": true,
+            "hideLabel": true,
+            "glyph": {
+              "kind": "icon",
+              "name": "Output"
+            }
+          },
+          "portId": "out-bottom"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "assemble-updates-summary",
+      "type": "derived-view",
+      "source": "assemble-page-method",
+      "target": "twilite-repair-cafe-guide-summary",
+      "label": "refreshes",
+      "style": {
+        "route": "curved"
+      },
+      "data": {},
+      "sourcePort": "result",
+      "targetPort": "root"
+    },
+    {
+      "id": "assemble-updates-detail",
+      "type": "derived-view",
+      "source": "assemble-page-method",
+      "target": "twilite-repair-cafe-guide-detail",
+      "label": "refreshes",
+      "style": {
+        "route": "curved"
+      },
+      "data": {},
+      "sourcePort": "result",
+      "targetPort": "root"
+    },
+    {
+      "id": "port-surface",
+      "type": "surface",
+      "source": "twilite-repair-cafe-guide",
+      "target": "twilite-repair-cafe-guide-detail",
+      "label": "",
+      "style": {},
+      "data": {
+        "surfaceId": "web"
+      },
+      "sourcePort": "surfaces",
+      "targetPort": "root"
+    },
+    {
+      "id": "port-detail-summary",
+      "type": "next-face",
+      "source": "twilite-repair-cafe-guide-detail",
+      "target": "twilite-repair-cafe-guide-summary",
+      "label": "",
+      "style": {},
+      "data": {},
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in"
+    },
+    {
+      "id": "twilite-repair-cafe-guide-graph-changed-invokes-assemble-page-method",
+      "type": "invokes",
+      "source": "twilite-repair-cafe-guide",
+      "target": "assemble-page-method",
+      "label": "invokes",
+      "style": {
+        "route": "curved"
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/invokes/root.node"
+      },
+      "sourcePort": "event:graph.changed",
+      "targetPort": "invokes"
+    },
+    {
+      "id": "port-summary-icon",
+      "type": "next-face",
+      "source": "twilite-repair-cafe-guide-summary",
+      "target": "twilite-repair-cafe-guide-icon",
+      "label": "",
+      "style": {},
+      "data": {},
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in"
+    },
+    {
+      "id": "port-env-edge-environment",
+      "type": "environment",
+      "source": "twilite-repair-cafe-guide",
+      "target": "twilite-repair-cafe-guide-env-environment",
+      "sourcePort": "environment",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "curved"
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/environment/root.node"
+      }
+    },
+    {
+      "id": "twilite-repair-cafe-guide-icon-glyph",
+      "type": "next-face",
+      "source": "twilite-repair-cafe-guide-icon",
+      "target": "twilite-repair-cafe-guide-glyph",
+      "label": "",
+      "style": {},
+      "data": {},
+      "sourcePort": "sequence-out",
+      "targetPort": "root"
+    },
+    {
+      "id": "twilite-repair-cafe-guide-derive-icon",
+      "type": "derived-view",
+      "source": "assemble-page-method",
+      "target": "twilite-repair-cafe-guide-icon",
+      "sourcePort": "result",
+      "targetPort": "root",
+      "label": "refreshes",
+      "style": {},
+      "data": {}
+    }
+  ],
+  "settings": {
+    "github": {
+      "repo": "TwiliteLLC/public",
+      "path": "products/twilite/project/repair-cafe-guide/root.node",
+      "branch": "main"
+    }
+  }
+}
