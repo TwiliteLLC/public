@@ -689,7 +689,7 @@
         },
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f0e6;color:#9b4a32'><div style='display:flex;align-items:center;justify-content:center;height:100%;font-size:34cqw'>✉</div></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:#f4f0e6;padding:14cqw'><div style='width:100%;aspect-ratio:1'><svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 135 135'><rect width='135' height='135' fill='#655c8a'/><path d='M20 42H115V105H20Z' fill='#f4f0e6'/><path d='M20 42 67 78 115 42' fill='none' stroke='#655c8a' stroke-width='6'/><circle cx='104' cy='34' r='15' fill='#e5a83e'/></svg></div></div></div>"
         }
       }
     },
@@ -861,7 +861,7 @@
         "semanticLevel": "icon",
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f0e6;color:#9b4a32'><div style='display:flex;align-items:center;justify-content:center;height:100%;font-size:34cqw'>✉</div></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;height:100%;padding:4.5cqw;background:#f4f0e6;color:#272727;font-family:system-ui,-apple-system,Segoe UI,sans-serif;display:flex;flex-direction:column;overflow:hidden'><div style='border-top:1.1cqw solid #655c8a;border-bottom:1px solid #272727;padding:1.4cqw 0;font-size:3.5cqw;font-weight:800;letter-spacing:.13em'>AI SORTING</div><div style='display:flex;flex:1;min-height:0;align-items:center;gap:3cqw'><div style='flex:1;min-width:0;font-size:9cqw;font-weight:850;letter-spacing:-.05em;line-height:1.02;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden'>Can your AI sort the inbox?</div><div style='width:31cqw;flex:0 0 auto;aspect-ratio:1'><svg xmlns='http://www.w3.org/2000/svg' width='100%' height='100%' viewBox='0 0 135 135'><rect width='135' height='135' fill='#655c8a'/><path d='M20 42H115V105H20Z' fill='#f4f0e6'/><path d='M20 42 67 78 115 42' fill='none' stroke='#655c8a' stroke-width='6'/><circle cx='104' cy='34' r='15' fill='#e5a83e'/></svg></div></div><div style='border-top:1px solid #272727;padding-top:1.5cqw;font-size:3cqw;font-weight:750;letter-spacing:.1em'>MADE-UP REPAIR CAFÉ</div></div></div>"
         }
       }
     },
