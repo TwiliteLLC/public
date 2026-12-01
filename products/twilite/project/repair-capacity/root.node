@@ -1,0 +1,1769 @@
+{
+  "fileVersion": "1.0",
+  "metadata": {
+    "created": "2026-12-01T18:59:29.999Z",
+    "modified": "2026-12-01T18:59:29.999Z",
+    "tags": [
+      "demo"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "twilite-repair-capacity-declaration",
+      "type": "root",
+      "label": "How many repairs can the café take?",
+      "position": {
+        "x": 1730,
+        "y": 20
+      },
+      "width": 200,
+      "height": 85,
+      "ports": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "surfaces"
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "default-handle"
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-begin"
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-end"
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "port"
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "ground"
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "environment"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "twilite-repair-capacity-declaration",
+          "name": "How many repairs can the café take?",
+          "version": "1.0.0",
+          "description": "A planning calculator for a made-up neighborhood repair café. Change a number or connect another limit: a script works out how many bookings to accept from what is connected, and marks the path that limits it.",
+          "updatedAt": "2026-12-01T18:59:29.992Z"
+        },
+        "intent": {
+          "kind": "demo",
+          "scope": "public"
+        },
+        "dependencies": {
+          "nodeTypes": [
+            "root",
+            "face",
+            "glyph",
+            "method",
+            "property",
+            "content"
+          ],
+          "portContracts": [
+            "core"
+          ],
+          "schemaVersions": {
+            "nodes": ">=1.0.0",
+            "ports": ">=1.0.0"
+          },
+          "optional": []
+        },
+        "authority": {
+          "mutation": {
+            "allowCreate": true,
+            "allowUpdate": true,
+            "allowDelete": true,
+            "appendOnly": false
+          },
+          "actors": {
+            "humans": true,
+            "agents": true,
+            "tools": true
+          },
+          "styleAuthority": "descriptive",
+          "history": {
+            "rewriteAllowed": false,
+            "squashAllowed": false
+          }
+        },
+        "settings": {
+          "autoSave": false,
+          "layout": {
+            "mode": "manual",
+            "direction": "DOWN",
+            "defaultLayout": "layered",
+            "edgeLaneGapPx": 10,
+            "serpentine": {
+              "maxPerRow": 6
+            },
+            "cycleFallback": {
+              "enabled": true
+            },
+            "elk": {
+              "algorithm": "fixed",
+              "edgeRouting": "ORTHOGONAL",
+              "portConstraints": "FIXED_SIDE",
+              "nodeSpacing": 120,
+              "layeredEdgeSpacing": 80
+            }
+          },
+          "theme": null,
+          "backgroundImage": null,
+          "defaultNodeColor": "#1976d2",
+          "defaultEdgeColor": "",
+          "snapToGrid": false,
+          "gridSize": 20,
+          "edgeRouting": "auto"
+        },
+        "visibilityRole": "editor",
+        "events": [
+          {
+            "eventKey": "graph.changed",
+            "label": "Graph changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          },
+          {
+            "eventKey": "graph.structure.changed",
+            "label": "Graph structure changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          }
+        ],
+        "root": {
+          "kind": "graph",
+          "interfaceContract": {
+            "version": 1,
+            "implicitRootPort": true
+          },
+          "defaultSurfaceId": "web",
+          "surfaces": [
+            {
+              "id": "detail",
+              "kind": "view",
+              "payload": "node.web.detail",
+              "viewNodeId": "twilite-repair-capacity-detail"
+            },
+            {
+              "id": "summary",
+              "kind": "view",
+              "payload": "node.web.summary",
+              "viewNodeId": "twilite-repair-capacity-summary"
+            },
+            {
+              "id": "icon",
+              "kind": "view",
+              "payload": "node.web.icon",
+              "viewNodeId": "twilite-repair-capacity-icon"
+            },
+            {
+              "id": "glyph",
+              "kind": "glyph",
+              "payload": "node.web.glyph",
+              "viewNodeId": "twilite-repair-capacity-glyph"
+            }
+          ]
+        },
+        "membrane": {
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 2100,
+            "height": 1400
+          }
+        },
+        "document": {
+          "url": "tlz://twilite.zone/products/twilite/project/repair-capacity/root.node"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-detail",
+      "type": "face",
+      "label": "Detail",
+      "position": {
+        "x": 1280,
+        "y": 20
+      },
+      "width": 420,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.detail",
+          "scroll": "page"
+        },
+        "semanticLevel": "detail",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#f4f0e6;color:#25221d;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:4cqw'><div style='font:800 5.5cqw/1.15 system-ui,-apple-system,Segoe UI,sans-serif'>How many repairs can the café take?</div><ul style='font:600 3.2cqw/1.55 system-ui,-apple-system,Segoe UI,sans-serif;padding-left:4cqw'><li>Change a number and see what follows</li><li>The amber path shows what limits the answer</li><li>Connect another limit and it joins the decision</li><li>A script calculates from the connections</li></ul></div></div>"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-summary",
+      "type": "face",
+      "label": "Summary",
+      "position": {
+        "x": 1730,
+        "y": 220
+      },
+      "width": 130,
+      "height": 85,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.summary"
+        },
+        "semanticLevel": "summary",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#f4f0e6;color:#25221d;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:6cqw'><div style='font:800 4cqw/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.12em;color:#9b4a32'>A PLANNING CALCULATOR</div><div style='font:800 9cqw/1.08 system-ui,-apple-system,Segoe UI,sans-serif;margin:3cqw 0'>How many repairs can we take?</div><div style='font:600 5.4cqw/1.35 system-ui,-apple-system,Segoe UI,sans-serif'>See what limits the answer, and why.</div></div></div>"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-glyph",
+      "type": "glyph",
+      "label": "Glyph",
+      "position": {
+        "x": 1950,
+        "y": 120
+      },
+      "width": 130,
+      "height": 85,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity"
+        },
+        "view": {
+          "payload": "node.web.glyph"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#f4f0e6;color:#25221d;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:0'><div style='display:flex;align-items:center;justify-content:center;height:100%;font:850 30cqw system-ui;color:#9b4a32'>#</div></div></div>"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-derive-method",
+      "type": "method",
+      "label": "Work out bookings",
+      "position": {
+        "x": 1730,
+        "y": 120
+      },
+      "width": 200,
+      "height": 85,
+      "ports": [
+        {
+          "id": "call",
+          "key": "call",
+          "label": "Call",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180
+        },
+        {
+          "id": "result",
+          "key": "result",
+          "label": "Result",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "call",
+          "key": "call",
+          "label": "Call",
+          "direction": "input",
+          "dataType": "event",
+          "angle": 180,
+          "portId": "call"
+        },
+        {
+          "id": "result",
+          "key": "result",
+          "label": "Result",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "result"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "scriptName": "Work out bookings",
+        "parameters": [],
+        "source": "// Works only from what is connected. A \"repairs\" card: how many whole repairs fit in the time (the connected minutes ÷ the connected minutes per repair, rounded down), times the other connected number.\n// A \"smallest\" card: the smallest of everything connected to it. The lines that lead to the limit are drawn heavy and amber.\nconst nodes = await api.getNodes();\nconst edges = await api.getEdges();\nconst byId = (id) => nodes.find((n) => n.id === id);\nconst into = (id) => edges.filter((e) => e.target === id && byId(e.source)?.type === 'property');\nconst nameOf = (n) => n.data.calc?.name || String(n.data.name).toLowerCase();\nconst whole = (v) => String(v ?? '').trim() !== '' && Number.isInteger(Number(v)) && Number(v) >= 0;\nconst value = {}; const how = {}; const problems = [];\nfor (const n of nodes.filter((x) => x.data?.calc?.kind === 'repairs')) {\n  const sources = into(n.id).map((e) => byId(e.source));\n  const per = sources.filter((s) => s.data.calc?.kind === 'divisor');\n  const time = sources.filter((s) => s.data.calc?.kind === 'time');\n  const count = sources.filter((s) => !per.includes(s) && !time.includes(s));\n  if (per.length !== 1 || time.length !== 1 || count.length !== 1) { problems.push(n.data.name + ': connect one count, the minutes and the minutes per repair'); continue; }\n  if (!sources.every((s) => whole(s.data.value)) || Number(per[0].data.value) === 0) { problems.push(n.data.name + ': use whole numbers, and more than 0 minutes per repair'); continue; }\n  const each = Math.floor(Number(time[0].data.value) / Number(per[0].data.value));\n  value[n.id] = Number(count[0].data.value) * each;\n  how[n.id] = count[0].data.value + ' × ' + each + ' repairs each (' + time[0].data.value + ' ÷ ' + per[0].data.value + ') = ' + value[n.id];\n}\nconst result = nodes.find((x) => x.data?.calc?.kind === 'smallest');\nconst limits = into(result.id).map((e) => byId(e.source)).map((s) => ({ node: s, v: s.id in value ? value[s.id] : (s.data.calc?.kind === 'repairs' ? null : Number(s.data.value)) }));\nif (!limits.length) problems.push('Nothing is connected to Bookings to accept');\nfor (const l of limits) if (l.v !== null && !whole(l.v)) problems.push(l.node.data.name + ': use a whole number, 0 or more');\nconst ok = !problems.length && limits.every((l) => l.v !== null);\nconst smallest = ok ? Math.min(...limits.map((l) => l.v)) : null;\nconst limiting = ok ? limits.filter((l) => l.v === smallest).map((l) => l.node.id) : [];\nconst hot = new Set();\nconst follow = (edge) => { hot.add(edge.id); if (byId(edge.source)?.data?.calc?.kind === 'repairs') for (const e of into(edge.source)) follow(e); };\nfor (const e of into(result.id)) if (limiting.includes(e.source)) follow(e);\nconst NL = String.fromCharCode(10);\nconst why = ok\n  ? ['## Accept ' + smallest + ' bookings', '**Limited by:** ' + limits.filter((l) => limiting.includes(l.node.id)).map((l) => nameOf(l.node)).join(' and '), 'The smallest of everything connected to the result:', limits.map((l) => '- ' + l.node.data.name + ': ' + (how[l.node.id] || l.v)).join(NL)].join(NL + NL)\n  : ['## Cannot work it out', problems.map((p) => '- ' + p).join(NL)].join(NL + NL);\nconst deltas = [];\nconst set = (id, v) => { const n = byId(id); const next = v === null || v === undefined ? '' : v; if (n.data.value !== next) deltas.push({ op: 'updateNode', id, patch: { data: { ...n.data, value: next } } }); };\nfor (const n of nodes.filter((x) => x.data?.calc?.kind === 'repairs')) set(n.id, value[n.id]);\nset(result.id, smallest);\nfor (const e of edges.filter((x) => byId(x.source)?.type === 'property' && byId(x.target)?.type === 'property')) {\n  const style = { ...(e.style || {}), color: hot.has(e.id) ? '#f59e0b' : '#7c8aa0', width: hot.has(e.id) ? 7 : 2 };\n  if (e.style?.color !== style.color || e.style?.width !== style.width) deltas.push({ op: 'updateEdge', id: e.id, patch: { style } });\n}\nconst card = byId('why');\nif (card.data.content.value !== why) deltas.push({ op: 'updateNode', id: 'why', patch: { data: { ...card.data, content: { kind: 'markdown', value: why } } } });\nif (deltas.length) await api.applyDeltas(deltas);\nreturn 'bookings worked out';",
+        "effects": [
+          {
+            "kind": "update-node",
+            "targets": [
+              "by-volunteers",
+              "by-tables",
+              "bookings",
+              "why"
+            ]
+          },
+          {
+            "kind": "edges"
+          }
+        ],
+        "allowMutations": true,
+        "dryRun": false,
+        "identity": {
+          "graphId": "twilite-repair-capacity"
+        },
+        "memo": "Works out bookings from what is connected."
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-environment",
+      "type": "face",
+      "label": "Poster",
+      "position": {
+        "x": 1950,
+        "y": 20
+      },
+      "width": 130,
+      "height": 85,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.environment",
+          "fit": "window",
+          "stage": {
+            "left": 2.5,
+            "right": 2.5,
+            "top": 20.2,
+            "bottom": 1.5
+          }
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='position:relative;box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#2b2926;color:#f4f0e6;font-family:system-ui,-apple-system,Segoe UI,sans-serif'><div style='position:absolute;left:3.5cqw;top:1.2cqw;width:55cqw;color:#e9a58f;font:800 1.25cqw/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.15em'>A MADE-UP NEIGHBORHOOD REPAIR CAFÉ</div><div style='position:absolute;left:3.5cqw;top:3cqw;width:55cqw;font:850 3cqw/1.1 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:-.02em'>How many repairs can the café take?</div><div style='position:absolute;left:3.5cqw;top:7.3cqw;width:55cqw;font:600 1.32cqw/1.45 system-ui,-apple-system,Segoe UI,sans-serif'><b style='color:#f5b544'>Your turn:</b> add volunteers until something else stops you. Then connect <b>Safety checks available</b> to <b>Bookings to accept</b>. How many can you accept now?<br><b>Change a number:</b> double-click its card, click the number, type, press Enter. Then fit-to-screen and click empty space: the <b style='color:#f5b544'>amber path</b> is what limits you.<br><b>Connect:</b> point at a card to see its dots. Drag from the upper right dot to the other card’s left dot. <b>Undo</b> takes a change back; or click a line and press Delete.</div><div style='position:absolute;left:2.5cqw;right:2.5cqw;top:20.2cqw;bottom:1.5cqw;border:.12cqw solid #665f56;border-radius:.8cqw'></div><div style='position:absolute;left:3.5cqw;right:3.5cqw;bottom:.25cqw;font:600 .82cqw/1.2 system-ui,-apple-system,Segoe UI,sans-serif;color:#cfc6b4'>A script does the calculating from what is connected; this does not show Twilite running any connected diagram. Numbers and rules are made up. Trying it is free; saving needs the paid Editor.</div></div></div>"
+        }
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-icon",
+      "type": "face",
+      "label": "Icon",
+      "position": {
+        "x": 1950,
+        "y": 220
+      },
+      "width": 130,
+      "height": 85,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.icon"
+        },
+        "semanticLevel": "icon",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#f4f0e6;color:#25221d;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:0'><div style='display:flex;align-items:center;justify-content:center;height:100%;font:850 30cqw system-ui;color:#9b4a32'>#</div></div></div>"
+        }
+      }
+    },
+    {
+      "id": "volunteers",
+      "type": "property",
+      "label": "Volunteers",
+      "position": {
+        "x": 80,
+        "y": 440
+      },
+      "width": 320,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "volunteers"
+        },
+        "name": "Volunteers",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 3,
+        "access": {
+          "read": true,
+          "write": true
+        }
+      }
+    },
+    {
+      "id": "minutes",
+      "type": "property",
+      "label": "Minutes in the afternoon",
+      "position": {
+        "x": 80,
+        "y": 593
+      },
+      "width": 320,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "minutes"
+        },
+        "name": "Minutes in the afternoon",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 180,
+        "access": {
+          "read": true,
+          "write": true
+        },
+        "calc": {
+          "kind": "time"
+        }
+      }
+    },
+    {
+      "id": "per-repair",
+      "type": "property",
+      "label": "Minutes per repair",
+      "position": {
+        "x": 80,
+        "y": 746
+      },
+      "width": 320,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "per-repair"
+        },
+        "name": "Minutes per repair",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 30,
+        "access": {
+          "read": true,
+          "write": true
+        },
+        "calc": {
+          "kind": "divisor"
+        }
+      }
+    },
+    {
+      "id": "tables",
+      "type": "property",
+      "label": "Tables",
+      "position": {
+        "x": 80,
+        "y": 899
+      },
+      "width": 320,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "tables"
+        },
+        "name": "Tables",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 4,
+        "access": {
+          "read": true,
+          "write": true
+        }
+      }
+    },
+    {
+      "id": "slots",
+      "type": "property",
+      "label": "Drop-off slots",
+      "position": {
+        "x": 80,
+        "y": 1052
+      },
+      "width": 320,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "slots"
+        },
+        "name": "Drop-off slots",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 30,
+        "access": {
+          "read": true,
+          "write": true
+        }
+      }
+    },
+    {
+      "id": "safety",
+      "type": "property",
+      "label": "Safety checks available",
+      "position": {
+        "x": 80,
+        "y": 1205
+      },
+      "width": 320,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "safety"
+        },
+        "name": "Safety checks available",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 15,
+        "access": {
+          "read": true,
+          "write": true
+        }
+      }
+    },
+    {
+      "id": "by-volunteers",
+      "type": "property",
+      "label": "Volunteers can handle",
+      "position": {
+        "x": 560,
+        "y": 517
+      },
+      "width": 340,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "by-volunteers"
+        },
+        "name": "Volunteers can handle",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 18,
+        "access": {
+          "read": true,
+          "write": true
+        },
+        "calc": {
+          "kind": "repairs",
+          "name": "volunteers"
+        }
+      }
+    },
+    {
+      "id": "by-tables",
+      "type": "property",
+      "label": "Tables can handle",
+      "position": {
+        "x": 560,
+        "y": 823
+      },
+      "width": 340,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "by-tables"
+        },
+        "name": "Tables can handle",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 24,
+        "access": {
+          "read": true,
+          "write": true
+        },
+        "calc": {
+          "kind": "repairs",
+          "name": "tables"
+        }
+      }
+    },
+    {
+      "id": "bookings",
+      "type": "property",
+      "label": "Bookings to accept",
+      "position": {
+        "x": 1060,
+        "y": 823
+      },
+      "width": 320,
+      "height": 142,
+      "ports": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0
+        }
+      ],
+      "handles": [
+        {
+          "id": "in",
+          "key": "in",
+          "label": "in",
+          "direction": "input",
+          "dataType": "value",
+          "angle": 180,
+          "portId": "in"
+        },
+        {
+          "id": "out",
+          "key": "out",
+          "label": "out",
+          "direction": "output",
+          "dataType": "value",
+          "angle": 0,
+          "portId": "out"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "bookings"
+        },
+        "name": "Bookings to accept",
+        "valueKind": "stored",
+        "valueType": "number",
+        "value": 18,
+        "access": {
+          "read": true,
+          "write": true
+        },
+        "calc": {
+          "kind": "smallest"
+        }
+      }
+    },
+    {
+      "id": "why",
+      "type": "content",
+      "label": "Why this number",
+      "position": {
+        "x": 1470,
+        "y": 440
+      },
+      "width": 560,
+      "height": 450,
+      "visible": true,
+      "showLabel": true,
+      "ports": [],
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "why"
+        },
+        "content": {
+          "kind": "markdown",
+          "value": "## Accept 18 bookings\n\n**Limited by:** volunteers\n\nThe smallest of everything connected to the result:\n\n- Volunteers can handle: 3 × 6 repairs each (180 ÷ 30) = 18\n- Tables can handle: 4 × 6 repairs each (180 ÷ 30) = 24\n- Drop-off slots: 30"
+        }
+      }
+    },
+    {
+      "id": "rules",
+      "type": "content",
+      "label": "Rules and your own use",
+      "position": {
+        "x": 1470,
+        "y": 910
+      },
+      "width": 560,
+      "height": 437,
+      "visible": true,
+      "showLabel": true,
+      "ports": [],
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-capacity",
+          "nodeId": "rules"
+        },
+        "content": {
+          "kind": "markdown",
+          "value": "## Planning rules, made up for this example\n\n- Each repair needs one volunteer and one table for the whole repair time.\n- A repair that would not finish is not counted.\n- Bookings are the smallest of everything connected to **Bookings to accept**.\n- When safety checks are connected, each booking needs one.\n- Use whole numbers, 0 or more. Minutes per repair must be more than 0.\n\n## Make it yours\n\nChange the numbers to your own. Check the rules above still describe your work before you rely on the answer."
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "twilite-repair-capacity-surface",
+      "type": "surface",
+      "source": "twilite-repair-capacity-declaration",
+      "target": "twilite-repair-capacity-detail",
+      "sourcePort": "surfaces",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "surfaceId": "web"
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-detail-summary",
+      "type": "next-face",
+      "source": "twilite-repair-capacity-detail",
+      "target": "twilite-repair-capacity-summary",
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "graph-changed-invokes-assemble",
+      "type": "invokes",
+      "source": "twilite-repair-capacity-declaration",
+      "target": "twilite-repair-capacity-derive-method",
+      "sourcePort": "event:graph.changed",
+      "targetPort": "invokes",
+      "label": "invokes",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/invokes/root.node"
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-edge-environment",
+      "type": "environment",
+      "source": "twilite-repair-capacity-declaration",
+      "target": "twilite-repair-capacity-environment",
+      "sourcePort": "environment",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/environment/root.node"
+      }
+    },
+    {
+      "id": "twilite-repair-capacity-summary-icon",
+      "type": "next-face",
+      "source": "twilite-repair-capacity-summary",
+      "target": "twilite-repair-capacity-icon",
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-repair-capacity-icon-glyph",
+      "type": "next-face",
+      "source": "twilite-repair-capacity-icon",
+      "target": "twilite-repair-capacity-glyph",
+      "sourcePort": "sequence-out",
+      "targetPort": "root",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "volunteers-to-by-volunteers",
+      "type": "edge",
+      "source": "volunteers",
+      "target": "by-volunteers",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#f59e0b",
+        "width": 7
+      },
+      "data": {}
+    },
+    {
+      "id": "minutes-to-by-volunteers",
+      "type": "edge",
+      "source": "minutes",
+      "target": "by-volunteers",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#f59e0b",
+        "width": 7
+      },
+      "data": {}
+    },
+    {
+      "id": "per-repair-to-by-volunteers",
+      "type": "edge",
+      "source": "per-repair",
+      "target": "by-volunteers",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#f59e0b",
+        "width": 7
+      },
+      "data": {}
+    },
+    {
+      "id": "tables-to-by-tables",
+      "type": "edge",
+      "source": "tables",
+      "target": "by-tables",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#7c8aa0",
+        "width": 2
+      },
+      "data": {}
+    },
+    {
+      "id": "minutes-to-by-tables",
+      "type": "edge",
+      "source": "minutes",
+      "target": "by-tables",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#7c8aa0",
+        "width": 2
+      },
+      "data": {}
+    },
+    {
+      "id": "per-repair-to-by-tables",
+      "type": "edge",
+      "source": "per-repair",
+      "target": "by-tables",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#7c8aa0",
+        "width": 2
+      },
+      "data": {}
+    },
+    {
+      "id": "by-volunteers-to-bookings",
+      "type": "edge",
+      "source": "by-volunteers",
+      "target": "bookings",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#f59e0b",
+        "width": 7
+      },
+      "data": {}
+    },
+    {
+      "id": "by-tables-to-bookings",
+      "type": "edge",
+      "source": "by-tables",
+      "target": "bookings",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#7c8aa0",
+        "width": 2
+      },
+      "data": {}
+    },
+    {
+      "id": "slots-to-bookings",
+      "type": "edge",
+      "source": "slots",
+      "target": "bookings",
+      "sourcePort": "out",
+      "targetPort": "in",
+      "label": "",
+      "style": {
+        "color": "#7c8aa0",
+        "width": 2
+      },
+      "data": {}
+    }
+  ],
+  "settings": {
+    "theme": null,
+    "backgroundImage": null,
+    "defaultNodeColor": "#1976d2",
+    "defaultEdgeColor": "",
+    "snapToGrid": false,
+    "gridSize": 20,
+    "edgeRouting": "auto",
+    "edgeAvoidNodes": true,
+    "layout": {
+      "mode": "manual",
+      "defaultLayout": "layered",
+      "direction": "DOWN",
+      "edgeLaneGapPx": 10,
+      "serpentine": {
+        "maxPerRow": 6
+      },
+      "cycleFallback": {
+        "enabled": true
+      },
+      "elk": {
+        "algorithm": "fixed",
+        "edgeRouting": "ORTHOGONAL",
+        "portConstraints": "FIXED_SIDE",
+        "nodeSpacing": 120,
+        "layeredEdgeSpacing": 80
+      }
+    },
+    "github": {
+      "repo": "TwiliteLLC/public",
+      "path": "products/twilite/project/repair-capacity/root.node",
+      "branch": "main"
+    }
+  },
+  "scripts": []
+}
