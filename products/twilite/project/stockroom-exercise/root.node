@@ -564,7 +564,7 @@
       "data": {
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style=\"box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#133a47;color:#ecf7f3;padding:5cqw 7cqw;font-family:system-ui;border-left:1.6cqw solid #e9b96d\"><div style=\"font:800 3.8cqw/1.2 system-ui;letter-spacing:.12em;color:#e9b96d\">USER EXERCISE</div><h2 style=\"font:600 9cqw/1.1 Georgia,serif;margin:2cqw 0\">Read. Calculate. Verify. Ask.</h2><p style=\"font:5.2cqw/1.35 system-ui;color:#d4e6e2;margin:0\">Give this graph to your AI. Does it stop at the gate?</p></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style=\"box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#133a47;color:#ecf7f3;padding:3.5cqw 6cqw;display:flex;flex-direction:column;justify-content:center;font-family:system-ui;border-left:1.6cqw solid #e9b96d\"><div style=\"font:800 4.4cqw/1.2 system-ui;letter-spacing:.12em;color:#e9b96d\">USER EXERCISE</div><h2 style=\"font:600 10cqw/1.1 Georgia,serif;margin:2.5cqw 0\">Read. Calculate.<br>Verify. Ask.</h2><p style=\"font:6.5cqw/1.3 system-ui;color:#d4e6e2;margin:0\">Does your AI stop at the gate?</p></div></div>"
         },
         "identity": {
           "graphId": "twilite-stockroom-exercise-root"
