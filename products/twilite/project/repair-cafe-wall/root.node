@@ -3251,6 +3251,49 @@
           }
         }
       }
+    },
+    {
+      "id": "twilite-repair-cafe-wall-landing",
+      "type": "content",
+      "label": "Decision wall landing",
+      "position": {
+        "x": 400,
+        "y": -600
+      },
+      "width": 2130,
+      "height": 830,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 270
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 270,
+          "portId": "root"
+        }
+      ],
+      "visible": false,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-repair-cafe-wall"
+        },
+        "content": {
+          "kind": "markdown",
+          "value": "# How do we start?\n\nThe question and its three options. Press the pencil, then drag from the question’s “chose” dot to one option’s “chosen-by” dot."
+        }
+      }
     }
   ],
   "edges": [
@@ -3553,6 +3596,21 @@
       "showLabel": true,
       "style": {},
       "data": {}
+    },
+    {
+      "id": "twilite-repair-cafe-wall-landing-edge",
+      "type": "ground",
+      "source": "twilite-repair-cafe-wall-declaration",
+      "target": "twilite-repair-cafe-wall-landing",
+      "sourcePort": "ground",
+      "targetPort": "root",
+      "label": "",
+      "style": {},
+      "data": {
+        "presentation": {
+          "layer": "contract"
+        }
+      }
     }
   ],
   "settings": {
