@@ -644,7 +644,7 @@
         "semanticLevel": "summary",
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#f4f0e6;color:#25221d;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:6cqw'><div style='font:800 4cqw/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.12em;color:#9b4a32'>FOLLOW THE CONNECTIONS</div><div style='font:800 9cqw/1.08 system-ui,-apple-system,Segoe UI,sans-serif;margin:3cqw 0'>Waiting for repair parts</div><div style='font:600 5.4cqw/1.35 system-ui,-apple-system,Segoe UI,sans-serif'>Which repairs does a late supplier stop?</div></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#f4f0e6;color:#25221d;font-family:system-ui,-apple-system,Segoe UI,sans-serif;padding:5.5cqw'><div style='font:800 4.4cqw/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.12em;color:#9b4a32'>FOLLOW THE CONNECTIONS</div><div style='font:800 10cqw/1.08 system-ui,-apple-system,Segoe UI,sans-serif;margin:2.5cqw 0'>Waiting for repair parts</div><div style='font:600 5.7cqw/1.3 system-ui,-apple-system,Segoe UI,sans-serif'>Which repairs does a late supplier stop?</div></div></div>"
         }
       }
     },

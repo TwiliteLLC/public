@@ -643,7 +643,7 @@
         "semanticLevel": "summary",
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f0e6;color:#25221d;padding:6cqw'><div style='font:800 4cqw/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.12em;color:#9b4a32'>TRY IT WITH YOUR AI</div><div style='font:800 9cqw/1.08 system-ui,-apple-system,Segoe UI,sans-serif;margin:3cqw 0'>Repair café request inbox</div><div style='font:600 5.4cqw/1.35 system-ui,-apple-system,Segoe UI,sans-serif'>Your AI sorts. A script checks the form. You judge the choices.</div></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;overflow:hidden;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f4f0e6;color:#25221d;padding:5.5cqw'><div style='font:800 4.4cqw/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.12em;color:#9b4a32'>TRY IT WITH YOUR AI</div><div style='font:800 10cqw/1.08 system-ui,-apple-system,Segoe UI,sans-serif;margin:2.5cqw 0'>Repair café request inbox</div><div style='font:600 5.7cqw/1.3 system-ui,-apple-system,Segoe UI,sans-serif'>Your AI sorts. A script checks the form. You judge the choices.</div></div></div>"
         }
       }
     },
