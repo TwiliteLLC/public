@@ -701,7 +701,7 @@
     {
       "id": "releases-hub-detail",
       "type": "face",
-      "label": "Latest release · 2 December 2026 page",
+      "label": "Latest release · 5 December 2026 page",
       "position": {
         "x": -640,
         "y": 240
@@ -743,7 +743,7 @@
         "semanticLevel": "detail",
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%;overflow:auto;background:#F4F0E6;font-family:Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#292D2C'><div style='box-sizing:border-box;min-height:100%;padding:4.4cqw 7cqw 5cqw'><div style='padding:1.4cqw 0;border-top:.4cqw solid #292D2C;border-bottom:.1cqw solid #292D2C;display:flex;justify-content:space-between;font:700 1.3cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.3em;text-transform:uppercase;color:#354B58'><span>Release notes</span><span style='color:#b45309'>2 December 2026</span></div><div style='font:850 8.2cqw/1.02 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:-.05em;margin:3cqw 0 .8cqw;color:#292D2C'>Release notes: 2 December 2026</div><div style='font:400 2.2cqw/1.5 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:2cqw;max-width:62cqw'>Explore graph-shaped work through eight practical demonstrations and a hands-on repair café workspace. This release also reorganizes the editor panels and corrects the public endpoint supplied to connected AI agents.</div><div style='margin-top:3cqw'><div style='font:700 1.3cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#b45309;margin-bottom:1.2cqw'>Highlights</div><div style='font:600 1.9cqw/1.5 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C;margin-top:.5cqw'><span style='color:#b45309'>◆</span> Explore a repair café workspace and try an AI task board</div><div style='font:600 1.9cqw/1.5 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C;margin-top:.5cqw'><span style='color:#b45309'>◆</span> Discover eight graph-shaped activities</div></div><div style='display:flex;justify-content:space-between;align-items:baseline;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(53,75,88,.35)'><span style='font:700 1.5cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#15803d'>New</span><span style='font:600 1.4cqw/1 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b'>2 changes</span></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #15803d'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Explore a repair café workspace and try an AI task board</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>A new hands-on interface lesson brings seven areas of a fictional repair café together. Open graphs side by side, zoom out to see the workspace, and explore decisions, documents, calculations, data and AI sorting. The pilot task board lets a connected AI change task statuses while people retain control of everything else.</div><div style='margin-top:1cqw;font:600 1.5cqw/1.4 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#354B58;overflow-wrap:anywhere'>tlz://twilite.zone/tutorial/interface/cafe-workspace/root.node</div></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #15803d'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Discover eight graph-shaped activities</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>The Tutorial now includes a showcase of eight demos covering visual thinking, connected knowledge, rich documents, operational workflows, AI applications, calculations, connected data and spatial workspaces. Each opens a practical example of what you can do with a graph.</div><div style='margin-top:1cqw;font:600 1.5cqw/1.4 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#354B58;overflow-wrap:anywhere'>tlz://twilite.zone/tutorial/graph-activities/root.node</div></div><div style='display:flex;justify-content:space-between;align-items:baseline;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(53,75,88,.35)'><span style='font:700 1.5cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#1d4ed8'>Changed</span><span style='font:600 1.4cqw/1 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b'>1 change</span></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #1d4ed8'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Separate panels for graph elements and checks</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>The left Elements panel brings together the Legend, Nodes and Edges. The right Check panel holds Source and Diagnostics, with Diagnostics accessible from the browser menu and View Source opening the source tab. Each panel keeps its own view.</div></div><div style='display:flex;justify-content:space-between;align-items:baseline;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(53,75,88,.35)'><span style='font:700 1.5cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#b45309'>Fixed</span><span style='font:600 1.4cqw/1 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b'>1 change</span></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #b45309'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Agent connections use Twilite&#39;s public address</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>When you create an agent connection, Twilite now supplies the public endpoint rather than an internal server address, so an external AI can reach it.</div></div></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%;overflow:auto;background:#F4F0E6;font-family:Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#292D2C'><div style='box-sizing:border-box;min-height:100%;padding:4.4cqw 7cqw 5cqw'><div style='padding:1.4cqw 0;border-top:.4cqw solid #292D2C;border-bottom:.1cqw solid #292D2C;display:flex;justify-content:space-between;font:700 1.3cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.3em;text-transform:uppercase;color:#354B58'><span>Release notes</span><span style='color:#b45309'>5 December 2026</span></div><div style='font:850 8.2cqw/1.02 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:-.05em;margin:3cqw 0 .8cqw;color:#292D2C'>Release notes: 5 December 2026</div><div style='font:400 2.2cqw/1.5 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:2cqw;max-width:62cqw'>Graphs can now retrieve information from supported outside services through an approved action. This release introduces live weather readings, remembered approvals, and cleaner browsing.</div><div style='margin-top:3cqw'><div style='font:700 1.3cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#b45309;margin-bottom:1.2cqw'>Highlights</div><div style='font:600 1.9cqw/1.5 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C;margin-top:.5cqw'><span style='color:#b45309'>◆</span> Let a graph read from an outside service</div><div style='font:600 1.9cqw/1.5 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C;margin-top:.5cqw'><span style='color:#b45309'>◆</span> Live weather readings on graph cards</div><div style='font:600 1.9cqw/1.5 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C;margin-top:.5cqw'><span style='color:#b45309'>◆</span> Remember approval for repeat refreshes</div></div><div style='display:flex;justify-content:space-between;align-items:baseline;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(53,75,88,.35)'><span style='font:700 1.5cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#15803d'>New</span><span style='font:600 1.4cqw/1 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b'>3 changes</span></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #15803d'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Let a graph read from an outside service</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>A Method can now request a supported outside service after you approve what will be sent and where the result will go. Connect a content card to the Method to give the card a Refresh action. The request runs only when you choose to run it, and the returned reading goes into that card, ready to save with the graph.</div></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #15803d'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Live weather readings on graph cards</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>A weather card can show a reading from MET Norway or clearly marked sample data. Refresh to see temperature, weather conditions, wind, humidity, cloud cover and expected rain, with the reading’s time and source. You can switch to the underlying data whenever you need it.</div></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #15803d'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Remember approval for repeat refreshes</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>Choose Approve and remember when a graph requests a reading, and subsequent presses of Refresh can run without another confirmation. The choice stays in your browser for your account, graph and Method. If the request changes, Twilite asks again, and you can forget saved approvals.</div></div><div style='display:flex;justify-content:space-between;align-items:baseline;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(53,75,88,.35)'><span style='font:700 1.5cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#1d4ed8'>Changed</span><span style='font:600 1.4cqw/1 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b'>1 change</span></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #1d4ed8'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Cleaner connections while browsing</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>When you browse a graph, unused connection ports stay hidden, keeping the cards easier to read. Connected ports and custom handle artwork remain available, and editing still exposes all ports so you can make connections.</div></div><div style='display:flex;justify-content:space-between;align-items:baseline;margin:4cqw 0 1.6cqw;padding-top:2cqw;border-top:.15cqw solid rgba(53,75,88,.35)'><span style='font:700 1.5cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#b45309'>Fixed</span><span style='font:600 1.4cqw/1 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b'>1 change</span></div><div style='margin-bottom:2.4cqw;padding:2.2cqw 2.6cqw;border-radius:0;background:#FCF9F1;border:1px solid #D4CABB;border-left:.7cqw solid #b45309'><div style='font:850 3.1cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#292D2C'>Cards handle unexpected memo and link values</div><div style='font:400 2.5cqw/1.55 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#334155;margin-top:.6cqw'>Cards no longer crash when a saved memo or link contains a value other than text.</div></div></div></div>"
         },
         "memo": "Derived from the newest published release's detail view; edit the release, then rebuild the collection.",
         "link": ""
@@ -752,7 +752,7 @@
     {
       "id": "releases-hub-summary",
       "type": "face",
-      "label": "Latest release · 2 December 2026 card",
+      "label": "Latest release · 5 December 2026 card",
       "position": {
         "x": 1440,
         "y": 0
@@ -793,7 +793,7 @@
         "semanticLevel": "summary",
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;padding:6cqw 7cqw 5cqw;border-radius:0;background:#F4F0E6;border:1px solid #C8BFB0;border-top:1.8cqw solid #354B58;color:#292D2C;overflow:hidden;display:flex;flex-direction:column;gap:3cqw'><div style='display:flex;justify-content:space-between;gap:2cqw;font:700 3cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#354B58;white-space:nowrap'><span>Release notes</span><span style='color:#b45309'>2 Dec 2026</span></div><div style='font:850 7.2cqw/1.05 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden'>Release notes: 2 December 2026</div><div style='display:flex;gap:3cqw;flex:1;min-height:0'><div style='flex:1;min-width:0;text-align:center;border-top:1cqw solid #15803d;padding-top:1.6cqw'><div style='font:700 13cqw/1 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#15803d'>2</div><div style='font:750 4.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#15803d;margin-top:1cqw'>New</div></div><div style='flex:1;min-width:0;text-align:center;border-top:1cqw solid #1d4ed8;padding-top:1.6cqw'><div style='font:700 13cqw/1 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#1d4ed8'>1</div><div style='font:750 4.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#1d4ed8;margin-top:1cqw'>Changed</div></div><div style='flex:1;min-width:0;text-align:center;border-top:1cqw solid #b45309;padding-top:1.6cqw'><div style='font:700 13cqw/1 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#b45309'>1</div><div style='font:750 4.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#b45309;margin-top:1cqw'>Fixed</div></div></div><div style='font:500 3.4cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis'><span style='color:#b45309'>◆</span> Explore a repair café workspace and try an AI task board</div></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='box-sizing:border-box;width:100%;height:100%;padding:6cqw 7cqw 5cqw;border-radius:0;background:#F4F0E6;border:1px solid #C8BFB0;border-top:1.8cqw solid #354B58;color:#292D2C;overflow:hidden;display:flex;flex-direction:column;gap:3cqw'><div style='display:flex;justify-content:space-between;gap:2cqw;font:700 3cqw/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#354B58;white-space:nowrap'><span>Release notes</span><span style='color:#b45309'>5 Dec 2026</span></div><div style='font:850 7.2cqw/1.05 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden'>Release notes: 5 December 2026</div><div style='display:flex;gap:3cqw;flex:1;min-height:0'><div style='flex:1;min-width:0;text-align:center;border-top:1cqw solid #15803d;padding-top:1.6cqw'><div style='font:700 13cqw/1 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#15803d'>3</div><div style='font:750 4.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#15803d;margin-top:1cqw'>New</div></div><div style='flex:1;min-width:0;text-align:center;border-top:1cqw solid #1d4ed8;padding-top:1.6cqw'><div style='font:700 13cqw/1 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#1d4ed8'>1</div><div style='font:750 4.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#1d4ed8;margin-top:1cqw'>Changed</div></div><div style='flex:1;min-width:0;text-align:center;border-top:1cqw solid #b45309;padding-top:1.6cqw'><div style='font:700 13cqw/1 Newsreader,Iowan Old Style,Palatino Linotype,Georgia,serif;color:#b45309'>1</div><div style='font:750 4.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#b45309;margin-top:1cqw'>Fixed</div></div></div><div style='font:500 3.4cqw/1.3 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis'><span style='color:#b45309'>◆</span> Let a graph read from an outside service</div></div></div>"
         },
         "memo": "Derived from the newest published release's summary view; edit the release, then rebuild the collection.",
         "link": ""
@@ -913,7 +913,7 @@
         "body": "Every published Twilite release, newest first. Open a release to see its changes.",
         "sort": "newest",
         "includeFolder": false,
-        "sourcesSummary": "10 portals · 10 members",
+        "sourcesSummary": "11 portals · 11 members",
         "identity": {
           "graphId": "releases-hub",
           "nodeId": "releases-hub-collection"
@@ -1067,7 +1067,7 @@
         },
         "content": {
           "kind": "html",
-          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='position:relative;box-sizing:border-box;width:100%;height:100%;overflow:hidden;background-color:#0b2012;background-image:radial-gradient(90cqw 55cqw at 12% -8%,color-mix(in srgb,#15803d 42%,transparent),transparent),repeating-linear-gradient(0deg,transparent 0,transparent 5.6cqw,color-mix(in srgb,#fde047 7%,transparent) 5.6cqw,color-mix(in srgb,#fde047 7%,transparent) 5.72cqw);font-family:Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#f0fdf4'><div style='position:absolute;left:4cqw;top:3cqw;font:800 1.4cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#fde047'>Twilite · Each version</div><div style='position:absolute;left:4cqw;top:5cqw;font:500 6.6cqw/1 Georgia,Iowan Old Style,Palatino Linotype,Times New Roman,serif;letter-spacing:-.02em;white-space:nowrap'>Release notes</div><div style='position:absolute;left:4cqw;width:37.49cqw;top:12.6cqw;font:italic 400 2cqw/1.35 Georgia,Iowan Old Style,Palatino Linotype,Times New Roman,serif;color:#bbf7d0'>Every release of Twilite, newest first.</div><div style='position:absolute;left:25cqw;top:19.93cqw;width:52.94cqw;height:25cqw;box-sizing:border-box;border-radius:2cqw;background:color-mix(in srgb,#fde047 6%,#0b2012);border:.28cqw solid color-mix(in srgb,#fde047 26%,#0b2012)'></div><div style='position:absolute;left:41.09cqw;top:11.33cqw;height:8.6cqw;display:flex;align-items:flex-end;gap:.35cqw'><i style='display:block;width:1.5cqw;height:7.7cqw;background:#fde047;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:9.1cqw;background:#14532d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.4cqw;height:6.3cqw;background:#22c55e;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.85cqw;height:8.4cqw;background:#bbf7d0;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.5cqw;height:5.6cqw;background:#15803d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:7cqw;background:#fde047;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.4cqw;height:9.1cqw;background:#166534;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.85cqw;height:6.3cqw;background:#86efac;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.5cqw;height:7.7cqw;background:#16a34a;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:5.6cqw;background:#fde047;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.4cqw;height:8.4cqw;background:#14532d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.85cqw;height:7cqw;background:#22c55e;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.5cqw;height:9.1cqw;background:#15803d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:6.3cqw;background:#bbf7d0;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i></div><div style='position:absolute;left:4cqw;right:4cqw;bottom:2.6cqw;display:grid;grid-template-columns:repeat(2,1fr);gap:3cqw;border-top:.2cqw solid color-mix(in srgb,#fde047 40%,transparent);padding-top:1.3cqw'><div style='min-width:0'><div style='font:800 1.25cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fde047;margin:0 0 .8cqw'>Jump to</div><div style='display:flex;flex-direction:column;gap:.5cqw;font:600 1.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-12-02/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 2 December 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-12-01/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 1 December 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-11-30/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 30 November 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-11-29/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 29 November 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-11-28/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 28 November 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-11-25/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 25 November 2026 →</a></div></div><div style='min-width:0'><div style='font:800 1.25cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fde047;margin:0 0 .8cqw'>Elsewhere</div><div style='display:flex;flex-direction:column;gap:.5cqw;font:600 1.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'><a href='tlz://twilite.zone/products/twilite/root.node' style='color:#f0fdf4;text-decoration:none'>Twilite →</a><a href='tlz://twilite.zone/root.node' style='color:#f0fdf4;text-decoration:none'>The Twilite Zone →</a></div></div></div></div></div>"
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='position:relative;box-sizing:border-box;width:100%;height:100%;overflow:hidden;background-color:#0b2012;background-image:radial-gradient(90cqw 55cqw at 12% -8%,color-mix(in srgb,#15803d 42%,transparent),transparent),repeating-linear-gradient(0deg,transparent 0,transparent 5.6cqw,color-mix(in srgb,#fde047 7%,transparent) 5.6cqw,color-mix(in srgb,#fde047 7%,transparent) 5.72cqw);font-family:Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;color:#f0fdf4'><div style='position:absolute;left:4cqw;top:3cqw;font:800 1.4cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#fde047'>Twilite · Each version</div><div style='position:absolute;left:4cqw;top:5cqw;font:500 6.6cqw/1 Georgia,Iowan Old Style,Palatino Linotype,Times New Roman,serif;letter-spacing:-.02em;white-space:nowrap'>Release notes</div><div style='position:absolute;left:4cqw;width:37.49cqw;top:12.6cqw;font:italic 400 2cqw/1.35 Georgia,Iowan Old Style,Palatino Linotype,Times New Roman,serif;color:#bbf7d0'>Every release of Twilite, newest first.</div><div style='position:absolute;left:25cqw;top:19.93cqw;width:52.94cqw;height:25cqw;box-sizing:border-box;border-radius:2cqw;background:color-mix(in srgb,#fde047 6%,#0b2012);border:.28cqw solid color-mix(in srgb,#fde047 26%,#0b2012)'></div><div style='position:absolute;left:41.09cqw;top:11.33cqw;height:8.6cqw;display:flex;align-items:flex-end;gap:.35cqw'><i style='display:block;width:1.5cqw;height:7.7cqw;background:#fde047;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:9.1cqw;background:#14532d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.4cqw;height:6.3cqw;background:#22c55e;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.85cqw;height:8.4cqw;background:#bbf7d0;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.5cqw;height:5.6cqw;background:#15803d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:7cqw;background:#fde047;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.4cqw;height:9.1cqw;background:#166534;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.85cqw;height:6.3cqw;background:#86efac;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.5cqw;height:7.7cqw;background:#16a34a;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:5.6cqw;background:#fde047;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.4cqw;height:8.4cqw;background:#14532d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:2.85cqw;height:7cqw;background:#22c55e;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.5cqw;height:9.1cqw;background:#15803d;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i><i style='display:block;width:1.95cqw;height:6.3cqw;background:#bbf7d0;border-radius:.25cqw .25cqw 0 0;box-shadow:inset -.2cqw 0 0 rgba(0,0,0,.28)'></i></div><div style='position:absolute;left:4cqw;right:4cqw;bottom:2.6cqw;display:grid;grid-template-columns:repeat(2,1fr);gap:3cqw;border-top:.2cqw solid color-mix(in srgb,#fde047 40%,transparent);padding-top:1.3cqw'><div style='min-width:0'><div style='font:800 1.25cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fde047;margin:0 0 .8cqw'>Jump to</div><div style='display:flex;flex-direction:column;gap:.5cqw;font:600 1.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-12-05/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 5 December 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-12-02/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 2 December 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-12-01/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 1 December 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-11-30/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 30 November 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-11-29/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 29 November 2026 →</a><a href='tlz://twilite.zone/products/twilite/release-notes/2026/2026-11-28/root.node' style='color:#f0fdf4;text-decoration:none'>Release notes: 28 November 2026 →</a></div></div><div style='min-width:0'><div style='font:800 1.25cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fde047;margin:0 0 .8cqw'>Elsewhere</div><div style='display:flex;flex-direction:column;gap:.5cqw;font:600 1.6cqw/1.2 Inter,system-ui,Segoe UI,Helvetica Neue,Arial,sans-serif'><a href='tlz://twilite.zone/products/twilite/root.node' style='color:#f0fdf4;text-decoration:none'>Twilite →</a><a href='tlz://twilite.zone/root.node' style='color:#f0fdf4;text-decoration:none'>The Twilite Zone →</a></div></div></div></div></div>"
         }
       }
     },
@@ -1255,11 +1255,99 @@
       }
     },
     {
+      "id": "releases-hub-member-2026-12-05",
+      "type": "portal",
+      "label": "Release notes: 5 December 2026",
+      "position": {
+        "x": 14,
+        "y": 21
+      },
+      "width": 303,
+      "height": 173,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/products/twilite/release-notes/2026/2026-12-05/root.node",
+        "sourceNodeId": "release-2026-12-05",
+        "target": {
+          "ref": "tlz://twilite.zone/products/twilite/release-notes/2026/2026-12-05/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open Release notes: 5 December 2026"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "releases-hub"
+        },
+        "security": "prompt"
+      }
+    },
+    {
       "id": "releases-hub-member-2026-12-02",
       "type": "portal",
       "label": "Release notes: 2 December 2026",
       "position": {
-        "x": 14,
+        "x": 357,
         "y": 21
       },
       "width": 303,
@@ -1347,7 +1435,7 @@
       "type": "portal",
       "label": "Release notes: 1 December 2026",
       "position": {
-        "x": 357,
+        "x": 700,
         "y": 21
       },
       "width": 303,
@@ -1435,7 +1523,7 @@
       "type": "portal",
       "label": "Release notes: 30 November 2026",
       "position": {
-        "x": 700,
+        "x": 1043,
         "y": 21
       },
       "width": 303,
@@ -1523,8 +1611,8 @@
       "type": "portal",
       "label": "Release notes: 29 November 2026",
       "position": {
-        "x": 1043,
-        "y": 21
+        "x": 14,
+        "y": 234
       },
       "width": 303,
       "height": 173,
@@ -1611,7 +1699,7 @@
       "type": "portal",
       "label": "Release notes: 28 November 2026",
       "position": {
-        "x": 14,
+        "x": 357,
         "y": 234
       },
       "width": 303,
@@ -1699,7 +1787,7 @@
       "type": "portal",
       "label": "Release notes: 25 November 2026",
       "position": {
-        "x": 357,
+        "x": 700,
         "y": 234
       },
       "width": 303,
@@ -1787,7 +1875,7 @@
       "type": "portal",
       "label": "Release notes: 24 November 2026",
       "position": {
-        "x": 700,
+        "x": 1043,
         "y": 234
       },
       "width": 303,
@@ -1875,8 +1963,8 @@
       "type": "portal",
       "label": "Release notes: 22 November 2026",
       "position": {
-        "x": 1043,
-        "y": 234
+        "x": 14,
+        "y": 447
       },
       "width": 303,
       "height": 173,
@@ -1963,7 +2051,7 @@
       "type": "portal",
       "label": "Release notes: 21 November 2026",
       "position": {
-        "x": 14,
+        "x": 357,
         "y": 447
       },
       "width": 303,
@@ -2051,7 +2139,7 @@
       "type": "portal",
       "label": "Release notes: 13 November 2026",
       "position": {
-        "x": 357,
+        "x": 700,
         "y": 447
       },
       "width": 303,
@@ -2256,6 +2344,17 @@
       }
     },
     {
+      "id": "edge-releases-hub-member-2026-12-05",
+      "type": "contains",
+      "source": "releases-hub-collection",
+      "target": "releases-hub-member-2026-12-05",
+      "sourcePort": "members",
+      "targetPort": "part-of",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
       "id": "edge-releases-hub-member-2026-12-02",
       "type": "contains",
       "source": "releases-hub-collection",
@@ -2406,7 +2505,7 @@
   },
   "metadata": {
     "created": "2026-11-30T14:54:42.407Z",
-    "modified": "2026-12-02T19:19:45.405Z",
+    "modified": "2026-12-05T21:54:29.619Z",
     "author": "",
     "tags": [
       "library",
