@@ -854,8 +854,8 @@
         },
         "capabilityProvenance": {
           "operationId": "weather.current@2",
-          "runId": "run-75d51b02-5df5-4eaa-b45c-c06f2af94094",
-          "receivedAt": "2026-12-05T20:27:59.376Z",
+          "runId": "run-a236a9b9-e023-4946-ad27-d09651087f3d",
+          "receivedAt": "2026-12-05T20:53:04.481Z",
           "transport": "live",
           "input": {
             "latitude": 29.95,
