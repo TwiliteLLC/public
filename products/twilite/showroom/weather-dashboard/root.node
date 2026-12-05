@@ -1,0 +1,1066 @@
+{
+  "fileVersion": "1.0",
+  "metadata": {
+    "created": "2026-12-05T21:00:00.000Z",
+    "modified": "2026-12-05T21:00:00.000Z",
+    "author": "",
+    "tags": [
+      "dashboard",
+      "weather",
+      "public"
+    ],
+    "preferredViewer": "https://twilite.zone"
+  },
+  "nodes": [
+    {
+      "id": "9472bdf3-ee7d-46dc-adef-05bcf9af518e",
+      "type": "root",
+      "label": "Weather",
+      "position": {
+        "x": -200,
+        "y": 760
+      },
+      "width": 520,
+      "height": 390,
+      "ports": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "event:graph.changed",
+          "key": "event:graph.changed",
+          "label": "event:graph.changed",
+          "direction": "output",
+          "dataType": "event",
+          "angle": 0,
+          "metadata": {
+            "eventKey": "graph.changed",
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event"
+          }
+        },
+        {
+          "id": "event:graph.structure.changed",
+          "key": "event:graph.structure.changed",
+          "label": "Graph structure changed",
+          "direction": "output",
+          "dataType": "event",
+          "angle": 160,
+          "role": "emits-event",
+          "allowedEdgeTypes": [
+            "invokes"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event",
+            "required": false,
+            "repeatable": true,
+            "eventKey": "graph.structure.changed",
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "method",
+                "targetPort": "invokes"
+              }
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "surfaces"
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "default-handle"
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-begin"
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-end"
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "port"
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "ground"
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "environment"
+        },
+        {
+          "id": "event:graph.changed",
+          "key": "event:graph.changed",
+          "label": "event:graph.changed",
+          "direction": "output",
+          "dataType": "event",
+          "angle": 0,
+          "metadata": {
+            "eventKey": "graph.changed",
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event"
+          },
+          "portId": "event:graph.changed"
+        },
+        {
+          "id": "event:graph.structure.changed",
+          "key": "event:graph.structure.changed",
+          "label": "Graph structure changed",
+          "direction": "output",
+          "dataType": "event",
+          "angle": 160,
+          "role": "emits-event",
+          "allowedEdgeTypes": [
+            "invokes"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "emits-event",
+            "required": false,
+            "repeatable": true,
+            "eventKey": "graph.structure.changed",
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "method",
+                "targetPort": "invokes"
+              }
+            ]
+          },
+          "portId": "event:graph.structure.changed"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "9472bdf3-ee7d-46dc-adef-05bcf9af518e",
+          "nodeId": "9472bdf3-ee7d-46dc-adef-05bcf9af518e",
+          "name": "Weather",
+          "version": "0.1.0",
+          "description": "A private weather reading, only when you ask: one approved request to MET Norway, written into a card.",
+          "updatedAt": "2026-12-05T21:00:00.000Z"
+        },
+        "intent": {
+          "kind": "dashboard",
+          "scope": "public"
+        },
+        "dependencies": {
+          "nodeTypes": [
+            "root",
+            "face",
+            "glyph",
+            "method",
+            "content"
+          ],
+          "portContracts": [
+            "core"
+          ],
+          "schemaVersions": {
+            "nodes": ">=1.0.0",
+            "ports": ">=1.0.0"
+          },
+          "optional": []
+        },
+        "authority": {
+          "mutation": {
+            "allowCreate": true,
+            "allowUpdate": true,
+            "allowDelete": true,
+            "appendOnly": false
+          },
+          "actors": {
+            "humans": true,
+            "agents": true,
+            "tools": true
+          },
+          "styleAuthority": "descriptive",
+          "history": {
+            "rewriteAllowed": false,
+            "squashAllowed": false
+          }
+        },
+        "settings": {
+          "autoSave": false,
+          "layout": {
+            "mode": "manual",
+            "direction": "DOWN",
+            "defaultLayout": "layered",
+            "edgeLaneGapPx": 10,
+            "serpentine": {
+              "maxPerRow": 6
+            },
+            "cycleFallback": {
+              "enabled": true
+            },
+            "elk": {
+              "algorithm": "fixed",
+              "edgeRouting": "ORTHOGONAL",
+              "portConstraints": "FIXED_SIDE",
+              "nodeSpacing": 120,
+              "layeredEdgeSpacing": 80
+            }
+          },
+          "theme": null,
+          "backgroundImage": null,
+          "defaultNodeColor": "#1976d2",
+          "defaultEdgeColor": "",
+          "snapToGrid": false,
+          "gridSize": 20,
+          "edgeRouting": "auto"
+        },
+        "visibilityRole": "editor",
+        "events": [
+          {
+            "eventKey": "graph.changed",
+            "label": "Graph changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          },
+          {
+            "eventKey": "graph.structure.changed",
+            "label": "Graph structure changed",
+            "payloadContract": {
+              "type": "object"
+            }
+          }
+        ],
+        "root": {
+          "kind": "graph",
+          "targetMode": "artifact",
+          "artifactKind": "dashboard",
+          "interfaceContract": {
+            "version": 1,
+            "implicitRootPort": true
+          },
+          "defaultSurfaceId": "web",
+          "surfaces": [
+            {
+              "id": "detail",
+              "kind": "view",
+              "payload": "node.web.detail",
+              "viewNodeId": "cdac5c94-a3ff-4fe2-b4f8-3c5d574ac187"
+            },
+            {
+              "id": "summary",
+              "kind": "view",
+              "payload": "node.web.summary",
+              "viewNodeId": "ef12d77b-aafd-4050-8cda-37ab12745157"
+            },
+            {
+              "id": "icon",
+              "kind": "view",
+              "payload": "node.web.icon",
+              "viewNodeId": "814d7e0a-bbdf-4c31-948c-4e00ad542f3a"
+            },
+            {
+              "id": "glyph",
+              "kind": "glyph",
+              "payload": "node.web.glyph",
+              "viewNodeId": "87b2c46b-c986-40a4-9037-b4196d39d310"
+            }
+          ]
+        },
+        "membrane": {
+          "bounds": {
+            "x": -260,
+            "y": -480,
+            "width": 1800,
+            "height": 1900
+          },
+          "clip": true
+        }
+      }
+    },
+    {
+      "id": "a9941f00-38f8-4d92-91a5-33fe7965b1fe",
+      "type": "face",
+      "label": "Weather environment",
+      "position": {
+        "x": 200,
+        "y": 760
+      },
+      "width": 400,
+      "height": 240,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "a9941f00-38f8-4d92-91a5-33fe7965b1fe"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.environment",
+          "fit": "window",
+          "stage": {
+            "left": 4,
+            "right": 4,
+            "top": 24,
+            "bottom": 8
+          }
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style='position:relative;box-sizing:border-box;width:100%;height:100%;background:#1f3b4d;color:#eef7fb;font-family:system-ui;overflow:hidden'><div style='position:absolute;inset:0;background:linear-gradient(160deg,#2c5a73,#1f3b4d 55%,#16293a)'></div><div style='position:absolute;left:4cqw;right:4cqw;top:2.7cqw;border-top:.45cqw solid #9fd0e6;padding-top:1.1cqw;font:800 1.9cqw/1.2 system-ui;letter-spacing:.16em;color:#bfe3f3'>WEATHER / A PRIVATE READING</div><div style='position:absolute;left:4cqw;top:6.5cqw;font:700 6cqw/1.05 Georgia,serif'>Weather</div><div style='position:absolute;left:4.2cqw;top:13.4cqw;font:2.3cqw/1.3 system-ui;color:#d4eaf4'>Only when you ask. Nothing is sent otherwise.</div></div></div>"
+        },
+        "memo": "The environment: the backdrop the graph sits on. Written by hand."
+      }
+    },
+    {
+      "id": "cdac5c94-a3ff-4fe2-b4f8-3c5d574ac187",
+      "type": "face",
+      "label": "Weather page",
+      "position": {
+        "x": -200,
+        "y": 1100
+      },
+      "width": 400,
+      "height": 240,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "cdac5c94-a3ff-4fe2-b4f8-3c5d574ac187"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.detail",
+          "scroll": "page"
+        },
+        "semanticLevel": "detail",
+        "memo": "The Detail: a plain page about the graph. Written by hand.",
+        "link": "",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style=\"box-sizing:border-box;width:100%;height:100%;overflow:auto;background:#1f3b4d;color:#eef7fb;font-family:system-ui;padding:5cqw 6cqw\"><div style=\"font:800 2.6cqw/1.2 system-ui;letter-spacing:.16em;color:#bfe3f3\">WEATHER</div><h1 style=\"font:700 6cqw/1.1 Georgia,serif;margin:2cqw 0\">A private reading, only when you ask</h1><p style=\"font:3cqw/1.5 system-ui;color:#d4eaf4;margin:0 0 2cqw\">Press Refresh on the Reading card, check the exact request, and approve it once. One request goes to MET Norway for the place in the Method. The reading is written into a card and stays unsaved until you save the graph.</p><p style=\"font:2.4cqw/1.5 system-ui;color:#9fd0e6;margin:0\">Weather data from MET Norway (CC BY 4.0)</p></div></div>"
+        }
+      }
+    },
+    {
+      "id": "ef12d77b-aafd-4050-8cda-37ab12745157",
+      "type": "face",
+      "label": "Weather card",
+      "position": {
+        "x": 240,
+        "y": 1100
+      },
+      "width": 300,
+      "height": 180,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "ef12d77b-aafd-4050-8cda-37ab12745157"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.summary"
+        },
+        "semanticLevel": "summary",
+        "memo": "The Summary: the graph as a card. Written by hand.",
+        "link": "",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style=\"box-sizing:border-box;width:100%;height:100%;overflow:hidden;background:#1f3b4d;color:#eef7fb;font-family:system-ui;padding:6cqw 7cqw;display:flex;flex-direction:column;justify-content:center;border-left:2cqw solid #9fd0e6\"><div style=\"font:800 4.4cqw/1.2 system-ui;letter-spacing:.14em;color:#bfe3f3\">WEATHER</div><h2 style=\"font:600 10cqw/1.1 Georgia,serif;margin:3cqw 0\">Only when you ask</h2><p style=\"font:6cqw/1.3 system-ui;color:#d4eaf4;margin:0\">One approved request, one reading.</p></div></div>"
+        }
+      }
+    },
+    {
+      "id": "814d7e0a-bbdf-4c31-948c-4e00ad542f3a",
+      "type": "face",
+      "label": "Weather icon",
+      "position": {
+        "x": 580,
+        "y": 1100
+      },
+      "width": 180,
+      "height": 108,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "814d7e0a-bbdf-4c31-948c-4e00ad542f3a"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.icon"
+        },
+        "semanticLevel": "icon",
+        "memo": "The Icon: the graph at a glance. Written by hand.",
+        "link": "",
+        "content": {
+          "kind": "html",
+          "value": "<div style='container-type:inline-size;width:100%;height:100%'><div style=\"box-sizing:border-box;height:100%;background:#1f3b4d;color:#eef7fb;border-radius:4cqw;font-family:system-ui;display:flex;align-items:center;justify-content:center;font:700 14cqw/1 Georgia,serif;letter-spacing:.04em\">Weather</div></div>"
+        }
+      }
+    },
+    {
+      "id": "87b2c46b-c986-40a4-9037-b4196d39d310",
+      "type": "glyph",
+      "label": "Weather glyph",
+      "position": {
+        "x": 800,
+        "y": 1100
+      },
+      "width": 90,
+      "height": 90,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "87b2c46b-c986-40a4-9037-b4196d39d310"
+        },
+        "glyph": {
+          "kind": "svg",
+          "value": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"4 4 112 112\"><circle cx=\"44\" cy=\"46\" r=\"16\" fill=\"white\"/><path d=\"M34 92C20 92 18 70 36 68C38 52 62 50 68 64C84 62 96 74 90 88C88 92 84 92 80 92Z\" fill=\"white\"/></svg>",
+          "color": "#2c5a73"
+        },
+        "view": {
+          "payload": "node.web.glyph"
+        }
+      }
+    },
+    {
+      "id": "9ec0177f-779e-4f94-8a32-5d4e4d528dfe",
+      "type": "content",
+      "label": "Place",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "width": 360,
+      "height": 320,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "9ec0177f-779e-4f94-8a32-5d4e4d528dfe"
+        },
+        "content": {
+          "kind": "markdown",
+          "value": "**New Orleans**\n\n29.95, −90.07\n\nTo change the place, edit the two numbers in the Method (switch to editing, open the Method card)."
+        }
+      }
+    },
+    {
+      "id": "942b4581-599a-4950-b672-67f1cc99b9ef",
+      "type": "content",
+      "label": "Reading",
+      "position": {
+        "x": 420,
+        "y": 0
+      },
+      "width": 440,
+      "height": 320,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "942b4581-599a-4950-b672-67f1cc99b9ef"
+        },
+        "content": {
+          "kind": "json",
+          "value": {
+            "observedAt": "2026-12-05T20:00:00.000Z",
+            "temperatureC": 25.1,
+            "condition": "rain",
+            "isDay": true,
+            "windSpeedMs": 5.7,
+            "windFromDeg": 94.2,
+            "humidityPct": 80.5,
+            "cloudCoverPct": 32,
+            "precipitationMm": 0.1
+          }
+        },
+        "presentation": {
+          "chrome": {
+            "titleBar": "show"
+          }
+        },
+        "capabilityProvenance": {
+          "operationId": "weather.current@2",
+          "runId": "run-75d51b02-5df5-4eaa-b45c-c06f2af94094",
+          "receivedAt": "2026-12-05T20:27:59.376Z",
+          "transport": "live",
+          "input": {
+            "latitude": 29.95,
+            "longitude": -90.07
+          },
+          "provider": "MET Norway (api.met.no)",
+          "attribution": "Weather data from MET Norway (CC BY 4.0)"
+        },
+        "memo": "",
+        "link": ""
+      }
+    },
+    {
+      "id": "a32b5ea3-7bd6-4d3b-8cb0-44a3b3f4e222",
+      "type": "content",
+      "label": "Credit",
+      "position": {
+        "x": 920,
+        "y": 0
+      },
+      "width": 360,
+      "height": 320,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "a32b5ea3-7bd6-4d3b-8cb0-44a3b3f4e222"
+        },
+        "content": {
+          "kind": "markdown",
+          "value": "Weather data from [MET Norway](https://api.met.no/) (CC BY 4.0). [Licence](https://api.met.no/doc/License).\n\nThe reading is the forecast model’s values for the current hour (temperature, conditions, wind, humidity, cloud cover and the rain expected in the next hour), not a station observation."
+        }
+      }
+    },
+    {
+      "id": "fbb968eb-f74d-4317-b38e-35b91b70a231",
+      "type": "content",
+      "label": "How it works",
+      "position": {
+        "x": 0,
+        "y": 380
+      },
+      "width": 1280,
+      "height": 140,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "fbb968eb-f74d-4317-b38e-35b91b70a231"
+        },
+        "content": {
+          "kind": "markdown",
+          "value": "**How it works.** Press **Refresh** on the Reading card. The first time, you will see the exact request and where the answer goes. Once you approve it, Refresh on this graph runs with one click, until anything it was approved for changes; the reading is written into the Reading card. Nothing is sent otherwise. Choose **Sample data** or **Live: MET Norway** in the Method card (editing); sample readings are marked `\"sample\": true`. A reading is unsaved until you save the graph."
+        }
+      }
+    },
+    {
+      "id": "4f2454ab-d462-412a-970b-ae012ba52a02",
+      "type": "method",
+      "label": "Weather",
+      "position": {
+        "x": 640,
+        "y": 760
+      },
+      "width": 640,
+      "height": 320,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "weather-dashboard",
+          "nodeId": "4f2454ab-d462-412a-970b-ae012ba52a02"
+        },
+        "name": "Weather",
+        "scriptName": "Weather",
+        "source": "// The place is these two numbers. Change them here.\nawait api.invokeCapability(\"weather.current@2\", { latitude: 29.95, longitude: -90.07 });",
+        "parameters": [],
+        "allowMutations": true,
+        "dryRun": false,
+        "effects": [
+          {
+            "kind": "invoke-capability",
+            "targets": [
+              "weather.current@2"
+            ]
+          }
+        ],
+        "memo": "",
+        "link": ""
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "a869c7bb-263b-4078-9b6c-4058dfa2988b",
+      "type": "surface",
+      "source": "9472bdf3-ee7d-46dc-adef-05bcf9af518e",
+      "target": "cdac5c94-a3ff-4fe2-b4f8-3c5d574ac187",
+      "sourcePort": "surfaces",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "surfaceId": "web"
+      }
+    },
+    {
+      "id": "53de6235-f1ac-4da4-8e9e-a671152c6bd4",
+      "type": "next-face",
+      "source": "cdac5c94-a3ff-4fe2-b4f8-3c5d574ac187",
+      "target": "ef12d77b-aafd-4050-8cda-37ab12745157",
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "9d3fb021-7abb-4305-9dcc-f421c932c975",
+      "type": "next-face",
+      "source": "ef12d77b-aafd-4050-8cda-37ab12745157",
+      "target": "814d7e0a-bbdf-4c31-948c-4e00ad542f3a",
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "6c022383-30ca-48e2-a986-f3eeb0c6c063",
+      "type": "next-face",
+      "source": "814d7e0a-bbdf-4c31-948c-4e00ad542f3a",
+      "target": "87b2c46b-c986-40a4-9037-b4196d39d310",
+      "sourcePort": "sequence-out",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    },
+    {
+      "id": "bc6d3cba-60e6-4240-9dfb-e54aa42cee28",
+      "type": "environment",
+      "source": "9472bdf3-ee7d-46dc-adef-05bcf9af518e",
+      "target": "a9941f00-38f8-4d92-91a5-33fe7965b1fe",
+      "sourcePort": "environment",
+      "targetPort": "root",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/environment/root.node"
+      }
+    },
+    {
+      "id": "e2d69b66-95e0-4b7d-ab3c-8835fcf57803",
+      "type": "invokes",
+      "source": "942b4581-599a-4950-b672-67f1cc99b9ef",
+      "target": "4f2454ab-d462-412a-970b-ae012ba52a02",
+      "sourcePort": "invokes",
+      "targetPort": "invokes",
+      "label": "",
+      "style": {
+        "route": "orthogonal"
+      },
+      "data": {}
+    }
+  ],
+  "settings": {
+    "theme": null,
+    "backgroundImage": null,
+    "defaultNodeColor": "#1976d2",
+    "defaultEdgeColor": "",
+    "snapToGrid": false,
+    "gridSize": 20,
+    "edgeRouting": "auto",
+    "edgeAvoidNodes": true,
+    "layout": {
+      "mode": "manual",
+      "defaultLayout": "layered",
+      "direction": "DOWN",
+      "edgeLaneGapPx": 10,
+      "serpentine": {
+        "maxPerRow": 6
+      },
+      "cycleFallback": {
+        "enabled": true
+      },
+      "elk": {
+        "algorithm": "fixed",
+        "edgeRouting": "ORTHOGONAL",
+        "portConstraints": "FIXED_SIDE",
+        "nodeSpacing": 120,
+        "layeredEdgeSpacing": 80
+      }
+    }
+  }
+}
