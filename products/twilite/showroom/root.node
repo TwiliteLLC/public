@@ -2000,6 +2000,102 @@
         "semanticLevel": "icon",
         "memo": "The Showroom seen small: a shop and its name."
       }
+    },
+    {
+      "id": "twilite-showroom-portal-weather",
+      "type": "portal",
+      "label": "TRY IT · Weather dashboard",
+      "position": {
+        "x": 1793.3119826554064,
+        "y": 3250
+      },
+      "width": 595.7278658518337,
+      "height": 230,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/products/twilite/showroom/weather-dashboard/root.node",
+        "target": {
+          "ref": "tlz://twilite.zone/products/twilite/showroom/weather-dashboard/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open the Weather dashboard"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "twilite-showroom",
+          "nodeId": "twilite-showroom-portal-weather"
+        },
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1796503400000,
+          "reason": "node-drag"
+        },
+        "memo": "A weather dashboard that reads from outside only when you ask: one approved request, written into one card."
+      }
     }
   ],
   "edges": [
