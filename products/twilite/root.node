@@ -2,7 +2,7 @@
   "fileVersion": "1.0",
   "metadata": {
     "created": "2026-11-19T22:35:12.329Z",
-    "modified": "2026-11-19T22:39:21.524Z",
+    "modified": "2026-12-16T17:36:00.000Z",
     "author": "",
     "tags": [
       "graph"
@@ -1276,6 +1276,114 @@
         },
         "security": "prompt",
         "memo": "A web page is something you build; a graph is something you say. Zoom, and pages that are building blocks."
+      }
+    },
+    {
+      "id": "twilite-product-desktop",
+      "type": "content",
+      "label": "Keep exploring · Real destinations",
+      "position": {
+        "x": -350,
+        "y": 4320
+      },
+      "width": 2360,
+      "height": 430,
+      "ports": [
+        {
+          "id": "in-top",
+          "key": "in-top",
+          "label": "in-top",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out-right",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "in-top",
+          "key": "in-top",
+          "label": "in-top",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "in-top"
+        },
+        {
+          "id": "out-right",
+          "key": "out-right",
+          "label": "out-right",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "out-right"
+        }
+      ],
+      "style": {
+        "background": "#213f60",
+        "color": "#f7faff",
+        "borderColor": "#8fb5df",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product",
+          "nodeId": "twilite-product-desktop",
+          "name": "Desktop app download"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:100%;min-height:0;padding:2.9cqw 4cqw;background:#17111d;color:white;border:2px solid #a28bce;border-left:12px solid #ffd64b;display:flex;align-items:center;justify-content:space-between;gap:4cqw;font-family:system-ui\"><div style=\"display:flex;flex-direction:column;gap:.8cqw;max-width:62cqw\"><div style=\"font:850 1.5cqw;letter-spacing:.13em;color:#ffda56\">THE DESKTOP APP · FOR WINDOWS</div><div style=\"font:580 4cqw/1.1 Georgia,serif\">Use it on your desktop.</div><div style=\"font:440 1.65cqw/1.5 system-ui;color:#e1d9f1\">The Twilite desktop app puts the editor and your AI’s chat side by side, so your AI’s reply goes into your graph in one press. It comes with the Editor.</div><div style=\"font:440 1.35cqw/1.45 system-ui;color:#b9aed0\">Windows will warn you, because the app isn’t signed yet. Click More info, then Run anyway.</div></div><a href=\"https://github.com/mikemartinez1974/twilite-desktop/releases/latest\" style=\"flex:none;display:inline-block;text-decoration:none;background:#ffd64b;color:#24163b;border:1px solid #ffd64b;border-radius:1cqw;padding:1.4cqw 2cqw;font:800 1.8cqw system-ui\">Download for Windows ↗</a></div>"
+        }
       }
     }
   ],
