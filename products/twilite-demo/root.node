@@ -2,7 +2,7 @@
   "fileVersion": "1.0",
   "metadata": {
     "created": "2026-11-19T22:35:12.329Z",
-    "modified": "2026-12-21T17:50:43.397Z",
+    "modified": "2026-12-21T19:04:41.979Z",
     "author": "",
     "tags": [
       "graph"
@@ -469,7 +469,7 @@
             "x": -650,
             "y": -780,
             "width": 3400,
-            "height": 11168
+            "height": 11818
           },
           "clip": true
         },
@@ -717,149 +717,12 @@
       }
     },
     {
-      "id": "twilite-product-demo-lisbon-map",
-      "type": "content",
-      "label": "Where",
-      "position": {
-        "x": -350,
-        "y": 2260
-      },
-      "width": 580,
-      "height": 560,
-      "style": {
-        "background": "#fff",
-        "color": "#21172e",
-        "borderColor": "#28193e",
-        "borderRadius": 17
-      },
-      "visible": true,
-      "showLabel": false,
-      "data": {
-        "identity": {
-          "graphId": "twilite-product-demo",
-          "nodeId": "twilite-product-demo-lisbon-map"
-        },
-        "content": {
-          "kind": "html",
-          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:516px;overflow:hidden;background:#fff;font-family:system-ui,sans-serif;color:#21172e\"><div style=\"box-sizing:border-box;height:100%;overflow:hidden;background:#fff;border:.35cqw solid #e2d9ed;border-top:1.3cqw solid #7441a7;padding:4.5cqw 5cqw;display:flex;flex-direction:column;gap:2.2cqw;font-family:system-ui;color:#21172e\"><div style=\"font:850 2.9cqw/1.2 system-ui;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">A map</div><div style=\"font:560 6.4cqw/1.08 Georgia,serif;letter-spacing:-.02em\">Where</div><div style=\"font:500 2.9cqw/1.4 system-ui;color:#655b6e\">This node is a picture.</div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" style=\"display:block;width:100%;flex:1;min-height:0\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"A sketch map of Lisbon\"><rect width=\"400\" height=\"250\" rx=\"12\" fill=\"#1b1427\"/><path d=\"M0 0H400V150Q330 128 270 150T120 168Q60 178 0 168Z\" fill=\"#33284a\"/><path d=\"M0 168Q60 178 120 168T270 150Q330 128 400 150V250H0Z\" fill=\"#5b3f94\" opacity=\".9\"/><path d=\"M30 120Q120 100 200 112T370 96\" stroke=\"#7a62ad\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 6\"/><g fill=\"#ffd64b\"><circle cx=\"250\" cy=\"128\" r=\"9\"/><circle cx=\"95\" cy=\"155\" r=\"9\"/><circle cx=\"70\" cy=\"52\" r=\"9\"/></g><g font-family=\"system-ui\" font-size=\"22\" font-weight=\"700\" fill=\"#f1eafc\"><text x=\"262\" y=\"123\">Alfama</text><text x=\"108\" y=\"150\">Belém</text><text x=\"84\" y=\"46\">Sintra</text></g><text x=\"280\" y=\"225\" font-family=\"system-ui\" font-size=\"18\" fill=\"#cdbdf0\" font-style=\"italic\">the Tagus</text></svg></div></div>"
-        }
-      },
-      "ports": [
-        {
-          "id": "context",
-          "key": "context",
-          "label": "context",
-          "direction": "input",
-          "dataType": "any",
-          "angle": 0,
-          "allowedEdgeTypes": [
-            "reference"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "twilite-product-demo-lisbon",
-      "type": "content",
-      "label": "Trip to Lisbon",
-      "position": {
-        "x": 530,
-        "y": 2260
-      },
-      "width": 640,
-      "height": 560,
-      "style": {
-        "background": "#fff",
-        "color": "#21172e",
-        "borderColor": "#28193e",
-        "borderRadius": 17
-      },
-      "visible": true,
-      "showLabel": false,
-      "data": {
-        "identity": {
-          "graphId": "twilite-product-demo",
-          "nodeId": "twilite-product-demo-lisbon"
-        },
-        "content": {
-          "kind": "html",
-          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:516px;overflow:hidden;background:#fff;font-family:system-ui,sans-serif;color:#21172e\"><div style=\"box-sizing:border-box;height:100%;overflow:hidden;background:#fff;border:.35cqw solid #e2d9ed;border-top:1.3cqw solid #ffd64b;padding:4.5cqw 5cqw;display:flex;flex-direction:column;gap:2.2cqw;font-family:system-ui;color:#21172e\"><div style=\"font:850 2.9cqw/1.2 system-ui;letter-spacing:.16em;color:#a77f00;text-transform:uppercase\">An idea</div><div style=\"font:560 6.4cqw/1.08 Georgia,serif;letter-spacing:-.02em\">Trip to Lisbon.</div><div style=\"font:600 3.8cqw/1.2 system-ui\">October 12–16</div><div style=\"font:450 2.9cqw/1.5 system-ui;color:#655b6e\">One idea, with a map and a budget on its sides. Each looks like what it is.</div></div></div>"
-        }
-      },
-      "ports": [
-        {
-          "id": "context-left",
-          "key": "context-left",
-          "label": "context-left",
-          "direction": "output",
-          "dataType": "any",
-          "angle": 180,
-          "allowedEdgeTypes": [
-            "reference"
-          ]
-        },
-        {
-          "id": "context-right",
-          "key": "context-right",
-          "label": "context-right",
-          "direction": "output",
-          "dataType": "any",
-          "angle": 0,
-          "allowedEdgeTypes": [
-            "reference"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "twilite-product-demo-budget",
-      "type": "content",
-      "label": "Budget",
-      "position": {
-        "x": 1470,
-        "y": 2260
-      },
-      "width": 540,
-      "height": 560,
-      "style": {
-        "background": "#fff",
-        "color": "#21172e",
-        "borderColor": "#28193e",
-        "borderRadius": 17
-      },
-      "visible": true,
-      "showLabel": false,
-      "data": {
-        "identity": {
-          "graphId": "twilite-product-demo",
-          "nodeId": "twilite-product-demo-budget"
-        },
-        "content": {
-          "kind": "html",
-          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:516px;overflow:hidden;background:#fff;font-family:system-ui,sans-serif;color:#21172e\"><div style=\"box-sizing:border-box;height:100%;overflow:hidden;background:#fff;border:.35cqw solid #e2d9ed;border-top:1.3cqw solid #7441a7;padding:4.5cqw 5cqw;display:flex;flex-direction:column;gap:2.2cqw;font-family:system-ui;color:#21172e\"><div style=\"font:850 2.9cqw/1.2 system-ui;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">A chart</div><div style=\"font:560 6.4cqw/1.08 Georgia,serif;letter-spacing:-.02em\">Budget · €1,460</div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" style=\"display:block;width:100%;flex:1;min-height:0\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" aria-label=\"A budget as bars\"><text x=\"0\" y=\"32\" font-family=\"system-ui\" font-size=\"19\" font-weight=\"600\" fill=\"#29203a\">Flights</text><rect x=\"86\" y=\"12\" width=\"176\" height=\"28\" rx=\"5\" fill=\"#7445b7\"/><text x=\"270\" y=\"33\" font-family=\"system-ui\" font-size=\"19\" fill=\"#655b6e\">€420</text><text x=\"0\" y=\"78\" font-family=\"system-ui\" font-size=\"19\" font-weight=\"600\" fill=\"#29203a\">Hotel</text><rect x=\"86\" y=\"58\" width=\"235\" height=\"28\" rx=\"5\" fill=\"#ffd64b\"/><text x=\"329\" y=\"79\" font-family=\"system-ui\" font-size=\"19\" fill=\"#655b6e\">€560</text><text x=\"0\" y=\"124\" font-family=\"system-ui\" font-size=\"19\" font-weight=\"600\" fill=\"#29203a\">Food</text><rect x=\"86\" y=\"104\" width=\"126\" height=\"28\" rx=\"5\" fill=\"#7445b7\"/><text x=\"220\" y=\"125\" font-family=\"system-ui\" font-size=\"19\" fill=\"#655b6e\">€300</text><text x=\"0\" y=\"170\" font-family=\"system-ui\" font-size=\"19\" font-weight=\"600\" fill=\"#29203a\">Fun</text><rect x=\"86\" y=\"150\" width=\"76\" height=\"28\" rx=\"5\" fill=\"#7445b7\"/><text x=\"170\" y=\"171\" font-family=\"system-ui\" font-size=\"19\" fill=\"#655b6e\">€180</text></svg></div></div>"
-        }
-      },
-      "ports": [
-        {
-          "id": "context",
-          "key": "context",
-          "label": "context",
-          "direction": "input",
-          "dataType": "any",
-          "angle": 180,
-          "allowedEdgeTypes": [
-            "reference"
-          ]
-        }
-      ]
-    },
-    {
       "id": "twilite-product-demo-types",
       "type": "content",
       "label": "Types",
       "position": {
         "x": -350,
-        "y": 2920
+        "y": 3570
       },
       "width": 1130,
       "height": 660,
@@ -888,7 +751,7 @@
       "label": "Building blocks",
       "position": {
         "x": 880,
-        "y": 2920
+        "y": 3570
       },
       "width": 1130,
       "height": 660,
@@ -917,7 +780,7 @@
       "label": "What you get",
       "position": {
         "x": -350,
-        "y": 3680
+        "y": 4330
       },
       "width": 2360,
       "height": 900,
@@ -946,7 +809,7 @@
       "label": "See it work",
       "position": {
         "x": -350,
-        "y": 4680
+        "y": 5330
       },
       "width": 2360,
       "height": 1640,
@@ -975,7 +838,7 @@
       "label": "Proof",
       "position": {
         "x": -350,
-        "y": 6420
+        "y": 7070
       },
       "width": 2360,
       "height": 980,
@@ -1004,7 +867,7 @@
       "label": "The offer",
       "position": {
         "x": -350,
-        "y": 7500
+        "y": 8150
       },
       "width": 2360,
       "height": 1380,
@@ -1033,7 +896,7 @@
       "label": "How It Works",
       "position": {
         "x": -350,
-        "y": 8980
+        "y": 9630
       },
       "width": 360,
       "height": 228,
@@ -1122,7 +985,7 @@
       "label": "Pages and Nodes",
       "position": {
         "x": 50,
-        "y": 8980
+        "y": 9630
       },
       "width": 360,
       "height": 228,
@@ -1211,7 +1074,7 @@
       "label": "The Twilite project",
       "position": {
         "x": 450,
-        "y": 8980
+        "y": 9630
       },
       "width": 360,
       "height": 228,
@@ -1300,7 +1163,7 @@
       "label": "Keep exploring · Real destinations",
       "position": {
         "x": -350,
-        "y": 9328
+        "y": 9978
       },
       "width": 2360,
       "height": 320,
@@ -1407,7 +1270,7 @@
       "label": "Showroom",
       "position": {
         "x": 850,
-        "y": 8980
+        "y": 9630
       },
       "width": 360,
       "height": 228,
@@ -1496,7 +1359,7 @@
       "label": "Release notes",
       "position": {
         "x": 1250,
-        "y": 8980
+        "y": 9630
       },
       "width": 360,
       "height": 228,
@@ -1585,7 +1448,7 @@
       "label": "Why not a web page?",
       "position": {
         "x": 1650,
-        "y": 8980
+        "y": 9630
       },
       "width": 360,
       "height": 228,
@@ -1674,7 +1537,7 @@
       "label": "Keep exploring · Real destinations",
       "position": {
         "x": -350,
-        "y": 9708
+        "y": 10358
       },
       "width": 2360,
       "height": 430,
@@ -1775,6 +1638,343 @@
           "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:100%;min-height:0;padding:2.9cqw 4cqw;background:#17111d;color:white;border:2px solid #a28bce;border-left:12px solid #ffd64b;display:flex;align-items:center;justify-content:space-between;gap:4cqw;font-family:system-ui\"><div style=\"display:flex;flex-direction:column;gap:.8cqw;max-width:62cqw\"><div style=\"font:850 1.5cqw;letter-spacing:.13em;color:#ffda56\">THE DESKTOP APP · FOR WINDOWS</div><div style=\"font:580 4cqw/1.1 Georgia,serif\">Use it on your desktop.</div><div style=\"font:440 1.65cqw/1.5 system-ui;color:#e1d9f1\">The Twilite desktop app puts the editor and your AI’s chat side by side, so your AI’s reply goes into your graph in one press. It comes with the Editor.</div><div style=\"font:440 1.35cqw/1.45 system-ui;color:#b9aed0\">Windows will warn you, because the app isn’t signed yet. Click More info, then Run anyway.</div></div><a href=\"https://github.com/mikemartinez1974/twilite-desktop/releases/latest\" style=\"flex:none;display:inline-block;text-decoration:none;background:#ffd64b;color:#24163b;border:1px solid #ffd64b;border-radius:1cqw;padding:1.4cqw 2cqw;font:800 1.8cqw system-ui\">Download for Windows ↗</a></div>"
         }
       }
+    },
+    {
+      "id": "twilite-product-demo-trip",
+      "type": "notion",
+      "label": "Trip to Lisbon",
+      "position": {
+        "x": 330,
+        "y": 2260
+      },
+      "width": 1000,
+      "height": 560,
+      "ports": [
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "asks",
+          "key": "asks",
+          "label": "asks",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "asks"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "asks"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "asks",
+          "key": "asks",
+          "label": "asks",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "asks"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "asks"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "query"
+            ]
+          },
+          "portId": "asks"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-trip"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/idea/notion.node-class.node",
+        "title": "Trip to Lisbon",
+        "body": "October 12–16. A map and a budget on its sides. Each looks like what it is.",
+        "check": false,
+        "prominence": "normal"
+      }
+    },
+    {
+      "id": "twilite-product-demo-where",
+      "type": "map",
+      "label": "Where",
+      "position": {
+        "x": -350,
+        "y": 2930
+      },
+      "width": 1130,
+      "height": 540,
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-where"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/map.node-class.node",
+        "place": "Lisbon, Portugal",
+        "zoom": "13"
+      }
+    },
+    {
+      "id": "twilite-product-demo-budget",
+      "type": "bar-chart",
+      "label": "Budget",
+      "position": {
+        "x": 880,
+        "y": 2930
+      },
+      "width": 1130,
+      "height": 540,
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-budget"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/bar-chart.node-class.node",
+        "title": "Budget · €1,460",
+        "unit": "€",
+        "max": "600",
+        "highlight": "2",
+        "label1": "Flights",
+        "value1": "420",
+        "label2": "Hotel",
+        "value2": "560",
+        "label3": "Food",
+        "value3": "300",
+        "label4": "Fun",
+        "value4": "180"
+      }
+    },
+    {
+      "id": "twilite-product-demo-import-notion",
+      "type": "import",
+      "label": "notion class",
+      "position": {
+        "x": 1500,
+        "y": -700
+      },
+      "width": 270,
+      "height": 120,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-import-notion"
+        },
+        "showInBrowse": false,
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/idea/notion.node-class.node",
+          "resourceKind": "node-class",
+          "key": "notion",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-import-map",
+      "type": "import",
+      "label": "map class",
+      "position": {
+        "x": 1820,
+        "y": -700
+      },
+      "width": 270,
+      "height": 120,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-import-map"
+        },
+        "showInBrowse": false,
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/map.node-class.node",
+          "resourceKind": "node-class",
+          "key": "map",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-import-bar-chart",
+      "type": "import",
+      "label": "bar-chart class",
+      "position": {
+        "x": 2140,
+        "y": -700
+      },
+      "width": 270,
+      "height": 120,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-import-bar-chart"
+        },
+        "showInBrowse": false,
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/bar-chart.node-class.node",
+          "resourceKind": "node-class",
+          "key": "bar-chart",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
     }
   ],
   "edges": [
@@ -1837,11 +2037,11 @@
     },
     {
       "id": "lisbon-where-edge",
-      "type": "edge",
-      "source": "twilite-product-demo-lisbon",
-      "target": "twilite-product-demo-lisbon-map",
-      "sourcePort": "context-left",
-      "targetPort": "context",
+      "type": "leads-to",
+      "source": "twilite-product-demo-trip",
+      "target": "twilite-product-demo-where",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
       "label": "where",
       "style": {
         "route": "orthogonal",
@@ -1851,22 +2051,26 @@
           12,
           9
         ],
-        "opacity": 0.85,
-        "showArrow": false,
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
         "label": {
           "fontSize": 42,
           "always": true
         }
       },
-      "data": {}
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
     },
     {
       "id": "lisbon-costs-edge",
-      "type": "edge",
-      "source": "twilite-product-demo-lisbon",
+      "type": "leads-to",
+      "source": "twilite-product-demo-trip",
       "target": "twilite-product-demo-budget",
-      "sourcePort": "context-right",
-      "targetPort": "context",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
       "label": "costs",
       "style": {
         "route": "orthogonal",
@@ -1876,14 +2080,18 @@
           12,
           9
         ],
-        "opacity": 0.85,
-        "showArrow": false,
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
         "label": {
           "fontSize": 42,
           "always": true
         }
       },
-      "data": {}
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
     }
   ],
   "settings": {
