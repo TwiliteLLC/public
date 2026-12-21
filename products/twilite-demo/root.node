@@ -1,0 +1,3951 @@
+{
+  "fileVersion": "1.0",
+  "metadata": {
+    "created": "2026-11-19T22:35:12.329Z",
+    "modified": "2026-12-21T21:59:49.248Z",
+    "author": "",
+    "tags": [
+      "graph"
+    ],
+    "preferredViewer": "https://twilite.zone"
+  },
+  "nodes": [
+    {
+      "id": "twilite-product-demo-root",
+      "type": "root",
+      "label": "Twilite product · root",
+      "position": {
+        "x": -632.893081761006,
+        "y": -761.6981132075472
+      },
+      "width": 460,
+      "height": 290,
+      "ports": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          }
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "surfaces",
+          "key": "surfaces",
+          "label": "surfaces",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 195,
+          "role": "surface",
+          "allowedEdgeTypes": [
+            "surface"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "surface",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "surfaces"
+        },
+        {
+          "id": "default-handle",
+          "key": "default-handle",
+          "label": "default handle",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 275,
+          "role": "default-handle",
+          "allowedEdgeTypes": [
+            "edge"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "default-handle",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "portal",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "default-handle"
+        },
+        {
+          "id": "boundary-begin",
+          "key": "boundary-begin",
+          "label": "boundary begin",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 110,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-begin"
+        },
+        {
+          "id": "boundary-end",
+          "key": "boundary-end",
+          "label": "boundary end",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 70,
+          "role": "membrane-control",
+          "allowedEdgeTypes": [
+            "membrane"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "membrane-control",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "membrane",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "boundary-end"
+        },
+        {
+          "id": "port",
+          "key": "port",
+          "label": "port",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 250,
+          "role": "exposes-port",
+          "allowedEdgeTypes": [
+            "exposes-port"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "exposes-port",
+            "required": false,
+            "repeatable": true,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "port",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "port"
+        },
+        {
+          "id": "ground",
+          "key": "ground",
+          "label": "ground",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "role": "ground",
+          "allowedEdgeTypes": [
+            "ground"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "ground",
+            "required": true,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "content",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "ground"
+        },
+        {
+          "id": "environment",
+          "key": "environment",
+          "label": "environment",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 305,
+          "role": "environment",
+          "allowedEdgeTypes": [
+            "environment"
+          ],
+          "metadata": {
+            "structural": true,
+            "relationship": true,
+            "role": "environment",
+            "required": false,
+            "repeatable": false,
+            "behaviors": [
+              {
+                "trigger": "drag-create",
+                "action": "create-node",
+                "nodeType": "face",
+                "targetPort": "root"
+              }
+            ]
+          },
+          "portId": "environment"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-demo",
+          "name": "Twilite (demo)",
+          "version": "0.5.0",
+          "description": "The Twilite page: see the whole project and zoom into any part, a file you own that any AI can read, then what is free and what the editor adds.",
+          "updatedAt": "2026-11-19T22:20:16.659Z"
+        },
+        "intent": {
+          "kind": "graph",
+          "scope": "public"
+        },
+        "root": {
+          "kind": "graph",
+          "targetMode": "artifact",
+          "artifactKind": "graph",
+          "interfaceContract": {
+            "version": 1,
+            "implicitRootPort": true
+          },
+          "defaultSurfaceId": "web",
+          "surfaces": [
+            {
+              "id": "detail",
+              "kind": "view",
+              "payload": "node.web.detail",
+              "viewNodeId": "twilite-product-demo-detail"
+            },
+            {
+              "id": "summary",
+              "kind": "view",
+              "payload": "node.web.summary",
+              "viewNodeId": "twilite-product-demo-summary"
+            },
+            {
+              "id": "glyph",
+              "kind": "glyph",
+              "payload": "node.web.glyph",
+              "viewNodeId": "twilite-product-demo-glyph"
+            },
+            {
+              "id": "landing",
+              "kind": "content",
+              "payload": "node.web.landing",
+              "viewNodeId": "twilite-product-demo-hero"
+            }
+          ],
+          "landingSurfaceId": "landing"
+        },
+        "document": {
+          "url": "github://TwiliteLLC/public/products/twilite-demo/root.node"
+        },
+        "membrane": {
+          "bounds": {
+            "x": -650,
+            "y": -780,
+            "width": 3400,
+            "height": 6240
+          },
+          "clip": true
+        },
+        "settings": {
+          "layout": {
+            "mode": "manual"
+          }
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1795127946740,
+          "reason": "node-drag"
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-detail",
+      "type": "face",
+      "label": "Twilite product · detail",
+      "position": {
+        "x": 1442.1383647798743,
+        "y": -718.3018867924528
+      },
+      "width": 760,
+      "height": 470,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-detail"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.detail",
+          "scroll": "page"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"box-sizing:border-box;container-type:inline-size;width:100%;height:100%;overflow:auto;background:#f9f7fc;color:#241b34;padding:6cqw;font-family:system-ui\"><strong style=\"font-size:2cqw;color:#7041a6\">TWILITE</strong><h1 style=\"font:550 7cqw/1.07 Georgia,serif\">Build with your AI.<br>Keep what you create.</h1><p style=\"font:450 2.8cqw/1.45 system-ui\">Turn ideas, plans, and projects into connected graphs you can revisit, change, and share.</p></div>"
+        },
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1795127943010,
+          "reason": "node-drag"
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-summary",
+      "type": "face",
+      "label": "Twilite product · summary",
+      "position": {
+        "x": 0,
+        "y": -740
+      },
+      "width": 380,
+      "height": 235,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-summary"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.summary"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"box-sizing:border-box;width:100%;height:100%;background:#36107a;color:white;padding:7%;font-family:system-ui\"><div style=\"font:800 15px;color:#ffda56\">TWILITE EDITOR</div><div style=\"font:550 37px/1.1 Georgia,serif;margin-top:13px\">Build with your AI.<br>Keep what you create.</div></div>"
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-glyph",
+      "type": "glyph",
+      "label": "Twilite product · glyph",
+      "position": {
+        "x": 430,
+        "y": -740
+      },
+      "width": 100,
+      "height": 100,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-glyph"
+        },
+        "glyph": {
+          "kind": "symbol",
+          "value": "W",
+          "color": "#f5c542"
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-environment",
+      "type": "face",
+      "label": "Twilite product · environment",
+      "position": {
+        "x": 730,
+        "y": -740
+      },
+      "width": 620,
+      "height": 425,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-environment"
+        },
+        "view": {
+          "intent": "node",
+          "payload": "node.web.environment"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:size;box-sizing:border-box;width:100%;height:100%;min-height:0;position:relative;overflow:hidden;background:radial-gradient(ellipse 75% 35% at 78% 14%,#35205d 0%,transparent 75%),radial-gradient(ellipse 65% 35% at 16% 92%,#202e59 0%,transparent 73%),#101225;color:#e8e0fc;font-family:system-ui,-apple-system,Segoe UI,sans-serif\">\n<div style=\"position:absolute;inset:0;pointer-events:none;opacity:.7;background-image:linear-gradient(#9f89d20e 1px,transparent 1px),linear-gradient(90deg,#9f89d20e 1px,transparent 1px);background-size:3.7cqw 3.7cqw\"></div>\n<div style=\"position:absolute;inset:1.6% 2.1%;border:.045cqw solid #8b76ad50;border-radius:.6cqw;pointer-events:none\"></div>\n<div style=\"position:absolute;top:5.02%;left:8.75%;right:7.6%;height:4.73%;display:flex;justify-content:space-between;align-items:center;border-bottom:.06cqw solid #9b87bc70\">\n<div style=\"display:flex;align-items:center;gap:1cqw\"><span style=\"width:1.15cqw;height:1.15cqw;display:inline-block;transform:rotate(45deg);background:#f8d14e\"></span><span style=\"font:850 1.22cqw/1.2 system-ui;letter-spacing:.16em;color:#ffdb69\">TWILITE</span><span style=\"font:650 .9cqw/1.2 system-ui;letter-spacing:.17em;color:#a8a0c4\">THE EDITOR / PRODUCT SHOWCASE</span></div>\n<div style=\"font:750 .93cqw/1.2 system-ui;letter-spacing:.12em;color:#aaa0c7\">BUILD · CONNECT · KEEP</div></div>\n<div style=\"position:absolute;top:5.61%;left:3.55%;width:.08cqw;height:86.38%;background:linear-gradient(#ffd35d,#8661c7 55%,#8661c700)\"></div>\n<div style=\"position:absolute;top:7.69%;left:3.1%;writing-mode:vertical-rl;transform:rotate(180deg);font:850 1.02cqw/1.1 system-ui;letter-spacing:.25em;color:#e8d4a0\">THE TWILITE ZONE · BRING YOUR OWN AI</div>\n<div style=\"position:absolute;left:7.65%;top:5.61%;width:70.3%;height:86.38%;border:.18cqw solid #e2d2ff;border-radius:.65cqw;box-shadow:0 0 0 .42cqw #312345,0 0 0 .5cqw #9c83be66,1cqw 1.3cqw 2.4cqw #0009;pointer-events:none\"></div>\n<div style=\"position:absolute;top:7.69%;left:79.6%;width:16.5%;display:flex;flex-direction:column;gap:2.4cqw\">\n<div style=\"padding-bottom:1.25cqw;border-bottom:.09cqw solid #f6cf6b\"><div style=\"font:900 1.07cqw system-ui;letter-spacing:.17em;color:#ffd25b\">WHY TWILITE?</div><div style=\"margin-top:.9cqw;font:520 2.75cqw/1.08 Georgia,serif;color:white\">An idea can become a place.</div></div>\n<div style=\"border-left:.14cqw solid #8873ba;padding-left:1.5cqw\"><div style=\"font:850 1cqw;letter-spacing:.14em;color:#f6d36f\">01 / PERSIST</div><div style=\"font:520 1.75cqw/1.28 Georgia,serif;margin-top:.6cqw\">Keep your work.</div><div style=\"font:400 1.12cqw/1.5 system-ui;color:#c1b6d7;margin-top:.5cqw\">The graph remains when the chat ends.</div></div>\n<div style=\"border-left:.14cqw solid #8873ba;padding-left:1.5cqw\"><div style=\"font:850 1cqw;letter-spacing:.14em;color:#f6d36f\">02 / EXPLORE</div><div style=\"font:520 1.75cqw/1.28 Georgia,serif;margin-top:.6cqw\">See the connections.</div><div style=\"font:400 1.12cqw/1.5 system-ui;color:#c1b6d7;margin-top:.5cqw\">Zoom from the big picture to one piece.</div></div>\n<div style=\"border-left:.14cqw solid #8873ba;padding-left:1.5cqw\"><div style=\"font:850 1cqw;letter-spacing:.14em;color:#f6d36f\">03 / COLLABORATE</div><div style=\"font:520 1.75cqw/1.28 Georgia,serif;margin-top:.6cqw\">Bring your own AI.</div><div style=\"font:400 1.12cqw/1.5 system-ui;color:#c1b6d7;margin-top:.5cqw\">A file both you and an agent can change.</div></div>\n</div>\n<div style=\"position:absolute;left:8.75%;right:8.3%;top:84.62%;height:1.60%;display:flex;align-items:center;gap:1.4cqw;border-bottom:.06cqw solid #b3a3ce77\"><span style=\"font:850 1.2cqw/1.1 system-ui;color:#ffd360;letter-spacing:.17em\">EXPLORE THE REAL THING</span><span style=\"flex:1;border-top:.05cqw solid #9c89b0\"></span><span style=\"font:750 .88cqw system-ui;color:#c5b6df;letter-spacing:.1em\">LIVE DESTINATIONS</span></div>\n<div style=\"position:absolute;left:8.75%;right:7.5%;top:92.79%;display:flex;justify-content:space-between;align-items:center;gap:2cqw\"><span style=\"font:550 1.35cqw/1.3 Georgia,serif;color:#cfc4e8\">The page tells the story. The graph keeps the structure.</span><div style=\"display:flex;align-items:center;gap:.7cqw\"><span style=\"width:1cqw;height:1cqw;border:.11cqw solid #ffd464;transform:rotate(45deg)\"></span><span style=\"width:1cqw;height:1cqw;border:.11cqw solid #a585e3;transform:rotate(45deg)\"></span><span style=\"width:1cqw;height:1cqw;border:.11cqw solid #6d9fd4;transform:rotate(45deg)\"></span></div></div>\n<div style=\"position:absolute;bottom:1.92%;left:8.75%;right:7.5%;display:flex;align-items:center;justify-content:space-between;border-top:.08cqw solid #8b78aa;padding-top:1.4cqw\"><span style=\"font:850 .96cqw;letter-spacing:.18em;color:#e6d4ff\">TWILITE / CONNECTED WORK, OPEN DESTINATIONS</span><span style=\"font:700 .91cqw;color:#b8a6d5\">A GRAPH-NATIVE WORKSPACE</span></div></div>"
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-hero",
+      "type": "content",
+      "label": "Twilite · The pitch",
+      "position": {
+        "x": 180,
+        "y": -430
+      },
+      "width": 1300,
+      "height": 440,
+      "style": {
+        "background": "#36107a",
+        "color": "white",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-hero"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:396px;overflow:hidden;background:#36107a;font-family:system-ui,sans-serif;color:white\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#36107a;color:white;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#ffd64b;text-transform:uppercase\">Your ideas · Your AI · Your work</div><h2 style=\"font:550 6.4cqw/1.12 Georgia,serif;margin:0\">Twilite organizes the web<br>into nodes instead of pages.</h2><p style=\"font:430 3.1cqw/1.45 system-ui,sans-serif;margin:0;color:#efe7ff\">Build with your AI. Keep what you create.</p><div style=\"display:flex;gap:1.4cqw;flex-wrap:wrap;margin-top:.8cqw\"><a href=\"tlz://twilite.zone/library/starters/start-with-your-ai/root.node\" style=\"display:inline-block;text-decoration:none;font:800 2.5cqw system-ui,sans-serif;padding:1.3cqw 2.4cqw;border-radius:99px;background:#ffd64b;color:#24163b\">Start with your AI</a><a href=\"tlz://twilite.zone/products/twilite/pages-and-nodes/root.node\" style=\"display:inline-block;text-decoration:none;font:800 2.5cqw system-ui,sans-serif;padding:1.3cqw 2.4cqw;border-radius:99px;background:#ffffff17;color:white;border:1px solid #ffffff55\">Why nodes instead of pages? ↗</a></div></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-page",
+      "type": "content",
+      "label": "A page",
+      "position": {
+        "x": -170,
+        "y": 140
+      },
+      "width": 800,
+      "height": 400,
+      "style": {
+        "background": "#faf7f0",
+        "color": "#21172e",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-page"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:356px;overflow:hidden;background:#faf7f0;font-family:system-ui,sans-serif;color:#21172e\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#faf7f0;color:#21172e;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">A page</div><h2 style=\"font:550 5.2cqw/1.12 Georgia,serif;margin:0\">A page is a container for print.</h2><p style=\"font:430 2.8cqw/1.45 system-ui,sans-serif;margin:0;color:#57505f\">It holds one thing, and you read one at a time.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-node",
+      "type": "content",
+      "label": "A node",
+      "position": {
+        "x": 1030,
+        "y": 140
+      },
+      "width": 800,
+      "height": 400,
+      "style": {
+        "background": "#36107a",
+        "color": "white",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-node"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:356px;overflow:hidden;background:#36107a;font-family:system-ui,sans-serif;color:white\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#36107a;color:white;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#ffd64b;text-transform:uppercase\">A node</div><h2 style=\"font:550 5.2cqw/1.12 Georgia,serif;margin:0\">A node is a container for ideas.</h2><p style=\"font:430 2.7cqw/1.45 system-ui,sans-serif;margin:0;color:#efe7ff\">It can show itself as a page, or as a picture, a chart, a map, a game, or anything you can describe.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-side",
+      "type": "content",
+      "label": "Side by side",
+      "position": {
+        "x": 330,
+        "y": 680
+      },
+      "width": 1000,
+      "height": 300,
+      "style": {
+        "background": "#f1edfa",
+        "color": "#21172e",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-side"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:256px;overflow:hidden;background:#f1edfa;font-family:system-ui,sans-serif;color:#21172e\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#f1edfa;color:#21172e;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">Side by side</div><h2 style=\"font:550 4.1cqw/1.12 Georgia,serif;margin:0\">Nodes sit side by side, so you see many at once, and the lines between them say how they relate.</h2></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-types",
+      "type": "content",
+      "label": "Types",
+      "position": {
+        "x": 380,
+        "y": 2380
+      },
+      "width": 900,
+      "height": 420,
+      "style": {
+        "background": "#ffffff",
+        "color": "#21172e",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-types"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:376px;overflow:hidden;background:#ffffff;font-family:system-ui,sans-serif;color:#21172e\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#ffffff;color:#21172e;border-top:1.6cqw solid #7441a7;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">Types</div><h2 style=\"font:550 5.2cqw/1.12 Georgia,serif;margin:0\">Every node has a type.</h2><p style=\"font:430 2.7cqw/1.45 system-ui,sans-serif;margin:0;color:#57505f\">The type carries what a node looks like and how it behaves, so a graph only has to carry its content.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-example",
+      "type": "content",
+      "label": "A graph describes itself",
+      "position": {
+        "x": 1330,
+        "y": 2380
+      },
+      "width": 650,
+      "height": 420,
+      "style": {
+        "background": "#17111d",
+        "color": "white",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-example"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:376px;overflow:hidden;background:#17111d;font-family:system-ui,sans-serif;color:white\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#17111d;color:white;border-top:1.6cqw solid #ffd64b;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#ffd64b;text-transform:uppercase\">A graph describes itself</div><pre style=\"margin:0;background:#0d0912;color:#e8def8;border-radius:1.4cqw;padding:2.2cqw;font:500 2.6cqw/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap\">{ \"type\": \"chart\",\n  \"title\": \"Budget\",\n  \"bars\": [420, 560, 300, 180] }</pre><p style=\"font:430 2.6cqw/1.4 system-ui,sans-serif;margin:0;color:#e6dff2\">So anyone, or any AI, can read it.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-blocks",
+      "type": "content",
+      "label": "Building blocks",
+      "position": {
+        "x": 380,
+        "y": 2960
+      },
+      "width": 900,
+      "height": 420,
+      "style": {
+        "background": "#17111d",
+        "color": "white",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-blocks"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:376px;overflow:hidden;background:#17111d;font-family:system-ui,sans-serif;color:white\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#17111d;color:white;border-top:1.6cqw solid #ffd64b;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#ffd64b;text-transform:uppercase\">Building blocks</div><h2 style=\"font:550 4.6cqw/1.12 Georgia,serif;margin:0\">Make a kind of node once. Use it everywhere.</h2><p style=\"font:430 2.6cqw/1.45 system-ui,sans-serif;margin:0;color:#e6dff2\">New kinds of node can be made, shared and reused as building blocks in other graphs. And the graph is a file you keep.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-free",
+      "type": "content",
+      "label": "Free to explore",
+      "position": {
+        "x": -120,
+        "y": 3540
+      },
+      "width": 580,
+      "height": 340,
+      "style": {
+        "background": "#faf7f0",
+        "color": "#21172e",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-free"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:296px;overflow:hidden;background:#faf7f0;font-family:system-ui,sans-serif;color:#21172e\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#faf7f0;color:#21172e;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">Free</div><h2 style=\"font:550 4.6cqw/1.12 Georgia,serif;margin:0\">Exploring the Zone is free.</h2><p style=\"font:430 2.6cqw/1.45 system-ui,sans-serif;margin:0;color:#57505f\">Visit public graphs, browse the Library, follow tutorials.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-editor",
+      "type": "content",
+      "label": "The Editor",
+      "position": {
+        "x": 540,
+        "y": 3540
+      },
+      "width": 580,
+      "height": 340,
+      "style": {
+        "background": "#36107a",
+        "color": "white",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-editor"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:296px;overflow:hidden;background:#36107a;font-family:system-ui,sans-serif;color:white\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#36107a;color:white;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#ffd64b;text-transform:uppercase\">The Editor · $20 a month</div><h2 style=\"font:550 4.6cqw/1.12 Georgia,serif;margin:0\">Keep it. Build on it.</h2><p style=\"font:430 2.6cqw/1.45 system-ui,sans-serif;margin:0;color:#efe7ff\">Save to a file or GitHub, work across graphs, publish what you make.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-byoai",
+      "type": "content",
+      "label": "Your own AI",
+      "position": {
+        "x": 1200,
+        "y": 3540
+      },
+      "width": 580,
+      "height": 340,
+      "style": {
+        "background": "#f1edfa",
+        "color": "#21172e",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-byoai"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:296px;overflow:hidden;background:#f1edfa;font-family:system-ui,sans-serif;color:#21172e\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#f1edfa;color:#21172e;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">Your AI</div><h2 style=\"font:550 4.6cqw/1.12 Georgia,serif;margin:0\">You bring your own AI.</h2><p style=\"font:430 2.6cqw/1.45 system-ui,sans-serif;margin:0;color:#57505f\">Use whichever AI agent you already like.</p></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-trial",
+      "type": "content",
+      "label": "Start",
+      "position": {
+        "x": 380,
+        "y": 4040
+      },
+      "width": 900,
+      "height": 380,
+      "style": {
+        "background": "#ffffff",
+        "color": "#21172e",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-trial"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:336px;overflow:hidden;background:#ffffff;font-family:system-ui,sans-serif;color:#21172e\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#ffffff;color:#21172e;border-top:1.6cqw solid #ffd64b;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#7441a7;text-transform:uppercase\">14 days free</div><h2 style=\"font:550 4.8cqw/1.12 Georgia,serif;margin:0\">Start with a 14-day free trial.</h2><p style=\"font:430 2.8cqw/1.45 system-ui,sans-serif;margin:0;color:#57505f\">The Editor is $20 a month after that.</p><div style=\"display:flex;gap:1.4cqw;flex-wrap:wrap;margin-top:.8cqw\"><a href=\"https://twilite.zone/?get-editor=1\" style=\"display:inline-block;text-decoration:none;font:800 2.5cqw system-ui,sans-serif;padding:1.3cqw 2.4cqw;border-radius:99px;background:#ffd64b;color:#24163b\">Start the trial ↗</a><a href=\"tlz://twilite.zone/root.node\" style=\"display:inline-block;text-decoration:none;font:800 2.5cqw system-ui,sans-serif;padding:1.3cqw 2.4cqw;border-radius:99px;background:#f1edfa;color:#7441a7;border:1px solid #cfc0e6\">Explore free ↗</a></div></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-desktop",
+      "type": "content",
+      "label": "The desktop app",
+      "position": {
+        "x": 1330,
+        "y": 4040
+      },
+      "width": 650,
+      "height": 400,
+      "style": {
+        "background": "#17111d",
+        "color": "white",
+        "borderColor": "#28193e",
+        "borderRadius": 17
+      },
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-desktop"
+        },
+        "content": {
+          "kind": "html",
+          "value": "<div style=\"container-type:inline-size;box-sizing:border-box;width:100%;height:356px;overflow:hidden;background:#17111d;font-family:system-ui,sans-serif;color:white\"><section style=\"height:100%;box-sizing:border-box;padding:5cqw;background:#17111d;color:white;border-top:1.6cqw solid #ffd64b;display:flex;flex-direction:column;justify-content:center;gap:1.8cqw\"><div style=\"font:850 2.1cqw/1.2 system-ui,sans-serif;letter-spacing:.16em;color:#ffd64b;text-transform:uppercase\">The desktop app · for Windows</div><h2 style=\"font:550 4.4cqw/1.12 Georgia,serif;margin:0\">Use it on your desktop.</h2><p style=\"font:430 2.6cqw/1.45 system-ui,sans-serif;margin:0;color:#e6dff2\">The editor and your AI’s chat, side by side. Windows will warn you, because the app isn’t signed yet: click More info, then Run anyway.</p><div style=\"margin-top:.8cqw\"><a href=\"https://github.com/mikemartinez1974/twilite-desktop/releases/latest\" style=\"display:inline-block;text-decoration:none;font:800 2.5cqw system-ui,sans-serif;padding:1.3cqw 2.4cqw;border-radius:99px;background:#ffd64b;color:#24163b\">Download for Windows ↗</a></div></section></div>"
+        }
+      },
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        },
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "next",
+          "key": "next",
+          "label": "next",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "next"
+        },
+        {
+          "id": "previous",
+          "key": "previous",
+          "label": "previous",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 180,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "previous"
+        }
+      ]
+    },
+    {
+      "id": "twilite-product-demo-how",
+      "type": "portal",
+      "label": "How It Works",
+      "position": {
+        "x": 390,
+        "y": 4620
+      },
+      "width": 400,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/company/why/how-it-works/root.node",
+        "target": {
+          "ref": "tlz://twilite.zone/company/why/how-it-works/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open How It Works"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-how"
+        },
+        "security": "prompt",
+        "memo": "Learn the building blocks: nodes, ports, edges, surfaces and more."
+      }
+    },
+    {
+      "id": "twilite-product-demo-pages",
+      "type": "portal",
+      "label": "Pages and Nodes",
+      "position": {
+        "x": 870,
+        "y": 4620
+      },
+      "width": 400,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/products/twilite/pages-and-nodes/root.node",
+        "target": {
+          "ref": "tlz://twilite.zone/products/twilite/pages-and-nodes/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open Pages and Nodes"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-pages"
+        },
+        "security": "prompt",
+        "memo": "Compare linear pages, spatial structures and remote consumption."
+      }
+    },
+    {
+      "id": "twilite-product-demo-showroom",
+      "type": "portal",
+      "label": "Showroom",
+      "position": {
+        "x": 1350,
+        "y": 4620
+      },
+      "width": 400,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/products/twilite/showroom/root.node",
+        "target": {
+          "ref": "tlz://twilite.zone/products/twilite/showroom/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open Showroom"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-showroom"
+        },
+        "security": "prompt",
+        "memo": "Three things people make with Twilite, each with a real graph to open."
+      }
+    },
+    {
+      "id": "twilite-product-demo-trip",
+      "type": "notion",
+      "label": "Trip to Lisbon",
+      "position": {
+        "x": 330,
+        "y": 1140
+      },
+      "width": 1000,
+      "height": 460,
+      "ports": [
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        },
+        {
+          "id": "asks",
+          "key": "asks",
+          "label": "asks",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "asks"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "asks"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "query"
+            ]
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "leads-to",
+          "key": "leads-to",
+          "label": "leads-to",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 90,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "leads-to"
+        },
+        {
+          "id": "asks",
+          "key": "asks",
+          "label": "asks",
+          "direction": "output",
+          "dataType": "any",
+          "angle": 0,
+          "allowedEdgeTypes": [
+            "asks"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "asks"
+            ],
+            "repeatable": true,
+            "targetKinds": [
+              "query"
+            ]
+          },
+          "portId": "asks"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-trip"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/idea/notion.node-class.node",
+        "title": "Trip to Lisbon",
+        "body": "October 12–16. A map and a budget on its sides. Each looks like what it is.",
+        "check": false,
+        "prominence": "normal"
+      }
+    },
+    {
+      "id": "twilite-product-demo-where",
+      "type": "map",
+      "label": "Where",
+      "position": {
+        "x": -250,
+        "y": 1760
+      },
+      "width": 1000,
+      "height": 520,
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-where"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/map.node-class.node",
+        "place": "Lisbon, Portugal",
+        "zoom": "13"
+      }
+    },
+    {
+      "id": "twilite-product-demo-budget",
+      "type": "bar-chart",
+      "label": "Budget",
+      "position": {
+        "x": 910,
+        "y": 1760
+      },
+      "width": 1000,
+      "height": 520,
+      "ports": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
+        }
+      ],
+      "visible": true,
+      "showLabel": false,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-budget"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/bar-chart.node-class.node",
+        "title": "Budget · €1,460",
+        "unit": "€",
+        "max": "600",
+        "highlight": "2",
+        "label1": "Flights",
+        "value1": "420",
+        "label2": "Hotel",
+        "value2": "560",
+        "label3": "Food",
+        "value3": "300",
+        "label4": "Fun",
+        "value4": "180"
+      }
+    },
+    {
+      "id": "twilite-product-demo-import-notion",
+      "type": "import",
+      "label": "notion class",
+      "position": {
+        "x": 1500,
+        "y": -700
+      },
+      "width": 270,
+      "height": 120,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-import-notion"
+        },
+        "showInBrowse": false,
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/idea/notion.node-class.node",
+          "resourceKind": "node-class",
+          "key": "notion",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-import-map",
+      "type": "import",
+      "label": "map class",
+      "position": {
+        "x": 1820,
+        "y": -700
+      },
+      "width": 270,
+      "height": 120,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-import-map"
+        },
+        "showInBrowse": false,
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/map.node-class.node",
+          "resourceKind": "node-class",
+          "key": "map",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-import-bar-chart",
+      "type": "import",
+      "label": "bar-chart class",
+      "position": {
+        "x": 2140,
+        "y": -700
+      },
+      "width": 270,
+      "height": 120,
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-import-bar-chart"
+        },
+        "showInBrowse": false,
+        "bridge": {
+          "ref": "tlz://twilite.zone/library/classes/nodes/bar-chart.node-class.node",
+          "resourceKind": "node-class",
+          "key": "bar-chart",
+          "scope": "focused-graph",
+          "grants": [
+            "read",
+            "create",
+            "update"
+          ]
+        }
+      }
+    },
+    {
+      "id": "twilite-product-demo-see-it-work",
+      "type": "portal",
+      "label": "See it work",
+      "position": {
+        "x": -90,
+        "y": 4620
+      },
+      "width": 400,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/products/twilite/see-it-work/root.node",
+        "target": {
+          "ref": "tlz://twilite.zone/products/twilite/see-it-work/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open See it work"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "twilite-product-demo",
+          "nodeId": "twilite-product-demo-see-it-work"
+        },
+        "security": "prompt",
+        "memo": "Say it. See it. Zoom into it: your AI writes a graph you can open and change."
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "twilite-product-demo-surface",
+      "type": "surface",
+      "source": "twilite-product-demo-root",
+      "target": "twilite-product-demo-detail",
+      "sourcePort": "surfaces",
+      "targetPort": "root",
+      "label": "",
+      "style": {},
+      "data": {
+        "surfaceId": "web"
+      }
+    },
+    {
+      "id": "twilite-product-demo-next",
+      "type": "next-face",
+      "source": "twilite-product-demo-detail",
+      "target": "twilite-product-demo-summary",
+      "sourcePort": "sequence-out",
+      "targetPort": "sequence-in",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-product-demo-next-glyph",
+      "type": "next-face",
+      "source": "twilite-product-demo-summary",
+      "target": "twilite-product-demo-glyph",
+      "sourcePort": "sequence-out",
+      "targetPort": "root",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-product-demo-env",
+      "type": "environment",
+      "source": "twilite-product-demo-root",
+      "target": "twilite-product-demo-environment",
+      "sourcePort": "environment",
+      "targetPort": "root",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "twilite-product-demo-ground",
+      "type": "ground",
+      "source": "twilite-product-demo-root",
+      "target": "twilite-product-demo-hero",
+      "sourcePort": "ground",
+      "targetPort": "root",
+      "label": "",
+      "style": {},
+      "data": {}
+    },
+    {
+      "id": "lisbon-where-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-trip",
+      "target": "twilite-product-demo-where",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "where",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "lisbon-costs-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-trip",
+      "target": "twilite-product-demo-budget",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "costs",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-hero-page-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-hero",
+      "target": "twilite-product-demo-page",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "the old way",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-page-node-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-page",
+      "target": "twilite-product-demo-node",
+      "sourcePort": "next",
+      "targetPort": "previous",
+      "label": "the new way",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-node-side-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-node",
+      "target": "twilite-product-demo-side",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "so",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-side-trip-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-side",
+      "target": "twilite-product-demo-trip",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "for example",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-trip-types-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-trip",
+      "target": "twilite-product-demo-types",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "each one is a type",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-types-example-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-types",
+      "target": "twilite-product-demo-example",
+      "sourcePort": "next",
+      "targetPort": "previous",
+      "label": "for example",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-types-blocks-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-types",
+      "target": "twilite-product-demo-blocks",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "so you can",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-blocks-free-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-blocks",
+      "target": "twilite-product-demo-free",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-blocks-editor-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-blocks",
+      "target": "twilite-product-demo-editor",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "the offer",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-blocks-byoai-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-blocks",
+      "target": "twilite-product-demo-byoai",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-editor-trial-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-editor",
+      "target": "twilite-product-demo-trial",
+      "sourcePort": "leads-to",
+      "targetPort": "from",
+      "label": "start",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    },
+    {
+      "id": "twilite-product-demo-trial-desktop-edge",
+      "type": "leads-to",
+      "source": "twilite-product-demo-trial",
+      "target": "twilite-product-demo-desktop",
+      "sourcePort": "next",
+      "targetPort": "previous",
+      "label": "or",
+      "style": {
+        "route": "orthogonal",
+        "color": "#7441a7",
+        "width": 4,
+        "dash": [
+          12,
+          9
+        ],
+        "opacity": 0.9,
+        "showArrow": true,
+        "arrowSize": 18,
+        "arrowPosition": "end",
+        "label": {
+          "fontSize": 42,
+          "always": true
+        }
+      },
+      "data": {
+        "classRef": "tlz://twilite.zone/library/edges/leads-to/root.node"
+      }
+    }
+  ],
+  "settings": {
+    "theme": null,
+    "backgroundImage": null,
+    "defaultNodeColor": "#1976d2",
+    "defaultEdgeColor": "",
+    "snapToGrid": false,
+    "gridSize": 20,
+    "edgeRouting": "auto",
+    "edgeAvoidNodes": true,
+    "layout": {
+      "mode": "manual"
+    },
+    "github": {
+      "repo": "TwiliteLLC/public",
+      "path": "products/twilite-demo/root.node"
+    }
+  }
+}
