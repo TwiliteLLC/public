@@ -11,7 +11,7 @@
   },
   "nodes": [
     {
-      "id": "twilite-product-see-it-work-demo-root",
+      "id": "twilite-product-see-it-work-root",
       "type": "root",
       "label": "See it work · root",
       "position": {
@@ -413,9 +413,9 @@
       "showLabel": true,
       "data": {
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-see-it-work-demo",
-          "name": "See it work (demo)",
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-see-it-work",
+          "name": "See it work",
           "version": "0.1.0",
           "description": "Say it to your AI, see it as a graph, zoom into it: what Twilite gives you, and how it looks at three distances.",
           "updatedAt": "2026-12-21T20:05:01.719Z"
@@ -438,31 +438,31 @@
               "id": "detail",
               "kind": "view",
               "payload": "node.web.detail",
-              "viewNodeId": "twilite-product-see-it-work-demo-detail"
+              "viewNodeId": "twilite-product-see-it-work-detail"
             },
             {
               "id": "summary",
               "kind": "view",
               "payload": "node.web.summary",
-              "viewNodeId": "twilite-product-see-it-work-demo-summary"
+              "viewNodeId": "twilite-product-see-it-work-summary"
             },
             {
               "id": "glyph",
               "kind": "glyph",
               "payload": "node.web.glyph",
-              "viewNodeId": "twilite-product-see-it-work-demo-glyph"
+              "viewNodeId": "twilite-product-see-it-work-glyph"
             },
             {
               "id": "landing",
               "kind": "content",
               "payload": "node.web.landing",
-              "viewNodeId": "twilite-product-see-it-work-demo-get"
+              "viewNodeId": "twilite-product-see-it-work-get"
             }
           ],
           "landingSurfaceId": "landing"
         },
         "document": {
-          "url": "github://TwiliteLLC/public/products/twilite-demo/see-it-work/root.node"
+          "url": "github://TwiliteLLC/public/products/twilite/see-it-work/root.node"
         },
         "membrane": {
           "bounds": {
@@ -488,7 +488,7 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-detail",
+      "id": "twilite-product-see-it-work-detail",
       "type": "face",
       "label": "Twilite product · detail",
       "position": {
@@ -501,8 +501,8 @@
       "showLabel": true,
       "data": {
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-product-see-it-work-demo-detail"
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-product-see-it-work-detail"
         },
         "view": {
           "intent": "node",
@@ -523,7 +523,7 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-summary",
+      "id": "twilite-product-see-it-work-summary",
       "type": "face",
       "label": "Twilite product · summary",
       "position": {
@@ -536,8 +536,8 @@
       "showLabel": true,
       "data": {
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-product-see-it-work-demo-summary"
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-product-see-it-work-summary"
         },
         "view": {
           "intent": "node",
@@ -550,7 +550,7 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-glyph",
+      "id": "twilite-product-see-it-work-glyph",
       "type": "glyph",
       "label": "Twilite product · glyph",
       "position": {
@@ -563,8 +563,8 @@
       "showLabel": true,
       "data": {
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-product-see-it-work-demo-glyph"
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-product-see-it-work-glyph"
         },
         "glyph": {
           "kind": "symbol",
@@ -574,7 +574,7 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-environment",
+      "id": "twilite-product-see-it-work-environment",
       "type": "face",
       "label": "Twilite product · environment",
       "position": {
@@ -587,8 +587,8 @@
       "showLabel": true,
       "data": {
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-product-see-it-work-demo-environment"
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-product-see-it-work-environment"
         },
         "view": {
           "intent": "node",
@@ -601,7 +601,7 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-get",
+      "id": "twilite-product-see-it-work-get",
       "type": "content",
       "label": "What you get",
       "position": {
@@ -620,8 +620,8 @@
       "showLabel": false,
       "data": {
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-product-see-it-work-demo-get"
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-product-see-it-work-get"
         },
         "content": {
           "kind": "html",
@@ -630,7 +630,7 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-see",
+      "id": "twilite-product-see-it-work-see",
       "type": "content",
       "label": "See it work",
       "position": {
@@ -649,8 +649,8 @@
       "showLabel": false,
       "data": {
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-product-see-it-work-demo-see"
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-product-see-it-work-see"
         },
         "content": {
           "kind": "html",
@@ -659,7 +659,7 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-back",
+      "id": "twilite-product-see-it-work-back",
       "type": "portal",
       "label": "Back to Twilite",
       "position": {
@@ -729,9 +729,9 @@
       "visible": true,
       "showLabel": true,
       "data": {
-        "sourceRef": "tlz://twilite.zone/products/twilite-demo/root.node",
+        "sourceRef": "tlz://twilite.zone/products/twilite/root.node",
         "target": {
-          "ref": "tlz://twilite.zone/products/twilite-demo/root.node",
+          "ref": "tlz://twilite.zone/products/twilite/root.node",
           "mode": "navigate",
           "portId": "root",
           "label": "Open Twilite"
@@ -740,8 +740,8 @@
         "intent": "external",
         "visibilityRole": "browser",
         "identity": {
-          "graphId": "twilite-product-see-it-work-demo",
-          "nodeId": "twilite-product-see-it-work-demo-back"
+          "graphId": "twilite-product-see-it-work",
+          "nodeId": "twilite-product-see-it-work-back"
         },
         "security": "prompt",
         "memo": "Back to the Twilite page."
@@ -750,10 +750,10 @@
   ],
   "edges": [
     {
-      "id": "twilite-product-see-it-work-demo-surface",
+      "id": "twilite-product-see-it-work-surface",
       "type": "surface",
-      "source": "twilite-product-see-it-work-demo-root",
-      "target": "twilite-product-see-it-work-demo-detail",
+      "source": "twilite-product-see-it-work-root",
+      "target": "twilite-product-see-it-work-detail",
       "sourcePort": "surfaces",
       "targetPort": "root",
       "label": "",
@@ -763,10 +763,10 @@
       }
     },
     {
-      "id": "twilite-product-see-it-work-demo-next",
+      "id": "twilite-product-see-it-work-next",
       "type": "next-face",
-      "source": "twilite-product-see-it-work-demo-detail",
-      "target": "twilite-product-see-it-work-demo-summary",
+      "source": "twilite-product-see-it-work-detail",
+      "target": "twilite-product-see-it-work-summary",
       "sourcePort": "sequence-out",
       "targetPort": "sequence-in",
       "label": "",
@@ -774,10 +774,10 @@
       "data": {}
     },
     {
-      "id": "twilite-product-see-it-work-demo-next-glyph",
+      "id": "twilite-product-see-it-work-next-glyph",
       "type": "next-face",
-      "source": "twilite-product-see-it-work-demo-summary",
-      "target": "twilite-product-see-it-work-demo-glyph",
+      "source": "twilite-product-see-it-work-summary",
+      "target": "twilite-product-see-it-work-glyph",
       "sourcePort": "sequence-out",
       "targetPort": "root",
       "label": "",
@@ -785,10 +785,10 @@
       "data": {}
     },
     {
-      "id": "twilite-product-see-it-work-demo-env",
+      "id": "twilite-product-see-it-work-env",
       "type": "environment",
-      "source": "twilite-product-see-it-work-demo-root",
-      "target": "twilite-product-see-it-work-demo-environment",
+      "source": "twilite-product-see-it-work-root",
+      "target": "twilite-product-see-it-work-environment",
       "sourcePort": "environment",
       "targetPort": "root",
       "label": "",
@@ -796,10 +796,10 @@
       "data": {}
     },
     {
-      "id": "twilite-product-see-it-work-demo-ground",
+      "id": "twilite-product-see-it-work-ground",
       "type": "ground",
-      "source": "twilite-product-see-it-work-demo-root",
-      "target": "twilite-product-see-it-work-demo-get",
+      "source": "twilite-product-see-it-work-root",
+      "target": "twilite-product-see-it-work-get",
       "sourcePort": "ground",
       "targetPort": "root",
       "label": "",
@@ -821,7 +821,7 @@
     },
     "github": {
       "repo": "TwiliteLLC/public",
-      "path": "products/twilite-demo/see-it-work/root.node"
+      "path": "products/twilite/see-it-work/root.node"
     }
   }
 }
