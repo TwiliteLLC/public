@@ -3088,6 +3088,24 @@
               "query"
             ]
           }
+        },
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          }
         }
       ],
       "handles": [
@@ -3131,6 +3149,25 @@
             ]
           },
           "portId": "asks"
+        },
+        {
+          "id": "from",
+          "key": "from",
+          "label": "from",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "leads-to"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "leads-to"
+            ],
+            "repeatable": true
+          },
+          "portId": "from"
         }
       ],
       "visible": true,
