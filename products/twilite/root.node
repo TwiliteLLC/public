@@ -3501,6 +3501,184 @@
         "security": "prompt",
         "memo": "Say it. See it. Zoom into it: your AI writes a graph you can open and change."
       }
+    },
+    {
+      "id": "twilite-product-legal-terms",
+      "type": "portal",
+      "label": "Terms of Service",
+      "position": {
+        "x": 390,
+        "y": 4960
+      },
+      "width": 400,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/company/legal/terms/root.node",
+        "target": {
+          "ref": "tlz://twilite.zone/company/legal/terms/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open Terms of Service"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "twilite-product",
+          "nodeId": "twilite-product-legal-terms"
+        },
+        "security": "prompt",
+        "memo": "What you agree to when you use Twilite and the Editor, in plain words."
+      }
+    },
+    {
+      "id": "twilite-product-legal-privacy",
+      "type": "portal",
+      "label": "Privacy Policy",
+      "position": {
+        "x": 870,
+        "y": 4960
+      },
+      "width": 400,
+      "height": 280,
+      "ports": [
+        {
+          "id": "root",
+          "key": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          }
+        }
+      ],
+      "handles": [
+        {
+          "id": "root",
+          "key": "root",
+          "portId": "root",
+          "label": "root",
+          "direction": "bidirectional",
+          "dataType": "any",
+          "angle": 210
+        },
+        {
+          "id": "part-of",
+          "key": "part-of",
+          "label": "part-of",
+          "direction": "input",
+          "dataType": "any",
+          "angle": 270,
+          "allowedEdgeTypes": [
+            "contains"
+          ],
+          "metadata": {
+            "semantic": true,
+            "roles": [
+              "contains"
+            ],
+            "repeatable": false
+          },
+          "portId": "part-of"
+        }
+      ],
+      "visible": true,
+      "showLabel": true,
+      "data": {
+        "sourceRef": "tlz://twilite.zone/company/legal/privacy/root.node",
+        "target": {
+          "ref": "tlz://twilite.zone/company/legal/privacy/root.node",
+          "mode": "navigate",
+          "portId": "root",
+          "label": "Open Privacy Policy"
+        },
+        "authority": "navigate",
+        "intent": "external",
+        "visibilityRole": "browser",
+        "identity": {
+          "graphId": "twilite-product",
+          "nodeId": "twilite-product-legal-privacy"
+        },
+        "security": "prompt",
+        "memo": "What Twilite collects, why, and who else sees it."
+      }
     }
   ],
   "edges": [
