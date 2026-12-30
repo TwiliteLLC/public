@@ -1033,7 +1033,7 @@
     {
       "id": "twilite-release-notes-workflow-step-act",
       "type": "workflow-step",
-      "label": "03 · Assemble a private draft",
+      "label": "04 · Assemble a private draft",
       "position": {
         "x": 130,
         "y": 884
@@ -1134,7 +1134,7 @@
     {
       "id": "twilite-release-notes-workflow-step-verify",
       "type": "workflow-gate",
-      "label": "04 · Verify each entry",
+      "label": "05 · Verify each entry",
       "position": {
         "x": 750,
         "y": 884
@@ -1208,7 +1208,7 @@
         "evidence": "Live commit and each entry’s commits\nFetched canon file for library changes\nBehaviour check noted for each entry",
         "decision": "pending",
         "authority": "read-only",
-        "onFailure": "Stop and record which entries failed. Fix, redeploy or defer them, then start again from step 04.",
+        "onFailure": "Stop and record which entries failed. Fix, redeploy or defer them, then start again from step 05.",
         "presentation": {
           "glyph": {
             "kind": "icon",
@@ -1232,7 +1232,7 @@
     {
       "id": "twilite-release-notes-workflow-step-approve",
       "type": "workflow-gate",
-      "label": "05 · Owner approval gate",
+      "label": "06 · Owner approval gate",
       "position": {
         "x": -1730,
         "y": 1420
@@ -1330,7 +1330,7 @@
     {
       "id": "twilite-release-notes-workflow-step-commit",
       "type": "workflow-step",
-      "label": "06 · Publish operation (disabled)",
+      "label": "07 · Publish operation (disabled)",
       "position": {
         "x": -1110,
         "y": 1420
@@ -1431,7 +1431,7 @@
     {
       "id": "twilite-release-notes-workflow-step-record",
       "type": "workflow-step",
-      "label": "07 · Record what happened",
+      "label": "09 · Record what happened",
       "position": {
         "x": 130,
         "y": 1420
@@ -1604,7 +1604,7 @@
     {
       "id": "twilite-release-notes-workflow-step-entries",
       "type": "workflow-gate",
-      "label": "05 · Owner approval gate",
+      "label": "03 · Owner approval gate",
       "position": {
         "x": -490,
         "y": 884
@@ -1702,7 +1702,7 @@
     {
       "id": "twilite-release-notes-workflow-step-close",
       "type": "workflow-step",
-      "label": "06 · Publish operation (disabled)",
+      "label": "08 · Close out the queue",
       "position": {
         "x": -490,
         "y": 1420
