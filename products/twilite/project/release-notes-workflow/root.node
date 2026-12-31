@@ -2,7 +2,7 @@
   "fileVersion": "1.0",
   "metadata": {
     "created": "2026-11-24T23:20:42.519Z",
-    "modified": "2026-12-31T14:58:22.406Z",
+    "modified": "2026-12-31T20:34:08.292Z",
     "author": "",
     "tags": [
       "workflow",
@@ -1204,10 +1204,10 @@
       "data": {
         "title": "05 · Verify each entry is live",
         "gateType": "validation",
-        "requirement": "Check again at publish time; an earlier verified is not trusted. For a change to the app, its commits are in what the live site runs (X-Twilite-Commit). For a change to the canon library, the changed file is fetched from the hosted library. Then one behaviour check by the owner or an agent on the live site, recorded with the entry. Entry ids are unique.",
+        "requirement": "Check again at publish time; an earlier verified is not trusted. For a change to the app, its commits are in what the live site runs (X-Twilite-Commit). For a change to the canon library, the changed file is fetched from the hosted library. Then one behaviour check by the owner or an agent on the live site, recorded with the entry. Entry ids are unique. Record the result on each entry with the update_twilite_fields tool: set review.deployStatus to verified, unverified or not-applicable, and add what was checked to review.note. Never change the owner’s review.status.",
         "evidence": "Live commit and each entry’s commits\nFetched canon file for library changes\nBehaviour check noted for each entry",
         "decision": "pending",
-        "authority": "read-only",
+        "authority": "private-draft",
         "onFailure": "Stop and record which entries failed. Fix, redeploy or defer them, then start again from step 05.",
         "presentation": {
           "glyph": {
@@ -1226,7 +1226,8 @@
           "source": "manual",
           "updatedAt": 1795557694728,
           "reason": "node-drag"
-        }
+        },
+        "effects": "Writes review.deployStatus and review.note on entries in the private review queue through update_twilite_fields. Nothing public, and no other field."
       }
     },
     {
