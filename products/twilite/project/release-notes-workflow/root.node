@@ -2,7 +2,7 @@
   "fileVersion": "1.0",
   "metadata": {
     "created": "2026-11-24T23:20:42.519Z",
-    "modified": "2026-11-24T23:49:35.835Z",
+    "modified": "2026-12-31T14:58:22.406Z",
     "author": "",
     "tags": [
       "workflow",
@@ -744,7 +744,7 @@
         "resources": "releaseTemplate = tlz://twilite.zone/library/templates/release-graph/root.node\npublicHub = tlz://twilite.zone/products/twilite/release-notes/root.node\nreviewQueue = github://mikemartinez1974/work/bench/release-notes-review/root.node",
         "tools": "git-reader\nqueue-editor\nassemble-release-draft\npublish-release\narchive-entries\nhosted-fetch",
         "policyRef": "",
-        "runRecordRef": "",
+        "runRecordRef": "github://mikemartinez1974/work/bench/release-notes-review/root.node",
         "_placement": {
           "version": 1,
           "state": "manually-shaped",
@@ -807,8 +807,8 @@
       "data": {
         "title": "Run records",
         "eyebrow": "EXECUTION HISTORY",
-        "body": "Each run is recorded in the review queue’s journal beside publishedReleases: run id, release id, per-step outcomes, verification evidence, gate decisions, errors, the approved digest, output references, and start and end times. A run that stops early or fails a gate is recorded too; recording does not wait for the success path.",
-        "note": "The journal is private. Nothing in it is published.",
+        "body": "Each run is recorded once, at its end, as one post-it note in the review queue’s journal, made with the create_twilite_nodes tool (type post-it, fields label and text). The text is JSON of at most 2,000 characters: version 1, runId, releaseId, status (published, stopped or failed), startedAt, endedAt, steps (id and outcome of each step reached), gates (entries, verify and approve, each with the owner’s decision), digest, outputs (references only), errors and stopReason. A run that stops early or fails a gate is recorded too; recording does not wait for the success path.",
+        "note": "The journal is private. Nothing in it is published. Notes are only added: the queue’s policy has no way to edit or delete one.",
         "presentation": {
           "glyph": {
             "kind": "icon",
@@ -1501,11 +1501,11 @@
       "data": {
         "title": "09 · Record the run",
         "phase": "journal",
-        "instruction": "Write an append-only run record in the review queue’s journal: run id, release id, steps and gates with outcomes, verification evidence, the approved digest, output references, errors, and start and end times. Do it even when the run stopped early or a gate failed.",
+        "instruction": "Write one append-only run record to the review queue’s journal with the create_twilite_nodes tool: a post-it note labelled “Run <runId> · <releaseId>” whose text is the record as JSON, written once at the end of the run (see Run records for its shape). Do it even when the run stopped early or a gate failed. Keep evidence to references such as commit ids and addresses, never review notes or private text. A record is never edited or deleted; a correction is a new record.",
         "inputs": "runContext evidence",
         "outputs": "runRecord",
         "authority": "record-only",
-        "onFailure": "Tell the owner the run could not be recorded.",
+        "onFailure": "Tell the owner the run could not be recorded, and give the record in the reply so it can be added by hand.",
         "presentation": {
           "glyph": {
             "kind": "icon",
@@ -1517,7 +1517,7 @@
           "nodeId": "twilite-release-notes-workflow-step-record"
         },
         "classRef": "tlz://twilite.zone/library/templates/repeatable-workflow/classes/workflow-step.node-class.node",
-        "effects": "Appends one record to the review queue journal.",
+        "effects": "Appends one note to the review queue journal through create_twilite_nodes. The queue’s policy lets an agent add notes and never edit or delete them.",
         "evidence": "Run id, release id, outcomes, digest, and any stop reason",
         "_placement": {
           "version": 1,
