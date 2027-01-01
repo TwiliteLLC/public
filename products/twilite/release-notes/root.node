@@ -641,7 +641,7 @@
           "edgeRouting": "auto"
         },
         "document": {
-          "url": "github://TwiliteLLC/public/products/twilite/release-notes/root.node"
+          "url": "tlz://twilite.zone/products/twilite/release-notes/root.node"
         },
         "visibilityRole": "editor",
         "events": [
