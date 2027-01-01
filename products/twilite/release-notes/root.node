@@ -1,4 +1,14 @@
 {
+  "fileVersion": "1.0",
+  "metadata": {
+    "created": "2027-01-01T04:04:10.981Z",
+    "modified": "2027-01-01T04:13:23.365Z",
+    "author": "",
+    "tags": [
+      "collection"
+    ],
+    "preferredViewer": "https://dev.twilite.zone"
+  },
   "nodes": [
     {
       "id": "releases-hub-declaration",
@@ -631,7 +641,7 @@
           "edgeRouting": "auto"
         },
         "document": {
-          "url": "tlz://twilite.zone/products/twilite/release-notes/root.node"
+          "url": "github://TwiliteLLC/public/products/twilite/release-notes/root.node"
         },
         "visibilityRole": "editor",
         "events": [
@@ -906,21 +916,6 @@
       },
       "width": 300,
       "height": 120,
-      "visible": false,
-      "showLabel": true,
-      "data": {
-        "title": "Release notes",
-        "body": "Every published Twilite release, newest first. Open a release to see its changes.",
-        "sort": "newest",
-        "includeFolder": false,
-        "sourcesSummary": "15 portals · 15 members",
-        "identity": {
-          "graphId": "releases-hub",
-          "nodeId": "releases-hub-collection"
-        },
-        "classRef": "tlz://twilite.zone/library/classes/nodes/collection/collection.node-class.node",
-        "summaryFrom": "first"
-      },
       "ports": [
         {
           "id": "members",
@@ -1021,7 +1016,22 @@
           "angle": 250,
           "portId": "root"
         }
-      ]
+      ],
+      "visible": false,
+      "showLabel": true,
+      "data": {
+        "title": "Release notes",
+        "body": "Every published Twilite release, newest first. Open a release to see its changes.",
+        "sort": "newest",
+        "includeFolder": false,
+        "sourcesSummary": "15 portals · 15 members",
+        "identity": {
+          "graphId": "releases-hub",
+          "nodeId": "releases-hub-collection"
+        },
+        "classRef": "tlz://twilite.zone/library/classes/nodes/collection/collection.node-class.node",
+        "summaryFrom": "first"
+      }
     },
     {
       "id": "releases-hub-environment",
@@ -1259,8 +1269,8 @@
       "type": "portal",
       "label": "Release notes: 31 December 2026",
       "position": {
-        "x": 0,
-        "y": 75
+        "x": -6.445497630331744,
+        "y": -398.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1339,7 +1349,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790780,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1347,8 +1364,8 @@
       "type": "portal",
       "label": "Release notes: 23 December 2026",
       "position": {
-        "x": 280,
-        "y": 75
+        "x": 273.5545023696683,
+        "y": -398.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1427,7 +1444,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790859,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1435,8 +1459,8 @@
       "type": "portal",
       "label": "Twilite for Windows",
       "position": {
-        "x": 560,
-        "y": 75
+        "x": 553.5545023696683,
+        "y": -398.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1515,7 +1539,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790860,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1523,8 +1554,8 @@
       "type": "portal",
       "label": "Release notes: 13 December 2026",
       "position": {
-        "x": 840,
-        "y": 75
+        "x": 833.5545023696683,
+        "y": -398.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1603,7 +1634,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790861,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1611,8 +1649,8 @@
       "type": "portal",
       "label": "Release notes: 5 December 2026",
       "position": {
-        "x": 1120,
-        "y": 75
+        "x": 1113.5545023696682,
+        "y": -398.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1691,7 +1729,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790863,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1699,8 +1744,8 @@
       "type": "portal",
       "label": "Release notes: 2 December 2026",
       "position": {
-        "x": 0,
-        "y": 252
+        "x": -6.445497630331744,
+        "y": -221.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1779,7 +1824,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790864,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1787,8 +1839,8 @@
       "type": "portal",
       "label": "Release notes: 1 December 2026",
       "position": {
-        "x": 280,
-        "y": 252
+        "x": 273.5545023696683,
+        "y": -221.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1867,7 +1919,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790865,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1875,8 +1934,8 @@
       "type": "portal",
       "label": "Release notes: 30 November 2026",
       "position": {
-        "x": 560,
-        "y": 252
+        "x": 553.5545023696683,
+        "y": -221.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -1955,7 +2014,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790866,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -1963,8 +2029,8 @@
       "type": "portal",
       "label": "Release notes: 29 November 2026",
       "position": {
-        "x": 840,
-        "y": 252
+        "x": 833.5545023696683,
+        "y": -221.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -2043,7 +2109,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790868,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -2051,8 +2124,8 @@
       "type": "portal",
       "label": "Release notes: 28 November 2026",
       "position": {
-        "x": 1120,
-        "y": 252
+        "x": 1113.5545023696682,
+        "y": -221.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -2131,7 +2204,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790869,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -2139,8 +2219,8 @@
       "type": "portal",
       "label": "Release notes: 25 November 2026",
       "position": {
-        "x": 0,
-        "y": 429
+        "x": -6.445497630331744,
+        "y": -44.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -2219,7 +2299,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790870,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -2227,8 +2314,8 @@
       "type": "portal",
       "label": "Release notes: 24 November 2026",
       "position": {
-        "x": 280,
-        "y": 429
+        "x": 273.5545023696683,
+        "y": -44.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -2307,7 +2394,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790871,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -2315,8 +2409,8 @@
       "type": "portal",
       "label": "Release notes: 22 November 2026",
       "position": {
-        "x": 560,
-        "y": 429
+        "x": 553.5545023696683,
+        "y": -44.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -2395,7 +2489,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790872,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -2403,8 +2504,8 @@
       "type": "portal",
       "label": "Release notes: 21 November 2026",
       "position": {
-        "x": 840,
-        "y": 429
+        "x": 833.5545023696683,
+        "y": -44.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -2483,7 +2584,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790874,
+          "reason": "node-drag"
+        }
       }
     },
     {
@@ -2491,8 +2599,8 @@
       "type": "portal",
       "label": "Release notes: 13 November 2026",
       "position": {
-        "x": 1120,
-        "y": 429
+        "x": 1113.5545023696682,
+        "y": -44.7440758293838
       },
       "width": 240,
       "height": 137,
@@ -2571,7 +2679,14 @@
         "identity": {
           "graphId": "releases-hub"
         },
-        "security": "prompt"
+        "security": "prompt",
+        "_placement": {
+          "version": 1,
+          "state": "manually-shaped",
+          "source": "manual",
+          "updatedAt": 1798776790875,
+          "reason": "node-drag"
+        }
       }
     }
   ],
@@ -2869,6 +2984,7 @@
     "snapToGrid": false,
     "gridSize": 20,
     "edgeRouting": "auto",
+    "edgeAvoidNodes": true,
     "layout": {
       "mode": "manual",
       "defaultLayout": "layered",
@@ -2898,14 +3014,5 @@
       "enableGithubPages": false,
       "installationId": ""
     }
-  },
-  "metadata": {
-    "created": "2026-11-30T14:54:42.407Z",
-    "modified": "2026-12-31T16:40:25.497Z",
-    "author": "",
-    "tags": [
-      "library",
-      "collection"
-    ]
   }
 }
